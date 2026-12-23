@@ -1,6 +1,20 @@
 # LCSLivingBibliography
 A Living Bibliography of Learning Classifier Systems
 
+## Download
+
+The current version, dated 23 December 2026, contains 2,831 records published from 1975 to 2026.
+
+| Format | File |
+|---|---|
+| BibTeX | [lcs-bibliography.bib](data/lcs-bibliography.bib) |
+| RIS | [lcs-bibliography.ris](data/lcs-bibliography.ris) |
+| CSL-JSON | [lcs-bibliography.json](data/lcs-bibliography.json) |
+| CSV | [lcs-bibliography.csv](data/lcs-bibliography.csv) |
+| PDF | [lcs-bibliography.pdf](data/lcs-bibliography.pdf) |
+
+All files contain the same records. The text files are encoded in UTF-8. Each record has a permanent identifier (`P-...`). Some volume, page, ISBN, ISSN and editor details are missing because we could not confirm them in an open source. Final eligibility checks for the English-language bibliography are still in progress.
+
 ## How to cite
 
 If you use this bibliography, please cite the accompanying paper, which will be available on arXiv.org:
