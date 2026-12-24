@@ -147,7 +147,7 @@ ID  - Abbass2004Online
 AU  - Abbass, Hussein A.
 AU  - Bacardit, Jaume
 AU  - Butz, Martin Volker
-AU  - IlliGAL, Xavier Llorà
+AU  - Llorà, Xavier
 TI  - Online Adaptation in Learning Classifier Systems: Stream Data Mining
 PY  - 2004
 AN  - P-c0ef93b7-61fd-53eb-92c1-9060e53860ae
@@ -503,6 +503,25 @@ SP  - 11
 EP  - 18
 PB  - Morgan Kaufmann
 AN  - P-647a1eab-83a2-5fc5-9ac0-588526945b84
+ER  - 
+
+TY  - CPAPER
+ID  - Ahmad2026Rule
+AU  - Ahmad, Idrees
+AU  - Cortellessa, Vittorio
+AU  - Di Pompeo, Daniele
+AU  - Tucci, Michele
+TI  - A Rule-Based Approach for the Generation of Efficient Workloads in Load Testing
+T2  - Quality of Information and Communications Technology
+T3  - Lecture Notes in Computer Science
+PY  - 2026
+SP  - 316
+EP  - 331
+PB  - Springer Nature Switzerland
+SN  - 9783032206305
+DO  - 10.1007/978-3-032-20631-2_21
+UR  - https://doi.org/10.1007/978-3-032-20631-2_21
+AN  - P-5820c437-89da-59a6-bad1-32e674e0c324
 ER  - 
 
 TY  - CPAPER
@@ -3787,6 +3806,24 @@ CY  - New York, NY, USA
 DO  - 10.1145/1998582.1998632
 UR  - https://doi.org/10.1145/1998582.1998632
 AN  - P-93830898-3910-5fbe-b215-a9df4ae376ce
+ER  - 
+
+TY  - CPAPER
+ID  - Bernhardt2026Explainable
+AU  - Bernhardt, Sebastian
+AU  - Caamano, Maria
+AU  - Shiraishi, Hiroki
+AU  - Heider, Michael
+TI  - Explainable AI for Safety of Life Applications in GNSS
+T2  - Proceedings of the 39th International Technical Meeting of the Satellite Division of the Institute of Navigation (ION GNSS+ 2026)
+PY  - 2026
+SP  - 517
+EP  - 531
+PB  - Institute of Navigation
+SN  - 2331-5954
+DO  - 10.33012/2026.20870
+UR  - https://doi.org/10.33012/2026.20870
+AN  - P-adf51419-3dc7-54d6-a4ae-6698fb57a167
 ER  - 
 
 TY  - CHAP
@@ -8080,6 +8117,25 @@ UR  - https://doi.org/10.1109/icsmc.2003.1243792
 AN  - P-347d4031-9b08-5fe3-a6d5-efec6add85cb
 ER  - 
 
+TY  - CHAP
+ID  - Renato2006Stigmergic
+AU  - Cazangi, Renato R.
+AU  - Von Zuben, Fernando J.
+AU  - Figueiredo, Mauricio F.
+TI  - Stigmergic Autonomous Navigation in Collective Robotics
+T2  - Stigmergic optimization
+T3  - Studies in computational intelligence
+PY  - 2006
+SP  - 25
+EP  - 63
+PB  - Springer Berlin Heidelberg
+CY  - Berlin, Heidelberg
+SN  - 1860-949X
+DO  - 10.1007/978-3-540-34690-6_2
+UR  - https://doi.org/10.1007/978-3-540-34690-6_2
+AN  - P-3b637076-4dc3-59ec-aadb-a55f03ed63b9
+ER  - 
+
 TY  - CPAPER
 ID  - Cazangi2003Classifier
 AU  - Cazangi, Renato Reder
@@ -8924,7 +8980,7 @@ TY  - JOUR
 ID  - Chi2021Extended
 AU  - Chi, Hung-Ming
 AU  - Hsiao, Tzu-Chien
-TI  - Extended classifier system with continuous real-coded variables for feature extraction of instantaneous pulserate variability and respiration of individuals with gaming disorder
+TI  - Extended classifier system with continuous real-coded variables for feature extraction of instantaneous pulse-rate variability and respiration of individuals with gaming disorder
 T2  - BioMedical Engineering OnLine
 PY  - 2021
 VL  - 20
@@ -10176,6 +10232,28 @@ UR  - https://doi.org/10.1109/cec.2000.870800
 AN  - P-b83c3100-8f77-5458-9e91-63c786a248d7
 ER  - 
 
+TY  - CHAP
+ID  - Debie2021Transparent
+AU  - Debie, Essam
+AU  - Rojas, Raul Fernandez
+AU  - Fidock, Justin
+AU  - Barlow, Michael
+AU  - Kasmarik, Kathryn
+AU  - Anavatti, Sreenatha
+AU  - Garratt, Matthew
+AU  - Abbass, Hussein A.
+TI  - Transparent Shepherding: A Rule-Based Learning Shepherd for Human Swarm Teaming
+T2  - Shepherding UxVs for Human-Swarm Teaming
+PY  - 2021
+SP  - 267
+EP  - 292
+PB  - Springer International Publishing
+CY  - Cham
+DO  - 10.1007/978-3-030-60898-9_12
+UR  - https://doi.org/10.1007/978-3-030-60898-9_12
+AN  - P-aecd629e-e0fe-58c6-8c5f-dccf20b354cb
+ER  - 
+
 TY  - CPAPER
 ID  - Debie2013Investigating
 AU  - Debie, Essam Soliman
@@ -10285,21 +10363,6 @@ SN  - 1433-7541
 DO  - 10.1007/s10044-017-0649-0
 UR  - https://doi.org/10.1007/s10044-017-0649-0
 AN  - P-fec92102-c609-5cd1-810f-d53b97b4ebcc
-ER  - 
-
-TY  - CHAP
-ID  - Debie2021Transparent
-AU  - Debie, Essam Soliman
-TI  - Transparent Shepherding: A Rule-Based Learning Shepherd for Human Swarm Teaming
-T2  - Shepherding UxVs for Human-Swarm Teaming
-PY  - 2021
-SP  - 267
-EP  - 292
-PB  - Springer International Publishing
-CY  - Cham
-DO  - 10.1007/978-3-030-60898-9_12
-UR  - https://doi.org/10.1007/978-3-030-60898-9_12
-AN  - P-aecd629e-e0fe-58c6-8c5f-dccf20b354cb
 ER  - 
 
 TY  - THES
@@ -10686,6 +10749,22 @@ SN  - 0302-9743
 DO  - 10.1007/978-3-031-76824-8_17
 UR  - https://doi.org/10.1007/978-3-031-76824-8_17
 AN  - P-fdfb2814-cab4-59ef-b168-83cb030a19ce
+ER  - 
+
+TY  - CPAPER
+ID  - Djartov2026Explainability
+AU  - Djartov, Boris
+TI  - Explainability for Safety-Critical Decision Support: A Case Study on Stakeholders and Method Reliability in Dynamic Alternate Airport Selection
+T2  - Engineering Psychology and Cognitive Ergonomics
+T3  - Lecture Notes in Computer Science
+PY  - 2026
+SP  - 149
+EP  - 163
+PB  - Springer Nature Switzerland
+SN  - 9783032294555
+DO  - 10.1007/978-3-032-29456-2_11
+UR  - https://doi.org/10.1007/978-3-032-29456-2_11
+AN  - P-862b40fd-c148-5422-9118-f0431299e7e2
 ER  - 
 
 TY  - CPAPER
@@ -15055,16 +15134,6 @@ UR  - https://www.academia.edu/download/48274545/Motion_Control_and_Obstacle_Col
 AN  - P-5a4ed84a-50e1-5292-b9a2-d64a84487623
 ER  - 
 
-TY  - GEN
-ID  - Hagras1999Embedded
-AU  - Hagras, Hani
-AU  - Colley, Martin
-TI  - An embedded-agent architecture for online learning and control in intelligent machines
-PY  - 1999
-UR  - https://www.academia.edu/download/84056895/2000_CIA00EmbeddedAgentArchitecture.pdf
-AN  - P-f3349ebc-fbec-5cd4-88d7-7d99afd551ff
-ER  - 
-
 TY  - CPAPER
 ID  - Hagras1999Online
 AU  - Hagras, Hani
@@ -15092,6 +15161,21 @@ T2  - 8th International Conference on Fuzzy Systems (FUZZ-IEEE 1999)
 PY  - 1999
 UR  - https://victor.callaghan.info/publications/1999_Fuzzy99(OnlineLearningOfRobotic).pdf
 AN  - P-1e4c3fe5-4152-533c-b9f7-eff75f703299
+ER  - 
+
+TY  - CHAP
+ID  - Hagras1999Embedded
+AU  - Hagras, Hani
+AU  - Callaghan, Victor
+AU  - Colley, Martin
+TI  - An embedded-agent architecture for online learning and control in intelligent machines
+T2  - New Frontiers in Computational Intelligence and its Applications
+PY  - 2000
+SP  - 165
+EP  - 174
+PB  - IOS Press
+UR  - https://www.academia.edu/download/84056895/2000_CIA00EmbeddedAgentArchitecture.pdf
+AN  - P-f3349ebc-fbec-5cd4-88d7-7d99afd551ff
 ER  - 
 
 TY  - JOUR
@@ -16915,7 +16999,7 @@ UR  - https://doi.org/10.1007/978-3-540-30217-9_111
 AN  - P-0ac89792-81f0-5637-b08a-ed32cfd37430
 ER  - 
 
-TY  - JOUR
+TY  - THES
 ID  - Holley2008Oneiric
 AU  - Holley, Julian C.
 TI  - Oneiric Machine Learning: The Foundations of Dream Inspired Adaptive Systems
@@ -17379,6 +17463,27 @@ SN  - 2770-1611
 DO  - 10.1109/isorc65339.2025.00053
 UR  - https://doi.org/10.1109/isorc65339.2025.00053
 AN  - P-a808726f-4756-5ed3-b745-d7b9409519fb
+ER  - 
+
+TY  - CHAP
+ID  - Hong2026Cross
+AU  - Hong, Yu-Rong
+AU  - Zhou, Zi-Yang
+AU  - Li, Jin-Ta
+AU  - Zhu, Jia-Hong
+AU  - Cheng, Yue
+TI  - Cross-Domain Fault Diagnosis Method Integrating Genetic Learning Classification System and Transfer Learning
+T2  - Advances in Smart Vehicular Technology, Transportation, Communication and Applications
+T3  - Smart Innovation, Systems and Technologies
+PY  - 2026
+VL  - 506
+SP  - 323
+EP  - 332
+PB  - Springer Nature Switzerland
+SN  - 9783032307552
+DO  - 10.1007/978-3-032-30756-9_29
+UR  - https://doi.org/10.1007/978-3-032-30756-9_29
+AN  - P-f0e4c33b-bedd-584d-904f-3314d4279e6d
 ER  - 
 
 TY  - CHAP
@@ -18781,6 +18886,21 @@ AN  - P-85dc903f-a093-5b28-b7c5-d5e88882ec2f
 ER  - 
 
 TY  - JOUR
+ID  - Iqbal2026Endogenous
+AU  - Iqbal, Muhammad
+AU  - Butt, Talal Ashraf
+AU  - Browne, Will N.
+TI  - Endogenous Parameter Control in Accuracy-Based Classifier Systems across Discrete and Continuous Domains
+T2  - IEEE Access
+PY  - 2026
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+SN  - 2169-3536
+DO  - 10.1109/access.2026.3765362
+UR  - https://doi.org/10.1109/access.2026.3765362
+AN  - P-95e19923-0098-56ac-a7dd-9f1d5f85ee80
+ER  - 
+
+TY  - JOUR
 ID  - Iqbal2026Knowledge
 AU  - Iqbal, Muhammad
 AU  - Butt, Talal Ashraf
@@ -19995,6 +20115,7 @@ AU  - Enke, David L.
 AU  - Ramakrishnan, Sreeram
 AU  - Dağli, Ci̇han H.
 TI  - Trader Behavior under an Evolving Stock Market Environment
+T2  - Intelligent Systems Through Artificial Neural Networks
 PY  - 2006
 SP  - 773
 EP  - 778
@@ -20163,6 +20284,25 @@ SN  - 0302-9743
 DO  - 10.1007/978-3-540-45133-4_3
 UR  - https://doi.org/10.1007/978-3-540-45133-4_3
 AN  - P-2cf97993-4489-53ba-8458-0904cb36ab87
+ER  - 
+
+TY  - CPAPER
+ID  - Kitabayashi2026Rule
+AU  - Kitabayashi, Takuma
+AU  - Takano, Ryo
+AU  - Nakamura, Masaki
+AU  - Matsuyama, Hironori J.
+AU  - Matsumoto, Takuya
+AU  - Sakakibara, Kazutoshi
+TI  - Rule Extraction Focused on Relevant Regions Based on a Supervised Learning-based Learning Classifier Systems
+T2  - 2026 SICE Festival with Annual Conference (SICE FES)
+PY  - 2026
+SP  - 951
+EP  - 956
+PB  - IEEE
+DO  - 10.23919/sicefes71276.2026.11739213
+UR  - https://doi.org/10.23919/sicefes71276.2026.11739213
+AN  - P-93290de3-b4c0-51c3-989f-1a4caa096889
 ER  - 
 
 TY  - CPAPER
@@ -21615,7 +21755,8 @@ PY  - 2026
 SP  - 1
 EP  - 8
 PB  - IEEE
-UR  - http://linklings.s3.amazonaws.com/organizations/WCCI/wcci2026/submissions/stype102/qtkbQ-cec_pap733s2.pdf
+DO  - 10.1109/cec69861.2026.11727151
+UR  - https://doi.org/10.1109/cec69861.2026.11727151
 AN  - P-e431c9b7-9749-5990-8ecd-b60b115cd3e0
 ER  - 
 
@@ -24655,7 +24796,8 @@ VL  - 12
 IS  - 1
 SP  - 48
 EP  - 58
-UR  - https://openurl.ebsco.com/contentitem/gcd:191619684?sid=ebsco:plink:crawler-gcd&id=ebsco:gcd:191619684&crl=c&jrnl=25386239
+DO  - 10.22091/jemsc.2023.8700.1166
+UR  - https://doi.org/10.22091/jemsc.2023.8700.1166
 AN  - P-e45674b3-3b0d-5a50-b762-850ab9a68561
 ER  - 
 
@@ -25711,24 +25853,6 @@ AN  - P-a98bc141-9ed3-560a-986b-bfb780b1977e
 ER  - 
 
 TY  - JOUR
-ID  - Metivier2007Imitation
-AU  - Métivier, Marc
-AU  - Lattaud, Claude
-TI  - Imitation dans le cadre des systèmes de classeurs
-T2  - Techniques et sciences informatiques
-PY  - 2007
-VL  - 26
-IS  - 3-4
-SP  - 339
-EP  - 369
-PB  - Lavoisier
-SN  - 0752-4072
-DO  - 10.3166/tsi.26.339-369
-UR  - https://doi.org/10.3166/tsi.26.339-369
-AN  - P-d539cd2d-9c5d-54c9-8c58-93710c572995
-ER  - 
-
-TY  - JOUR
 ID  - Metivier2009Imitation
 AU  - Métivier, Marc
 AU  - Lattaud, Claude
@@ -26432,8 +26556,11 @@ ER  -
 TY  - CHAP
 ID  - Muruzabal2002Cross
 AU  - Muruzábal, Jorge
+A2  - Abbass, Hussein A.
+A2  - Sarker, Ruhul A.
+A2  - Newton, Charles S.
 TI  - Towards the Cross-Fertilization of Multiple Heuristics: Evolving Teams of Local Bayesian Learners
-T2  - Data Mining
+T2  - Data Mining: A Heuristic Approach
 PY  - 2002
 SP  - 117
 EP  - 142
@@ -30725,25 +30852,6 @@ UR  - https://doi.org/10.1007/3-540-28547-4_5
 AN  - P-b53713c3-7bc8-5423-b167-64713a1f51a2
 ER  - 
 
-TY  - CHAP
-ID  - Renato2006Stigmergic
-AU  - Renato, Cazangi R.
-AU  - Fernando, Von Zuben J.
-AU  - Mauricio, Figueiredo F.
-TI  - Stigmergic Autonomous Navigation in Collective Robotics
-T2  - Stigmergic optimization
-T3  - Studies in computational intelligence
-PY  - 2006
-SP  - 25
-EP  - 63
-PB  - Springer Berlin Heidelberg
-CY  - Berlin, Heidelberg
-SN  - 1860-949X
-DO  - 10.1007/978-3-540-34690-6_2
-UR  - https://doi.org/10.1007/978-3-540-34690-6_2
-AN  - P-3b637076-4dc3-59ec-aadb-a55f03ed63b9
-ER  - 
-
 TY  - JOUR
 ID  - Rezaee2016Control
 AU  - Rezaee, Abdolazim
@@ -32966,6 +33074,22 @@ UR  - https://doi.org/10.1145/3638530.3664146
 AN  - P-2e7fccd0-967b-552d-ae6e-997bd0c476aa
 ER  - 
 
+TY  - CPAPER
+ID  - Schonberner2026Decision
+AU  - Schönberner, Connor
+AU  - Tomforde, Sven
+AU  - Heider, Michael
+TI  - Decision Interpretability for Evolutionary Rule Learning-based Controllers in Self-Adaptive and Self-Improving Systems
+T2  - 2026 IEEE International Conference on Autonomic Computing and Self-Organizing Systems Companion (ACSOS-C)
+PY  - 2026
+SP  - 104
+EP  - 109
+PB  - IEEE
+DO  - 10.1109/acsos-c70952.2026.00037
+UR  - https://doi.org/10.1109/acsos-c70952.2026.00037
+AN  - P-2b940ea5-2d27-5187-a35e-ec137eaee70a
+ER  - 
+
 TY  - JOUR
 ID  - Schonberner2026Double
 AU  - Schönberner, Connor
@@ -34433,6 +34557,8 @@ ER  -
 TY  - CHAP
 ID  - Shi1998Genetic
 AU  - Shi, Jiefu
+A2  - Karr, Charles L.
+A2  - Freeman, L. Michael
 TI  - Genetic algorithms for game playing
 T2  - Industrial Applications of Genetic Algorithms
 PY  - 1998
@@ -34843,6 +34969,18 @@ SN  - 1089-778X
 DO  - 10.1109/tevc.2025.3550915
 UR  - https://doi.org/10.1109/tevc.2025.3550915
 AN  - P-ccb162e4-5be0-5ed1-bcea-efcf19df9a8d
+ER  - 
+
+TY  - THES
+ID  - Shiraishi2026Divide
+AU  - Shiraishi, Hiroki
+TI  - Divide-and-conquer design in learning classifier systems
+PY  - 2026
+M3  - PhD thesis
+PB  - Yokohama National University
+DO  - 10.18880/0002002717
+UR  - https://doi.org/10.18880/0002002717
+AN  - P-00dac747-2541-5e03-82b5-46b94f839beb
 ER  - 
 
 TY  - JOUR
@@ -36069,7 +36207,11 @@ ER  -
 TY  - CHAP
 ID  - Smith2018Learning
 AU  - Smith, Robert Elliott
+A2  - Bäck, Thomas
+A2  - Fogel, David B.
+A2  - Michalewicz, Zbigniew
 TI  - Learning Classifier Systems
+T2  - Evolutionary Computation 1: Basic Algorithms and Operators
 PY  - 2018
 SP  - 152
 EP  - 161
@@ -43593,6 +43735,21 @@ SN  - 2771-0718
 DO  - 10.54941/ahfe1003844
 UR  - https://doi.org/10.54941/ahfe1003844
 AN  - P-3a2249d5-7b23-593d-a5fc-f97f9e95558e
+ER  - 
+
+TY  - CPAPER
+ID  - Wurfel2026Explainability
+AU  - Würfel, Jakob
+AU  - Djartov, Boris
+AU  - Friedrich, Max
+AU  - Schog, Sabrina
+AU  - Papenfuss, Anne
+TI  - Explainability at All Levels of System Development: Insights from the Design of Intelligent Systems in Aviation
+T2  - ICAS 2026
+PY  - 2026
+DO  - 10.71945/icas2026_0177
+UR  - https://doi.org/10.71945/icas2026_0177
+AN  - P-28c864a5-a0e4-5e32-840f-360e315d70e3
 ER  - 
 
 TY  - CPAPER
