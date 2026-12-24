@@ -15,6 +15,14 @@ The current version, dated 23 December 2026, contains 2,831 records published fr
 
 All files contain the same records. The text files are encoded in UTF-8. Each record has a permanent identifier (`P-...`). Some volume, page, ISBN, ISSN and editor details are missing because we could not confirm them in an open source. Final eligibility checks for the English-language bibliography are still in progress.
 
+## Charts
+
+![Bar chart: LCS publications per year](charts/publications-per-year.svg)
+
+![Line chart: cumulative number of LCS publications](charts/publications-cumulative.svg)
+
+![Bar chart: LCS publications by type](charts/publications-by-type.svg)
+
 ## How to cite
 
 If you use this bibliography, please cite the accompanying paper, which will be available on arXiv.org:
