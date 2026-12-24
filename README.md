@@ -13,7 +13,7 @@ The current version, dated 24 December 2026, contains 2,836 records published fr
 | CSV | [lcs-bibliography.csv](data/lcs-bibliography.csv) |
 | PDF | [lcs-bibliography.pdf](data/lcs-bibliography.pdf) |
 
-All files contain the same records. The text files are encoded in UTF-8. Each record has a permanent identifier (`P-...`). Some volume, page, ISBN, ISSN and editor details are missing because we could not confirm them in an open source. Final eligibility checks for the English-language bibliography are still in progress.
+All files contain the same records. The text files are encoded in UTF-8. Each record has a permanent identifier (`P-...`). Some volume, page, ISBN, ISSN and editor details are missing because we have not found them. Final eligibility checks for the English-language bibliography are still in progress.
 
 ## Charts
 
