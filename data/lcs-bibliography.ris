@@ -231,6 +231,37 @@ AN  - P-6a3fe85e-0bad-5bfc-9492-5fd14dd5ef9a
 ER  - 
 
 TY  - CPAPER
+ID  - Abe2007Acquisition
+AU  - Abe, Yoshihiro
+AU  - Konishi, Masami
+AU  - Imai, Jun
+TI  - Acquisition of PID gain tuning rules for hot strip looper control
+T2  - 2007 International Conference on Control, Automation and Systems
+PY  - 2007
+SP  - 142
+EP  - 145
+PB  - IEEE
+DO  - 10.1109/iccas.2007.4406896
+UR  - https://doi.org/10.1109/iccas.2007.4406896
+AN  - P-616c3689-2063-5f33-a022-906d63411bde
+ER  - 
+
+TY  - CPAPER
+ID  - Abe2008Acquisition
+AU  - Abe, Yoshihiro
+AU  - Konishi, Masami
+AU  - Imai, Jun
+TI  - Acquisition of Tuning Rules for Hot Strip Looper System Based on Fuzzy Classifier System
+T2  - 2008 3rd International Conference on Innovative Computing Information and Control
+PY  - 2008
+SP  - 312
+PB  - IEEE
+DO  - 10.1109/icicic.2008.107
+UR  - https://doi.org/10.1109/icicic.2008.107
+AN  - P-38872367-f505-5a6d-a88c-a6d174a41e96
+ER  - 
+
+TY  - CPAPER
 ID  - Abedini2009CoXCS
 AU  - Abedini, Mani
 AU  - Kirley, Michael
@@ -374,6 +405,39 @@ EP  - 3448
 PB  - IEEE
 SN  - 978-4-907764-35-7
 AN  - P-678b6adb-ddc2-5476-bcbe-8a9f563a8246
+ER  - 
+
+TY  - CPAPER
+ID  - AbuZitar1993Genetic
+AU  - Abu Zitar, Raed A.
+AU  - Hassoun, Mohamad H.
+TI  - Genetic and reinforcement-based rule extraction for regulator control
+T2  - Proceedings of 32nd IEEE Conference on Decision and Control
+PY  - 1993
+SP  - 1258
+EP  - 1263
+PB  - IEEE
+DO  - 10.1109/cdc.1993.325387
+UR  - https://doi.org/10.1109/cdc.1993.325387
+AN  - P-5f48da82-ef1b-5093-a7e8-63ea3b1140c5
+ER  - 
+
+TY  - JOUR
+ID  - AbuZitar2001Theoretical
+AU  - Abu-Zitar, Raed
+AU  - Al-Fahed Nuseirat, A. M.
+TI  - A Theoretical Approach of an Intelligent Robot Gripper to Grasp Polygon Shaped Objects
+T2  - Journal of Intelligent and Robotic Systems
+PY  - 2001
+VL  - 31
+IS  - 4
+SP  - 397
+EP  - 422
+PB  - Springer Science and Business Media LLC
+SN  - 0921-0296
+DO  - 10.1023/a:1012094400369
+UR  - https://doi.org/10.1023/a:1012094400369
+AN  - P-38db764e-8a19-5c81-bcdc-5968e67089f6
 ER  - 
 
 TY  - CPAPER
@@ -1119,6 +1183,21 @@ SN  - 2158107X
 DO  - 10.14569/ijacsa.2020.0110545
 UR  - https://doi.org/10.14569/ijacsa.2020.0110545
 AN  - P-c798fdf6-c7c4-549b-955c-85263f623f57
+ER  - 
+
+TY  - CPAPER
+ID  - Alsharafat2025JAYA
+AU  - Alsharafat, Wafa
+AU  - Alrashdan, Wesam
+TI  - JAYA based Classifier System for Cybersecurity
+T2  - 2024 International Conference on IT Innovation and Knowledge Discovery (ITIKD)
+PY  - 2025
+SP  - 1
+EP  - 5
+PB  - IEEE
+DO  - 10.1109/itikd63574.2025.11005235
+UR  - https://doi.org/10.1109/itikd63574.2025.11005235
+AN  - P-70fdc025-aa98-57d9-afe8-d5a007a593e2
 ER  - 
 
 TY  - CPAPER
@@ -6887,6 +6966,23 @@ UR  - https://www.researchgate.net/publication/230855631_A_survey_of_hyper-heuri
 AN  - P-ad6d2c10-9218-5a67-b10d-3c1a13c48215
 ER  - 
 
+TY  - JOUR
+ID  - Burke2004Extending
+AU  - Burke, Peter J.
+TI  - Extending Identity Control Theory: Insights from Classifier Systems
+T2  - Sociological Theory
+PY  - 2004
+VL  - 22
+IS  - 4
+SP  - 574
+EP  - 594
+PB  - SAGE Publications
+SN  - 0735-2751
+DO  - 10.1111/j.0735-2751.2004.00234.x
+UR  - https://doi.org/10.1111/j.0735-2751.2004.00234.x
+AN  - P-2cc44f62-dbc7-50be-9cdd-868a066d0ee5
+ER  - 
+
 TY  - CPAPER
 ID  - BurlingClaridge2016Evolutionary
 AU  - Burling-Claridge, Francine
@@ -7073,6 +7169,23 @@ SN  - 0302-9743
 DO  - 10.1007/978-3-540-71231-2_8
 UR  - https://doi.org/10.1007/978-3-540-71231-2_8
 AN  - P-e33d8ec6-c96e-5d9a-8fcf-19926653d886
+ER  - 
+
+TY  - JOUR
+ID  - Butz2007XCSF
+AU  - Butz, Martin V.
+TI  - The XCSF classifier system in Java
+T2  - ACM SIGEVOlution
+PY  - 2007
+VL  - 2
+IS  - 2
+SP  - 10
+EP  - 13
+PB  - Association for Computing Machinery (ACM)
+SN  - 1931-8499
+DO  - 10.1145/1329465.1329467
+UR  - https://doi.org/10.1145/1329465.1329467
+AN  - P-820728a8-804f-510d-90df-4579b782bb1d
 ER  - 
 
 TY  - CHAP
@@ -10240,6 +10353,24 @@ UR  - https://search.proquest.com/openview/1630c9cde2ca519707aa3058c8b2a782/1?pq
 AN  - P-ec7f93e7-15d7-54f3-aa46-295c47853c3f
 ER  - 
 
+TY  - JOUR
+ID  - Chittaladakorn2005Classifier
+AU  - Chittaladakorn, Suwatana
+AU  - Merkley, Gary P.
+TI  - Classifier System for Rule-Based Operation of Canal Gates
+T2  - Journal of Water Resources Planning and Management
+PY  - 2005
+VL  - 131
+IS  - 1
+SP  - 3
+EP  - 13
+PB  - American Society of Civil Engineers (ASCE)
+SN  - 0733-9496
+DO  - 10.1061/(asce)0733-9496(2005)131:1(3)
+UR  - https://doi.org/10.1061/(asce)0733-9496(2005)131:1(3)
+AN  - P-5aadc021-2fb5-52a9-9ac3-c74cb08af722
+ER  - 
+
 TY  - CPAPER
 ID  - Chiu2007Alliance
 AU  - Chiu, Yu-Fen
@@ -10279,6 +10410,18 @@ SN  - 1796-203X
 DO  - 10.4304/jcp.5.6.828-835
 UR  - https://doi.org/10.4304/jcp.5.6.828-835
 AN  - P-e079c3f7-e014-5821-8f01-d1ee2f606e74
+ER  - 
+
+TY  - THES
+ID  - Chumpitazi2018Assessment
+AU  - Chumpitazi, Jose Miguel Avalos
+TI  - Assessment of Complex Adaptive System Parameters Using a Learning Classifier System
+PY  - 2018
+M3  - PhD thesis
+PB  - The George Washington University
+SN  - 978-0-438-73350-3
+UR  - https://www.proquest.com/docview/2156544817
+AN  - P-73d0eb45-a5a8-5a03-89ea-b5c253d9a9a6
 ER  - 
 
 TY  - CPAPER
@@ -11570,6 +11713,23 @@ UR  - https://doi.org/10.1109/iembs.2000.900819
 AN  - P-c239b3df-f178-5ac3-91e8-b26028d3fdd1
 ER  - 
 
+TY  - CPAPER
+ID  - Debie2014Online
+AU  - Debie, Essam
+AU  - Shafi, Kamran
+AU  - Merrick, Kathryn
+AU  - Lokan, Chris
+TI  - An online evolutionary rule learning algorithm with incremental attribute discretization
+T2  - 2014 IEEE Congress on Evolutionary Computation (CEC)
+PY  - 2014
+SP  - 1116
+EP  - 1123
+PB  - IEEE
+DO  - 10.1109/cec.2014.6900623
+UR  - https://doi.org/10.1109/cec.2014.6900623
+AN  - P-f1653dc5-9aa2-50e5-bf0f-5fbcc40fb7f5
+ER  - 
+
 TY  - CHAP
 ID  - Debie2021Transparent
 AU  - Debie, Essam
@@ -12619,6 +12779,23 @@ UR  - https://doi.org/10.7551/mitpress/5988.001.0001
 AN  - P-1365723e-1aa2-5fec-8e88-940a4d1d879d
 ER  - 
 
+TY  - CPAPER
+ID  - Droniou2012Autonomous
+AU  - Droniou, Alain
+AU  - Ivaldi, Serena
+AU  - Padois, Vincent
+AU  - Sigaud, Olivier
+TI  - Autonomous online learning of velocity kinematics on the iCub: A comparative study
+T2  - 2012 IEEE/RSJ International Conference on Intelligent Robots and Systems
+PY  - 2012
+SP  - 3577
+EP  - 3582
+PB  - IEEE
+DO  - 10.1109/iros.2012.6385674
+UR  - https://doi.org/10.1109/iros.2012.6385674
+AN  - P-0007b0a0-91d9-5bd7-af97-fff84899048d
+ER  - 
+
 TY  - JOUR
 ID  - Drugan2019Reinforcement
 AU  - Drugan, Madalina M.
@@ -12980,6 +13157,20 @@ AN  - P-dbff07b7-8480-5e30-81eb-c3f9930d7a46
 ER  - 
 
 TY  - CPAPER
+ID  - Dworman1994Games
+AU  - Dworman, Garett
+TI  - Games computers play: simulating characteristic function game playing agents with classifier systems
+T2  - Proceedings of the First IEEE Conference on Evolutionary Computation. IEEE World Congress on Computational Intelligence
+PY  - 1994
+SP  - 696
+EP  - 701
+PB  - IEEE
+DO  - 10.1109/icec.1994.349973
+UR  - https://doi.org/10.1109/icec.1994.349973
+AN  - P-bccd9ab9-22c9-519e-abff-a99efb867b28
+ER  - 
+
+TY  - CPAPER
 ID  - Dyrka2016Measure
 AU  - Dyrka, Witold
 AU  - Coste, François
@@ -13266,6 +13457,23 @@ AN  - P-8a83965e-f49c-570e-8b9c-a05203025ca1
 ER  - 
 
 TY  - CPAPER
+ID  - Endoh1996Extension
+AU  - Endoh, Satoshi
+AU  - Kawakami, Hiroshi
+AU  - Ohuchi, Azuma
+TI  - Extension of hierarchically classifier system using self GA invocation
+T2  - 1996 IEEE International Conference on Systems, Man and Cybernetics. Information Intelligence and Systems
+PY  - 1996
+VL  - 4
+SP  - 2534
+EP  - 2539
+PB  - IEEE
+DO  - 10.1109/icsmc.1996.561328
+UR  - https://doi.org/10.1109/icsmc.1996.561328
+AN  - P-77ca0872-01dd-5884-a26d-43de07ceb6bd
+ER  - 
+
+TY  - CPAPER
 ID  - Enee1999Classifier
 AU  - Énée, Gilles
 AU  - Escazut, Cathy
@@ -13343,6 +13551,21 @@ SN  - 0-7803-8515-2
 DO  - 10.1109/cec.2004.1331147
 UR  - https://doi.org/10.1109/cec.2004.1331147
 AN  - P-3c39b126-101a-5410-b271-fe190293a0f5
+ER  - 
+
+TY  - JOUR
+ID  - Enee2008Adapteda
+AU  - Enée, Gilles
+AU  - Peroumalnaïk, Mathias
+TI  - Adapted Pittsburgh classifier system: Applying reinforcement learning techniques to meteorological forecasting
+T2  - International Journal of Artificial Intelligence
+PY  - 2008
+VL  - 1
+IS  - A08
+SP  - 96
+EP  - 110
+UR  - https://hal.science/hal-00520611v1
+AN  - P-d4a3fe7d-fc46-544a-bfae-f1adb9377427
 ER  - 
 
 TY  - CPAPER
@@ -14426,6 +14649,19 @@ SN  - 9783540499022
 DO  - 10.1007/3-540-64957-3_69
 UR  - https://doi.org/10.1007/3-540-64957-3_69
 AN  - P-d3c6ebf1-ae3f-5f20-97a9-ecd7b442f850
+ER  - 
+
+TY  - CPAPER
+ID  - Fogarty1993Classifier
+AU  - Fogarty, Terence C.
+TI  - Classifier systems for control
+T2  - IEE Colloquium on Genetic Algorithms for Control Systems Engineering
+PY  - 1993
+SP  - 8/1
+EP  - 8/3
+PB  - IEE
+UR  - https://ieeexplore.ieee.org/document/257664
+AN  - P-d59b872b-e82e-5180-af14-2a9211b4988b
 ER  - 
 
 TY  - JOUR
@@ -15651,6 +15887,25 @@ SN  - 0302-9743
 DO  - 10.1007/978-3-319-62428-0_17
 UR  - https://doi.org/10.1007/978-3-319-62428-0_17
 AN  - P-ff2a8084-0f3b-53e8-9f4b-d19210a6506a
+ER  - 
+
+TY  - JOUR
+ID  - Garzia2010Ad
+AU  - Garzia, Fabio
+AU  - Perna, Cristina
+AU  - Cusani, Roberto
+TI  - Ad Hoc Network Hybrid Management Protocol Based on Genetic Classifiers
+T2  - Wireless Engineering and Technology
+PY  - 2010
+VL  - 1
+IS  - 2
+SP  - 69
+EP  - 80
+PB  - Scientific Research Publishing
+SN  - 2152-2294
+DO  - 10.4236/wet.2010.12011
+UR  - https://doi.org/10.4236/wet.2010.12011
+AN  - P-0c882be0-81c6-5b62-bf67-7d037810291f
 ER  - 
 
 TY  - CPAPER
@@ -16880,6 +17135,21 @@ UR  - https://doi.org/10.1109/fuzzy.2004.1375388
 AN  - P-5a027584-2078-5f8d-b221-d5179c77a70c
 ER  - 
 
+TY  - CPAPER
+ID  - Guessoum2004XCS
+AU  - Guessoum, Zahia
+AU  - Rejeb, Lilia
+AU  - Sigaud, Olivier
+TI  - Using XCS to build adaptive agents
+T2  - Proceedings of the AISB 2004 Fourth Symposium on Adaptive Agents and Multi-Agent Systems
+PY  - 2004
+SP  - 101
+EP  - 106
+PB  - The Society for the Study of Artificial Intelligence and the Simulation of Behaviour (AISB)
+UR  - https://hal.science/hal-01496303
+AN  - P-cb3e778b-1f25-5168-9537-8d01d63e4872
+ER  - 
+
 TY  - JOUR
 ID  - Guevara2020Intelligent
 AU  - Guevara, César
@@ -17442,21 +17712,10 @@ UR  - https://doi.org/10.1145/3468044.3468055
 AN  - P-8d84c173-310b-5cc2-b4ad-921514c4b2a3
 ER  - 
 
-TY  - THES
-ID  - Hansmeier2023XCS
-AU  - Hansmeier, Tim
-TI  - XCS for Self-awareness in Autonomous Computing Systems
-PY  - 2023
-M3  - PhD thesis
-PB  - Paderborn University
-UR  - https://digital.ub.uni-paderborn.de/hs/content/titleinfo/7277590/full.pdf
-AN  - P-1b8234d6-f488-5838-b179-15c18144b4c0
-ER  - 
-
 TY  - CPAPER
 ID  - Hansmeier2022Integrating
-AU  - Hansmeier, Tobias
-AU  - Platzner, Michael
+AU  - Hansmeier, Tim
+AU  - Platzner, Marco
 A2  - Laredo, Juan Luis Jiménez
 A2  - Hidalgo, José Ignacio
 A2  - Babaagba, Kehinde Oluwatoyin
@@ -17474,6 +17733,17 @@ SN  - 0302-9743
 DO  - 10.1007/978-3-031-02462-7_25
 UR  - https://doi.org/10.1007/978-3-031-02462-7_25
 AN  - P-d78c641f-de44-5392-a5bb-f31b72ada615
+ER  - 
+
+TY  - THES
+ID  - Hansmeier2023XCS
+AU  - Hansmeier, Tim
+TI  - XCS for Self-awareness in Autonomous Computing Systems
+PY  - 2023
+M3  - PhD thesis
+PB  - Paderborn University
+UR  - https://digital.ub.uni-paderborn.de/hs/content/titleinfo/7277590/full.pdf
+AN  - P-1b8234d6-f488-5838-b179-15c18144b4c0
 ER  - 
 
 TY  - CPAPER
@@ -17855,31 +18125,6 @@ UR  - https://doi.org/10.1109/cw.2004.35
 AN  - P-37320089-6dac-5a91-8e56-d3667508d51f
 ER  - 
 
-TY  - CHAP
-ID  - Heider2022Investigating
-AU  - Heider, Martin
-AU  - Stegherr, Hannes
-AU  - Wurth, Jan
-AU  - Sraj, Rok
-AU  - Hähner, Jürgen
-A2  - Mernik, Marjan
-A2  - Eftimov, Tome
-A2  - Črepinšek, Matej
-TI  - Investigating the Impact of Independent Rule Fitnesses in a Learning Classifier System
-T2  - Bioinspired Optimization Methods and Their Applications (BIOMA 2022)
-T3  - Lecture Notes in Computer Science
-PY  - 2022
-VL  - 13627
-SP  - 142
-EP  - 156
-PB  - Springer International Publishing
-SN  - 978-3-031-21093-8
-SN  - 0302-9743
-DO  - 10.1007/978-3-031-21094-5_11
-UR  - https://doi.org/10.1007/978-3-031-21094-5_11
-AN  - P-4dbdab63-0c67-5d53-8c99-79e282106278
-ER  - 
-
 TY  - GEN
 ID  - Heider2020SupRB
 AU  - Heider, Michael
@@ -17979,6 +18224,31 @@ SN  - 978-989-758-611-8
 DO  - 10.5220/0011542000003332
 UR  - https://doi.org/10.5220/0011542000003332
 AN  - P-890e1a3b-2e63-5c2b-86d8-c46dd8a2fc9d
+ER  - 
+
+TY  - CHAP
+ID  - Heider2022Investigating
+AU  - Heider, Michael
+AU  - Stegherr, Helena
+AU  - Wurth, Jonathan
+AU  - Sraj, Roman
+AU  - Hähner, Jörg
+A2  - Mernik, Marjan
+A2  - Eftimov, Tome
+A2  - Črepinšek, Matej
+TI  - Investigating the Impact of Independent Rule Fitnesses in a Learning Classifier System
+T2  - Bioinspired Optimization Methods and Their Applications (BIOMA 2022)
+T3  - Lecture Notes in Computer Science
+PY  - 2022
+VL  - 13627
+SP  - 142
+EP  - 156
+PB  - Springer International Publishing
+SN  - 978-3-031-21093-8
+SN  - 0302-9743
+DO  - 10.1007/978-3-031-21094-5_11
+UR  - https://doi.org/10.1007/978-3-031-21094-5_11
+AN  - P-4dbdab63-0c67-5d53-8c99-79e282106278
 ER  - 
 
 TY  - GEN
@@ -18514,6 +18784,17 @@ UR  - https://doi.org/10.1145/55674.55686
 AN  - P-d814b246-a467-5598-8cd7-2351aebc7da1
 ER  - 
 
+TY  - THES
+ID  - Hilty1992Prediction
+AU  - Hilty, John A.
+TI  - Prediction of Social Events Using a Classifier System
+PY  - 1992
+M3  - PhD thesis
+PB  - University of Illinois at Urbana-Champaign
+UR  - https://hdl.handle.net/2142/72115
+AN  - P-bbf89bce-7c38-5ddc-95be-c6e4c8406fb3
+ER  - 
+
 TY  - GEN
 ID  - Hinton2007Review
 AU  - Hinton, Fred
@@ -18907,6 +19188,23 @@ EP  - 89
 PB  - Lawrence Erlbaum Associates
 SN  - 0-8058-0159-6
 AN  - P-ed12d0bd-7e97-5957-8079-5f9d82fc6ba3
+ER  - 
+
+TY  - CHAP
+ID  - Holland1988Global
+AU  - Holland, John H.
+TI  - The Global Economy as an Adaptive Process
+T2  - The Economy as an Evolving Complex System
+T3  - Santa Fe Institute Studies in the Sciences of Complexity
+PY  - 1988
+VL  - 5
+SP  - 117
+EP  - 124
+PB  - Addison-Wesley
+SN  - 9780429492846
+DO  - 10.1201/9780429492846-7
+UR  - https://doi.org/10.1201/9780429492846-7
+AN  - P-a3e80384-3676-5720-8867-6c50e6f947e1
 ER  - 
 
 TY  - JOUR
@@ -19556,6 +19854,22 @@ SN  - 0277-786X
 DO  - 10.1117/12.946983
 UR  - https://doi.org/10.1117/12.946983
 AN  - P-ed8403a2-4655-53c8-92bf-fdc8fdfd3a25
+ER  - 
+
+TY  - CPAPER
+ID  - Homaifar2000Biofunctionality
+AU  - Homaifar, Abdollah
+AU  - Hawari, Hani
+AU  - Iran-Nejad, Asghar
+TI  - Using biofunctionality as a novel learning method for intelligent agents
+T2  - Proceedings of the 2000 IEEE International Symposium on Intelligent Control. Held jointly with the 8th IEEE Mediterranean Conference on Control and Automation
+PY  - 2000
+SP  - 345
+EP  - 350
+PB  - IEEE
+DO  - 10.1109/isic.2000.882948
+UR  - https://doi.org/10.1109/isic.2000.882948
+AN  - P-fe44b9a1-f7a5-5ce3-993d-4fd05ca18959
 ER  - 
 
 TY  - CPAPER
@@ -20581,6 +20895,23 @@ UR  - https://doi.org/10.1109/icsmc.1999.825328
 AN  - P-02277815-f6b6-5d74-9ba7-52136762a825
 ER  - 
 
+TY  - JOUR
+ID  - Inglis2000Review
+AU  - Inglis, Ian R.
+TI  - Review: The central role of uncertainty reduction in determining behaviour
+T2  - Behaviour
+PY  - 2000
+VL  - 137
+IS  - 12
+SP  - 1567
+EP  - 1599
+PB  - Brill
+SN  - 0005-7959
+DO  - 10.1163/156853900502727
+UR  - https://doi.org/10.1163/156853900502727
+AN  - P-69c173f6-17a0-5778-b69c-49669484d923
+ER  - 
+
 TY  - CPAPER
 ID  - Inoue2000Agent
 AU  - Inoue, Hiroyasu
@@ -20687,6 +21018,41 @@ AN  - P-c7aaaed5-25e9-5eac-8f4a-55e93b8ca14a
 ER  - 
 
 TY  - CPAPER
+ID  - Inoue2001Fuzzy
+AU  - Inoue, Hiroyuki
+AU  - Hatase, Keita
+AU  - Kamei, Katsuari
+TI  - Fuzzy classifier system using hyper-cone membership functions and rule reduction techniques
+T2  - 10th IEEE International Conference on Fuzzy Systems
+PY  - 2001
+VL  - 2
+SP  - 1436
+EP  - 1439
+PB  - IEEE
+DO  - 10.1109/fuzz.2001.1008929
+UR  - https://doi.org/10.1109/fuzz.2001.1008929
+AN  - P-5c924bd0-770a-52e4-97d1-c0266823d4d4
+ER  - 
+
+TY  - CPAPER
+ID  - Inoue2002Fuzzy
+AU  - Inoue, Hiroyuki
+AU  - Matsuo, Kei
+AU  - Hatase, Keita
+AU  - Kamei, Katsuari
+AU  - Tsukamoto, Mitsuru
+AU  - Miyasaka, Kenji
+TI  - A fuzzy classifier system using hyper-cone membership functions and its application to inverted pendulum control
+T2  - 2002 IEEE International Conference on Systems, Man and Cybernetics
+PY  - 2002
+VL  - 6
+PB  - IEEE
+DO  - 10.1109/icsmc.2002.1175598
+UR  - https://doi.org/10.1109/icsmc.2002.1175598
+AN  - P-5ef9a4ab-5139-517d-adc0-33a1b35c4ff4
+ER  - 
+
+TY  - CPAPER
 ID  - Inoue2008Applying
 AU  - Inoue, Yuhki
 AU  - Sato, Yuji
@@ -20739,6 +21105,22 @@ SN  - 3-540-22344-4
 DO  - 10.1007/978-3-540-24854-5_62
 UR  - https://doi.org/10.1007/978-3-540-24854-5_62
 AN  - P-5567c3df-6494-5bf5-bde7-a48d6928a4ec
+ER  - 
+
+TY  - CPAPER
+ID  - Inoue2004Object
+AU  - Inoue, Yutaka
+AU  - Tohge, Takahiro
+AU  - Iba, Hitoshi
+TI  - Object transportation by two humanoid robots using cooperative learning
+T2  - Proceedings of the 2004 Congress on Evolutionary Computation
+PY  - 2004
+SP  - 1201
+EP  - 1208
+PB  - IEEE
+DO  - 10.1109/cec.2004.1330998
+UR  - https://doi.org/10.1109/cec.2004.1330998
+AN  - P-f2c09a22-ef98-50cf-b60c-f1d8eef7f293
 ER  - 
 
 TY  - JOUR
@@ -22253,6 +22635,22 @@ SN  - 2190-3018
 DO  - 10.1007/978-3-319-30933-0_24
 UR  - https://doi.org/10.1007/978-3-319-30933-0_24
 AN  - P-7c40b183-e0de-54dc-a209-51868dad9eb7
+ER  - 
+
+TY  - CPAPER
+ID  - Kawakami1995Extension
+AU  - Kawakami, Hiroshi
+AU  - Endo, Satoshi
+AU  - Ohuchi, Azuma
+TI  - Extension of the HCS: multiple HCS
+T2  - SICE '95. Proceedings of the 34th SICE Annual Conference. International Session Papers
+PY  - 1995
+SP  - 1615
+EP  - 1618
+PB  - Society of Instrument and Control Engineers (SICE)
+DO  - 10.1109/sice.1995.526978
+UR  - https://doi.org/10.1109/sice.1995.526978
+AN  - P-d2a9fa0b-1815-5ebd-b681-77ded514a1c9
 ER  - 
 
 TY  - CPAPER
@@ -25629,6 +26027,17 @@ UR  - https://doi.org/10.1145/3712255.3735661
 AN  - P-f431f4bb-86dc-5049-b281-2c681034bb65
 ER  - 
 
+TY  - GEN
+ID  - Lanzi2025Approach
+AU  - Lanzi, Pier Luca
+TI  - An Approach to Analyze Niche Evolution in XCS Models
+PY  - 2025
+PB  - arXiv
+DO  - 10.48550/arxiv.2503.18961
+UR  - https://doi.org/10.48550/arxiv.2503.18961
+AN  - P-24b5043a-0166-5be4-87f8-73bd13f0f939
+ER  - 
+
 TY  - JOUR
 ID  - Lanzi2026Computing
 AU  - Lanzi, Pier Luca
@@ -25660,6 +26069,22 @@ SN  - 979-8-4007-2488-6
 DO  - 10.1145/3795101.3814718
 UR  - https://doi.org/10.1145/3795101.3814718
 AN  - P-2355aa04-7afd-5271-ba93-8648b79fa8db
+ER  - 
+
+TY  - CPAPER
+ID  - Lassabe2007New
+AU  - Lassabe, Nicolas
+AU  - Luga, Hervé
+AU  - Duthen, Yves
+TI  - A New Step for Artificial Creatures
+T2  - 2007 IEEE Symposium on Artificial Life
+PY  - 2007
+SP  - 243
+EP  - 250
+PB  - IEEE
+DO  - 10.1109/alife.2007.367803
+UR  - https://doi.org/10.1109/alife.2007.367803
+AN  - P-72a332d3-f109-5563-8648-2cb0e1a100e3
 ER  - 
 
 TY  - JOUR
@@ -25911,6 +26336,24 @@ PB  - American Economic Association
 DO  - 10.1257/aer.89.1.148
 UR  - https://doi.org/10.1257/aer.89.1.148
 AN  - P-a8327a96-783c-56e7-9997-91aee35645a3
+ER  - 
+
+TY  - JOUR
+ID  - Lewis1991Identifying
+AU  - Lewis, Charles Michael
+AU  - Heidorn, P. Bryan
+TI  - Identifying tacit strategies in aircraft maneuvers
+T2  - IEEE Transactions on Systems, Man, and Cybernetics
+PY  - 1991
+VL  - 21
+IS  - 6
+SP  - 1560
+EP  - 1571
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+SN  - 0018-9472
+DO  - 10.1109/21.135697
+UR  - https://doi.org/10.1109/21.135697
+AN  - P-f8579717-e078-5d41-bd6c-dee3d8209118
 ER  - 
 
 TY  - CPAPER
@@ -27950,6 +28393,17 @@ UR  - https://doi.org/10.1007/bfb0029772
 AN  - P-49b87ed8-f09e-5b67-8620-d63cfe1c9f5a
 ER  - 
 
+TY  - CPAPER
+ID  - Mansilla2000MultiObjective
+AU  - Mansilla, Ester Bernadó
+AU  - Garrell i Guiu, Josep Maria
+TI  - MultiObjective Learning in a Genetic Classifier System (MOLeCS)
+T2  - 3r Congrés Català d'Intel·ligència Artificial (CCIA 2000)
+PY  - 2000
+UR  - https://hdl.handle.net/20.500.14342/2857
+AN  - P-87693fbe-cb2d-5f9d-996d-87e1db782142
+ER  - 
+
 TY  - CHAP
 ID  - Mansilla1999Study
 AU  - Mansilla, Ester Bernadó i
@@ -28683,6 +29137,21 @@ UR  - https://doi.org/10.1109/naecon.1989.40288
 AN  - P-ae9324ad-c760-59b8-9a86-6fbdb5e253a5
 ER  - 
 
+TY  - CPAPER
+ID  - McAulay1991Inductive
+AU  - McAulay, Alastair D.
+AU  - Oh, Jae Chan
+TI  - Inductive character learning and classification with genetic algorithms
+T2  - IEEE International Conference on Systems Engineering
+PY  - 1991
+SP  - 363
+EP  - 366
+PB  - IEEE
+DO  - 10.1109/icsyse.1991.161153
+UR  - https://doi.org/10.1109/icsyse.1991.161153
+AN  - P-68a7a78f-35b5-5e58-b7b8-32cb7b317c4c
+ER  - 
+
 TY  - JOUR
 ID  - McAulay1994Improving
 AU  - McAulay, Alastair D.
@@ -29008,6 +29477,25 @@ SN  - 1460-7425
 AN  - P-17c0bc08-f149-5689-bb9a-fe5b38df15c9
 ER  - 
 
+TY  - JOUR
+ID  - Miles2002Deriving
+AU  - Miles, John C.
+AU  - Peggs, T.
+AU  - Moore, Carolynne J.
+TI  - Deriving reservoir operating policies using classifier systems
+T2  - Civil Engineering and Environmental Systems
+PY  - 2002
+VL  - 19
+IS  - 4
+SP  - 285
+EP  - 310
+PB  - Informa UK Limited
+SN  - 1028-6608
+DO  - 10.1080/10286600215049
+UR  - https://doi.org/10.1080/10286600215049
+AN  - P-0c5ce618-2f38-5e52-ab12-dc07682d8b44
+ER  - 
+
 TY  - RPRT
 ID  - Miller1989Dynamical
 AU  - Miller, John H.
@@ -29313,6 +29801,22 @@ TI  - Classifier systems with a constant-profile bucket brigade
 T2  - Collected Abstracts for the First International Workshop on Learning Classifier System (IWLCS92)
 PY  - 1992
 AN  - P-6b192c0b-103d-5f35-918c-4c16eb9ff400
+ER  - 
+
+TY  - JOUR
+ID  - MontoroPons2000Social
+AU  - Montoro-Pons, Juan D.
+AU  - García-Sobrecases, Francisco
+TI  - Social learning by means of classifier systems and the provision of a public good
+T2  - Fuzzy Economic Review
+PY  - 2000
+VL  - 5
+IS  - 1
+PB  - International Association for Fuzzy Sets Management and Economy (SIGEF)
+SN  - 1136-0593
+DO  - 10.25102/fer.2000.01.02
+UR  - https://doi.org/10.25102/fer.2000.01.02
+AN  - P-fe7235df-e974-5db5-8b79-9c306f2a6aaa
 ER  - 
 
 TY  - CPAPER
@@ -29911,6 +30415,23 @@ PB  - Informa UK Limited
 DO  - 10.1080/03081070903453735
 UR  - https://doi.org/10.1080/03081070903453735
 AN  - P-fbe93511-5988-50ad-8306-73e4070ab241
+ER  - 
+
+TY  - CPAPER
+ID  - Nagahashi1995Competition
+AU  - Nagahashi, Hiroshi
+AU  - Niwa, Akihiro
+AU  - Agui, Takeshi
+TI  - Competition and mutualism in a simulation of adaptive artificial organisms
+T2  - Proceedings of 1995 IEEE International Conference on Evolutionary Computation
+PY  - 1995
+VL  - 2
+SP  - 695
+EP  - 700
+PB  - IEEE
+DO  - 10.1109/icec.1995.487469
+UR  - https://doi.org/10.1109/icec.1995.487469
+AN  - P-e15f464a-3b7f-5d72-b0e4-61508632468d
 ER  - 
 
 TY  - CPAPER
@@ -30543,6 +31064,18 @@ SN  - 1089-778X
 DO  - 10.1109/tevc.2020.2994314
 UR  - https://doi.org/10.1109/tevc.2020.2994314
 AN  - P-2edae5db-e83d-52fc-aa6f-7ac9e8fdfa47
+ER  - 
+
+TY  - THES
+ID  - Nandhakwang2003Optimizing
+AU  - Nandhakwang, Teeranan
+TI  - Optimizing Web server load distribution with evolutionary computation
+PY  - 2003
+M3  - PhD thesis
+PB  - Florida Institute of Technology
+SN  - 978-0-496-28863-2
+UR  - https://www.proquest.com/docview/288255420
+AN  - P-61e24470-10aa-59ce-91c4-58067c6f5117
 ER  - 
 
 TY  - JOUR
@@ -31680,9 +32213,9 @@ ER  -
 TY  - CPAPER
 ID  - Orhand2022Accurate
 AU  - Orhand, Romain
-AU  - Jeannin-Girardon, Agnès
-AU  - Parrend, Philippe
-AU  - Collet, Philippe
+AU  - Jeannin-Girardon, Anne
+AU  - Parrend, Pierre
+AU  - Collet, Pierre
 A2  - Medvet, Eric
 A2  - Pappa, Gisele
 A2  - Xue, Bing
@@ -32565,29 +33098,6 @@ UR  - https://doi.org/10.1145/3638530.3654308
 AN  - P-c77ee03f-5501-58d8-a898-58f35f31ba50
 ER  - 
 
-TY  - CPAPER
-ID  - Paetzel2024Measuring
-AU  - Paetzel, David
-AU  - Nordsieck, Richard
-AU  - Haehner, Joeg
-A2  - Smith, Stephen
-A2  - Correia, João
-A2  - Cintrano, Christian
-TI  - Measuring Similarities in Model Structure of Metaheuristic Rule Set Learners
-T2  - Applications of Evolutionary Computation, EvoApplications 2024, Pt II
-T3  - Lecture Notes in Computer Science
-PY  - 2024
-VL  - 14635
-SP  - 256
-EP  - 272
-PB  - Springer Nature Switzerland
-SN  - 978-3-031-56854-1
-SN  - 0302-9743
-DO  - 10.1007/978-3-031-56855-8_16
-UR  - https://doi.org/10.1007/978-3-031-56855-8_16
-AN  - P-b6401968-a6f5-5afb-a3e2-755e1c7d52cb
-ER  - 
-
 TY  - JOUR
 ID  - Pakraei2018Introduction
 AU  - Pakraei, Ahmad Reza
@@ -33051,6 +33561,29 @@ SN  - 979-8-4007-0495-6
 DO  - 10.1145/3638530.3664178
 UR  - https://doi.org/10.1145/3638530.3664178
 AN  - P-840b805b-6d09-56c5-99a5-5f0c52052a4a
+ER  - 
+
+TY  - CPAPER
+ID  - Paetzel2024Measuring
+AU  - Pätzel, David
+AU  - Nordsieck, Richard
+AU  - Hähner, Jörg
+A2  - Smith, Stephen
+A2  - Correia, João
+A2  - Cintrano, Christian
+TI  - Measuring Similarities in Model Structure of Metaheuristic Rule Set Learners
+T2  - Applications of Evolutionary Computation, EvoApplications 2024, Pt II
+T3  - Lecture Notes in Computer Science
+PY  - 2024
+VL  - 14635
+SP  - 256
+EP  - 272
+PB  - Springer Nature Switzerland
+SN  - 978-3-031-56854-1
+SN  - 0302-9743
+DO  - 10.1007/978-3-031-56855-8_16
+UR  - https://doi.org/10.1007/978-3-031-56855-8_16
+AN  - P-b6401968-a6f5-5afb-a3e2-755e1c7d52cb
 ER  - 
 
 TY  - CHAP
@@ -34297,6 +34830,21 @@ EP  - 91
 PB  - Morgan Kaufmann
 SN  - 1-55860-299-2
 AN  - P-45aed422-474f-5558-84ee-a737e3f4ee92
+ER  - 
+
+TY  - CPAPER
+ID  - Randrianasolo2012Artificial
+AU  - Randrianasolo, Arisoa S.
+AU  - Pyeatt, Larry D.
+TI  - An Artificial Immune System Based on Holland's Classifier as Network Intrusion Detection
+T2  - 2012 11th International Conference on Machine Learning and Applications
+PY  - 2012
+SP  - 504
+EP  - 507
+PB  - IEEE
+DO  - 10.1109/icmla.2012.92
+UR  - https://doi.org/10.1109/icmla.2012.92
+AN  - P-dd13fcf2-581e-5ff8-ac6e-84419ca99db4
 ER  - 
 
 TY  - JOUR
@@ -36094,6 +36642,22 @@ AN  - P-6df9e41f-9a76-5743-b8fe-95cbe664dcbc
 ER  - 
 
 TY  - CPAPER
+ID  - Sanchis1997Learning
+AU  - Sanchis, Araceli
+AU  - Molina, José M.
+AU  - Isasi, Pedro
+TI  - Learning reactive behavior for autonomous robots using classifier systems
+T2  - Spatiotemporal Models in Biological and Artificial Systems
+T3  - Frontiers in Artificial Intelligence and Applications
+PY  - 1997
+VL  - 37
+SP  - 152
+EP  - 159
+PB  - IOS Press
+AN  - P-4f17bedf-28d2-5380-b08b-44036830c14c
+ER  - 
+
+TY  - CPAPER
 ID  - Sanchis1999Knowledge
 AU  - Sanchis, Araceli
 AU  - Molina, José M.
@@ -37667,6 +38231,20 @@ AN  - P-726d6f00-483b-5cc1-9793-c34114b36d78
 ER  - 
 
 TY  - CPAPER
+ID  - Sen1994Representational
+AU  - Sen, Sandip
+TI  - Representational effects in a simple classifier system
+T2  - Proceedings of the 1994 ACM Symposium on Applied Computing (SAC '94)
+PY  - 1994
+SP  - 206
+EP  - 211
+PB  - ACM Press
+DO  - 10.1145/326619.326723
+UR  - https://doi.org/10.1145/326619.326723
+AN  - P-9431febf-60c3-5996-99a7-72b5b3bbe408
+ER  - 
+
+TY  - CPAPER
 ID  - Sen1996Modelling
 AU  - Sen, Sandip
 TI  - Modelling human categorization by a simple classifier system
@@ -38983,6 +39561,24 @@ AN  - P-1f4698b5-80c2-53b5-8154-700e74e30bb0
 ER  - 
 
 TY  - CPAPER
+ID  - Shiose1998Dynamics
+AU  - Shiose, Takayuki
+AU  - Sawaragi, Tetsuo
+AU  - Katai, Osamu
+AU  - Okada, Michio
+TI  - Dynamics of reciprocal learning by bi-referential model within multiagent systems
+T2  - SMC'98 Conference Proceedings. 1998 IEEE International Conference on Systems, Man, and Cybernetics
+PY  - 1998
+VL  - 4
+SP  - 4045
+EP  - 4050
+PB  - IEEE
+DO  - 10.1109/icsmc.1998.726722
+UR  - https://doi.org/10.1109/icsmc.1998.726722
+AN  - P-b9716c00-032b-536f-abd4-855d34395225
+ER  - 
+
+TY  - CPAPER
 ID  - Shiose2000Extended
 AU  - Shiose, Takayuki
 AU  - Sawaragi, Tetsuo
@@ -39122,8 +39718,8 @@ TY  - CPAPER
 ID  - Shiraishi2022Inheritance
 AU  - Shiraishi, Hiroki
 AU  - Hayamizu, Yohei
-AU  - Nakari, Iku
-AU  - Sato, Hiroyasu
+AU  - Nakari, Iko
+AU  - Satō, Hiroyuki
 AU  - Takadama, Keiki
 A2  - Laredo, Juan Luis Jiménez
 A2  - Hidalgo, José Ignacio
@@ -41424,7 +42020,7 @@ ER  -
 TY  - CPAPER
 ID  - Stein2017Self
 AU  - Stein, Anthony
-AU  - Rudolph, Stephan
+AU  - Rudolph, Stefan
 AU  - Tomforde, Sven
 AU  - Hähner, Jörg
 A2  - Sabourin, Christophe
@@ -42104,6 +42700,17 @@ UR  - https://doi.org/10.1093/bioinformatics/btn050
 AN  - P-b93034ac-a0b0-5782-9671-3ad356b593b8
 ER  - 
 
+TY  - THES
+ID  - Stout2009Predicting
+AU  - Stout, Michael
+TI  - Predicting structural properties of proteins with learning classifier systems
+PY  - 2009
+M3  - PhD thesis
+PB  - University of Nottingham
+UR  - https://www.proquest.com/docview/899745047
+AN  - P-53460ddc-65e2-51f9-8452-6aa2dc15d16b
+ER  - 
+
 TY  - JOUR
 ID  - Stout2009Prediction
 AU  - Stout, Michael
@@ -42404,6 +43011,23 @@ AN  - P-9b2c3fe7-b3ef-50bd-a839-429ce052b6eb
 ER  - 
 
 TY  - CPAPER
+ID  - Svinin1999Reinforcement
+AU  - Svinin, Mikhail M.
+AU  - Yamada, Kazuaki
+AU  - Ueda, Kanji
+TI  - Reinforcement learning approach to acquisition of stable gaits for locomotion robots
+T2  - IEEE SMC'99 Conference Proceedings. 1999 IEEE International Conference on Systems, Man, and Cybernetics
+PY  - 1999
+VL  - 6
+SP  - 936
+EP  - 941
+PB  - IEEE
+DO  - 10.1109/icsmc.1999.816678
+UR  - https://doi.org/10.1109/icsmc.1999.816678
+AN  - P-c829637d-216b-54cc-baf1-bd418e3fe3e1
+ER  - 
+
+TY  - CPAPER
 ID  - Svinin2000Initial
 AU  - Svinin, Mikhail M.
 AU  - Kojima, Fumihiro
@@ -42439,6 +43063,26 @@ SN  - 0954-1810
 DO  - 10.1016/s0954-1810(01)00027-9
 UR  - https://doi.org/10.1016/s0954-1810(01)00027-9
 AN  - P-cb5e6b17-2927-5db7-99dc-6f207cd15a12
+ER  - 
+
+TY  - JOUR
+ID  - Symeonidis2005Biotope
+AU  - Symeonidis, Andreas L.
+AU  - Valtos, Evangelos
+AU  - Seroglou, Seraphim
+AU  - Mitkas, Pericles A.
+TI  - Biotope: An Integrated Framework for Simulating Distributed Multiagent Computational Systems
+T2  - IEEE Transactions on Systems, Man, and Cybernetics - Part A: Systems and Humans
+PY  - 2005
+VL  - 35
+IS  - 3
+SP  - 420
+EP  - 432
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+SN  - 1083-4427
+DO  - 10.1109/tsmca.2005.846406
+UR  - https://doi.org/10.1109/tsmca.2005.846406
+AN  - P-f58b7cb3-d8b2-5139-96b1-7dd5f50addc2
 ER  - 
 
 TY  - CPAPER
@@ -44100,6 +44744,23 @@ UR  - https://doi.org/10.1007/978-3-0348-0130-0_21
 AN  - P-fbec51d9-f45a-53ff-b720-0f9ca5c477dc
 ER  - 
 
+TY  - CPAPER
+ID  - Tomforde2011Restricted
+AU  - Tomforde, Sven
+AU  - Brameshuber, Andreas
+AU  - Hähner, Jörg
+AU  - Müller-Schloer, Christian
+TI  - Restricted on-line learning in real-world systems
+T2  - 2011 IEEE Congress of Evolutionary Computation (CEC)
+PY  - 2011
+SP  - 1628
+EP  - 1635
+PB  - IEEE
+DO  - 10.1109/cec.2011.5949810
+UR  - https://doi.org/10.1109/cec.2011.5949810
+AN  - P-62908339-de51-5695-ac47-36de6595848c
+ER  - 
+
 TY  - CHAP
 ID  - Tomlinson1998Corporate
 AU  - Tomlinson, Andy
@@ -44322,6 +44983,24 @@ SN  - 1557-3958
 DO  - 10.4018/ijcini.2014100102
 UR  - https://doi.org/10.4018/ijcini.2014100102
 AN  - P-406f4e49-76e2-51b2-b385-8e36af5acb0f
+ER  - 
+
+TY  - CPAPER
+ID  - Torki2007Adaptive
+AU  - Torki, Samir
+AU  - Torguet, Patrice
+AU  - Sanza, Cédric
+TI  - Adaptive Classifier System-Based Dead Reckoning
+T2  - Eurographics Symposium on Virtual Environments (IPT-EGVE 2007)
+PY  - 2007
+SP  - 101
+EP  - 108
+PB  - The Eurographics Association
+SN  - 978-3-905674-02-6
+SN  - 1727-530X
+DO  - 10.2312/egve/ipt_egve2007/101-108
+UR  - https://doi.org/10.2312/egve/ipt_egve2007/101-108
+AN  - P-0e951fbd-79ec-53d5-8afe-d4e37f29ff12
 ER  - 
 
 TY  - CPAPER
@@ -47417,6 +48096,25 @@ UR  - https://doi.org/10.1109/agents.2019.8929148
 AN  - P-3d8042c2-0cf3-5175-8ed1-9a2478e706ea
 ER  - 
 
+TY  - JOUR
+ID  - Wang2020AI
+AU  - Wang, Fan
+AU  - Lin, Junqin
+AU  - Wei, Lijian
+TI  - An AI Model for Oil Volatility Forecasting
+T2  - IEEE Intelligent Systems
+PY  - 2020
+VL  - 35
+IS  - 3
+SP  - 62
+EP  - 70
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
+SN  - 1541-1672
+DO  - 10.1109/mis.2020.2972544
+UR  - https://doi.org/10.1109/mis.2020.2972544
+AN  - P-32054fa3-244d-586d-a697-efc8b975b452
+ER  - 
+
 TY  - THES
 ID  - Wang1992Application
 AU  - Wang, Frieda H.
@@ -47425,6 +48123,18 @@ PY  - 1992
 PB  - Washington University in St. Louis
 UR  - https://search.proquest.com/openview/fda56498819c0279b2a5435f06022149/1?pq-origsite=gscholar&cbl=18750&diss=y
 AN  - P-8a45d6b9-81ff-563d-8203-754028916eec
+ER  - 
+
+TY  - THES
+ID  - Wang2017Model
+AU  - Wang, Jue
+TI  - A Model of Diffusion of Digital Information Goods: Roles of a Key Agent
+PY  - 2017
+M3  - PhD thesis
+PB  - George Mason University
+SN  - 978-0-355-26688-7
+UR  - https://www.proquest.com/docview/1937505682
+AN  - P-b7dcf622-6c3f-5e0f-b5e4-44b07a199e7d
 ER  - 
 
 TY  - CPAPER
@@ -49659,6 +50369,21 @@ AU  - Terano, Takao
 TI  - Knowledge acquisition by a learning classifier system in a dynamic environment
 PY  - 1994
 AN  - P-52ac917b-8b20-5a98-9182-b090b062d5ff
+ER  - 
+
+TY  - CPAPER
+ID  - Young1993Nonmonotonic
+AU  - Young, Alex
+AU  - Sattar, Abdul
+TI  - Nonmonotonic inheritance reasoning in classifiers
+T2  - Proceedings 1993 The First New Zealand International Two-Stream Conference on Artificial Neural Networks and Expert Systems
+PY  - 1993
+SP  - 160
+EP  - 162
+PB  - IEEE Computer Society Press
+DO  - 10.1109/annes.1993.323055
+UR  - https://doi.org/10.1109/annes.1993.323055
+AN  - P-06b5a176-ba70-57d4-b325-f428f098a548
 ER  - 
 
 TY  - JOUR

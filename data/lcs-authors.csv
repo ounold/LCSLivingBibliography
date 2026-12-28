@@ -1,13 +1,13 @@
 author,publications
 "Bull, Larry",148
-"Butz, Martin Volker",111
+"Butz, Martin Volker",112
 "Takadama, Keiki",110
-"Lanzi, Pier Luca",107
+"Lanzi, Pier Luca",108
 "Browne, William Neil Longbourne",105
 "Goldberg, David E.",88
 "Kovacs, Tim",65
 "Wilson, Stewart W.",62
-"Hähner, Jörg",54
+"Hähner, Jörg",55
 "Urbanowicz, Ryan John",54
 "Bacardit, Jaume",50
 "Nakata, Masaya",46
@@ -17,17 +17,17 @@ author,publications
 "Zhang, Meng-Jie",42
 "Smith, Robert Elliott",41
 "Iqbal, Muhammad",38
-"Fogarty, Terence C.",36
+"Fogarty, Terence C.",37
 "Terano, Takao",36
 "Orriols-Puig, Albert",35
 "Shimohara, Katsunori",35
 "Carse, Brian",34
+"Sigaud, Olivier",33
 "Moore, Jason H.",32
-"Sigaud, Olivier",31
 "Abbass, Hussein A.",30
+"Holland, John H.",29
 "Dorigo, Marco",28
 "Heider, Michael",28
-"Holland, John H.",28
 "Loiacono, Daniele",28
 "Stein, Anthony",28
 "Krasnogor, Natalio",27
@@ -35,16 +35,16 @@ author,publications
 "Stolzmann, Wolfgang",26
 "Pätzel, David",25
 "Satō, Hiroyuki",25
+"Shafi, Kamran",25
 "Shiraishi, Hiroki",25
 "Chen, An-Pin",24
-"Shafi, Kamran",24
-"Tomforde, Sven",22
-"Garrell, Josep Maria",21
+"Tomforde, Sven",23
+"Garrell, Josep Maria",22
 "Grefenstette, John J.",21
 "Stalph, Patrick O.",21
 "Barry, Alwyn M.",20
+"Homaifar, Abdollah",20
 "Sastry, Kumara",20
-"Homaifar, Abdollah",19
 "Bonarini, Andrea",18
 "Hamzeh, Ali",18
 "Bagnall, Anthony J.",17
@@ -56,23 +56,24 @@ author,publications
 "Siddique, Abubakar",17
 "Tatsumi, Takato",17
 "Forrest, Stephanie",16
+"Lokan, Chris",16
 "Pipe, Anthony G.",16
 "Valenzuela-Rendón, Manuel",16
 "Gérard, Pierre",15
 "Hsiao, Tzu-Chien",15
 "Hurst, Jacob",15
-"Lokan, Chris",15
 "Rahmani, Adel T.",15
+"Rejeb, Lilia",15
 "Ishibuchi, Hisao",14
+"Katai, Osamu",14
 "Nakasuka, Shinichi",14
-"Rejeb, Lilia",14
 "Riolo, Rick L.",14
 "Stone, Christopher",14
 "Dam, Hai Huong (Helen)",13
+"Duthen, Yves",13
 "Gao, Yang",13
-"Katai, Osamu",13
 "Santos, Manuel Filipe",13
-"Duthen, Yves",12
+"Al-Sharafat, Wafa' Slaibi",12
 "Hayashida, Tomohiro",12
 "Liu, Yi",12
 "Nishizaki, Ichiro",12
@@ -80,46 +81,47 @@ author,publications
 "Sette, Stefan",12
 "Shao, Jie",12
 "Tomlinson, Andy",12
-"Al-Sharafat, Wafa' Slaibi",11
 "Davis, Lawrence",11
+"Énée, Gilles",11
 "Hercog, Luis Miramontes",11
 "Herkersdorf, Andreas",11
+"Inoue, Hiroyasu",11
 "Kharbat, Faten F.",11
+"Sanza, Cédric",11
 "Schmeck, Hartmut",11
+"Sen, Sandip",11
 "Seredyński, Franciszek",11
+"Stout, Michael",11
 "Tamee, Kreangsak",11
 "Von Zuben, Fernando José",11
 "Xue, Bing",11
-"Énée, Gilles",10
 "Hayamizu, Yohei",10
 "Herrera, Francisco",10
+"Isasi, Pedro",10
 "Kirley, Michael",10
+"Molina, José M.",10
 "Muruzábal, Jorge",10
 "Nguyen, Trung Bao",10
 "Rosenbauer, Lukas",10
-"Sanza, Cédric",10
+"Sanchis, Araceli",10
 "Schulenburg, Sonia",10
-"Sen, Sandip",10
 "Starita, Antonina",10
 "Stegherr, Helena",10
-"Stout, Michael",10
 "Wada, Atsushi",10
 "Westerdale, Thomas H.",10
 "Abedini, Mani",9
 "Arif, Muhammad Hassan",9
 "Chen, Liang-Yu",9
+"Debie, Essam Soliman",9
 "Escazut, Cathy",9
 "Hirst, Jonathan D.",9
-"Inoue, Hiroyasu",9
-"Isasi, Pedro",9
 "Knittel, Anthony",9
 "Kozłowski, Norbert",9
 "Lee, Po-Ming",9
 "Mehra, Raman K.",9
-"Molina, José M.",9
+"Mitkas, Pericles A.",9
 "Nazmi, Shabnam",9
 "Ross, Peter D.",9
-"Sanchis, Araceli",9
 "Schönberner, Connor",9
 "Smith, Stephen F.",9
 "Wyatt, David F.",9
@@ -129,16 +131,17 @@ author,publications
 "Ben Said, Lamjed",8
 "Boullart, Luc",8
 "Cho, Sung Bae",8
-"Debie, Essam Soliman",8
 "Dike, Bruce A.",8
 "Franco, María A.",8
 "French, Tim",8
 "Hashemi, Sattar",8
+"Iba, Hitoshi",8
 "Landau, Samuel",8
 "Marzukhi, Syahaneim",8
-"Mitkas, Pericles A.",8
+"Müller-Schloer, Christian",8
 "Munro, Alistair",8
 "Odeh, Mohammed H.",8
+"Oh, Jae Chan",8
 "O’Hara, Toby",8
 "Ravichandran, Bharadwaj",8
 "Richards, Robert A.",8
@@ -161,14 +164,11 @@ author,publications
 "Hansmeier, Tim",7
 "Horn, Jeffrey D.",7
 "Howard, Gerard David",7
-"Iba, Hitoshi",7
 "Jeannin-Girardon, Anne",7
 "Maurer, Florian",7
-"Müller-Schloer, Christian",7
 "Neri, Filippo",7
 "Nievola, Julio Cesar",7
 "Nordsieck, Richard",7
-"Oh, Jae Chan",7
 "Orhand, Romain",7
 "Paton, Ray C.",7
 "Segovia, Javier",7
@@ -200,10 +200,12 @@ author,publications
 "Mellor, Drew",6
 "Meyer, Jean-Arcady",6
 "Montanari, Daniele",6
+"Moore, Carolynne Jane",6
 "Oates, Martin John",6
 "Parrend, Pierre",6
 "Patel, Mukesh J.",6
 "Pelikán, Martin",6
+"Péroumalnaïk, Mathias",6
 "Ramos, Félix F.",6
 "Ramos, Marco Antonio",6
 "Rojanavasu, Pornthep",6
@@ -256,20 +258,20 @@ author,publications
 "Kurahashi, Setsuya",5
 "Li, Jianxin",5
 "Louis, Sushil J.",5
+"Luga, Hervé",5
 "Mach, Marián",5
 "Malhotra, Ruchika",5
 "Marshall, James A. R.",5
 "Martínez, Ivette C.",5
 "Matsushima, Hiroyasu",5
+"Merrick, Kathryn Elizabeth",5
 "Mohan, Chilukuri Krishna",5
-"Moore, Carolynne Jane",5
 "Moschoyiannis, Sotiris K.",5
 "Murata, Junichi",5
 "Nakaoka, Ken",5
 "Pacher, Mathias",5
 "Parmee, Ian C.",5
 "Passaro, Alessandro",5
-"Péroumalnaïk, Mathias",5
 "Picault, Sébastien",5
 "Platzner, Marco",5
 "Richter, Urban",5
@@ -283,6 +285,7 @@ author,publications
 "Stoean, Cătălin",5
 "Tadokoro, Masakazu",5
 "Takano, Hirotaka",5
+"Ueda, Kanji",5
 "Vargas, Patricia Amancio",5
 "Vasilyev, Alexey S.",5
 "Vlachos, Costas",5
@@ -295,6 +298,7 @@ author,publications
 "Yan, Xuyang",5
 "Zheng, Jiangbin",5
 "Abbasi, Mahdi",4
+"Abu Zitar, Raed",4
 "Alayón, Silvia",4
 "Ball, Nigel R.",4
 "Baneamoon, Saeed Mohammed",4
@@ -324,6 +328,7 @@ author,publications
 "Golobardes, Elisabet",4
 "Görlich-Bucher, Markus",4
 "Gregory, Richard I.",4
+"Guessoum, Zahia",4
 "Guillot, Agnès",4
 "Hamagami, Tomoki",4
 "Hashiyama, Tomonori",4
@@ -343,9 +348,7 @@ author,publications
 "Li, Guoqiang",4
 "Liu, Shumei",4
 "Luengo, Julián",4
-"Luga, Hervé",4
 "McMullin, Barry",4
-"Merrick, Kathryn Elizabeth",4
 "Miles, Roger",4
 "Mitchell, George G.",4
 "Moriwake, Keita",4
@@ -355,6 +358,7 @@ author,publications
 "Naqvi, Syed Saud",4
 "Neves, José",4
 "Novak, Damijan",4
+"Okada, Michio",4
 "Olson, Randal S.",4
 "O’Reilly, Una-May",4
 "Palmer, Mark",4
@@ -377,11 +381,11 @@ author,publications
 "Scott, Dan",4
 "Semeraro, Giovanni",4
 "Serra, Roberto",4
+"Svinin, Mikhail M.",4
 "Toledo, Pedro",4
 "Troc, Maciej",4
 "Twardowski, Kirk Edward",4
 "Udomthanapong, Sornchai",4
-"Ueda, Kanji",4
 "Uroukov, Ivan S.",4
 "Whittley, Ian M.",4
 "Wilson, James A.",4
@@ -439,7 +443,6 @@ author,publications
 "Gallagher, Marcus",3
 "Geyer-Schulz, Andreas",3
 "Gu, Da-Qian",3
-"Guessoum, Zahia",3
 "Habibi, Jafar",3
 "Hagras, Hani",3
 "Hajiri, Koichiro",3
@@ -453,12 +456,14 @@ author,publications
 "Huang, Dijia",3
 "Huang, Jian",3
 "Hunjet, Robert",3
+"Inoue, Yutaka",3
 "Ishikawa, Yasushi",3
 "Jia, Peifa",3
 "Johnson, Teresa R.",3
 "Jordan, Tobias",3
 "Kaczmarek, Agnieszka",3
 "Kalra, Angad",3
+"Kamei, Katsuari",3
 "Kamoun, Malek",3
 "Karr, Charles L.",3
 "Khan, Asad I.",3
@@ -482,8 +487,10 @@ author,publications
 "Marcelli, Angelo",3
 "Masood, Zafar",3
 "Matsumoto, Kazuma",3
+"McAulay, Alastair D.",3
 "Melhuish, Chris",3
 "Melo, Alba C.",3
+"Merkley, Gary P.",3
 "Miller, John H.",3
 "Mitlöhner, Johann",3
 "Mohamadi, Hamid",3
@@ -494,9 +501,10 @@ author,publications
 "Nasim, Muhammad Fawad",3
 "Nguyen, Thach Huy",3
 "Nomura, Tatsuya",3
-"Okada, Michio",3
+"Ohuchi, Azuma",3
 "Ono, Norihiko",3
 "Otto, James Robert",3
+"Padois, Vincent",3
 "Pakath, Ramakrishnan",3
 "Pezzulo, Giovanni",3
 "Preuss, Mike",3
@@ -515,20 +523,22 @@ author,publications
 "Sancho-Asensio, Andreu",3
 "Sarkar, Bikash Kanti",3
 "Sato, Keiji",3
+"Sawaragi, Tetsuo",3
 "Schaeffer, Jonathan",3
 "Schnepf, Uwe",3
 "Schröder, Gijs",3
 "Shi, Liang-Dong",3
 "Shi, Ying-Huan",3
+"Shiose, Takayuki",3
 "Skinner, Bradley T.",3
 "Smith, Phillip",3
 "Srinil, Phaitoon",3
 "Steneck, Robert S.",3
-"Svinin, Mikhail M.",3
 "Tang, Wen Jun",3
 "Taura, Toshiharu",3
 "Textor, Johannes C.",3
 "Tharakunnel, Kurian K.",3
+"Tohge, Takahiro",3
 "Tran, Trung Hau",3
 "Traus, Ivan",3
 "Ventura, Sebastián",3
@@ -549,8 +559,8 @@ author,publications
 "Abbas, Saram",2
 "Abbasi, Ehsan",2
 "Abdelkarim, Chedi",2
+"Abe, Yoshihiro",2
 "Abelha, António",2
-"Abu Zitar, Raed",2
 "Adhikari, Kabita",2
 "Afanasyeva, Helen",2
 "Aggarwal, Swati",2
@@ -606,6 +616,7 @@ author,publications
 "Chetouani, Mohamed",2
 "Chi, Hung-Ming",2
 "Chiba, Kazuhisa",2
+"Chittaladakorn, Suwatana",2
 "Chu, Xing-Chen",2
 "Chu, Yen-Wei",2
 "Cielecki, Łukasz",2
@@ -668,6 +679,8 @@ author,publications
 "Hartmann, Uwe Herbert",2
 "Hasegawa, Satoshi",2
 "Hatam, Ahmad",2
+"Hatase, Keita",2
+"Hawari, Hani",2
 "Hayden, Anne",2
 "Hayes, Linda J.",2
 "Hayes, Peter S.",2
@@ -699,8 +712,10 @@ author,publications
 "Husbands, Philip",2
 "Iacca, Giovanni",2
 "Ibarguren, Igor",2
+"Imai, Jun",2
 "Inoue, Yuhki",2
-"Inoue, Yutaka",2
+"Iran-Nejad, Asghar",2
+"Ivaldi, Serena",2
 "Jaffar, Arfan",2
 "Jain, Lakhmi C.",2
 "Javadi, Bahman",2
@@ -713,6 +728,7 @@ author,publications
 "Kasahara, Hitomi",2
 "Katebi, Seraj D.",2
 "Kaufmann, Paul",2
+"Kawakami, Hiroshi",2
 "Kendall, Graham",2
 "Kersula, Michael E.",2
 "Khosravi, Mohammad R.",2
@@ -721,6 +737,7 @@ author,publications
 "Klügl, Franziska",2
 "Kneissler, Jan",2
 "Kohout, Karel",2
+"Konishi, Masami",2
 "Konishi, Tadataka",2
 "Kozlova, Olga",2
 "Krämer, Oliver",2
@@ -753,13 +770,11 @@ author,publications
 "Martinez Perez, Gregorio",2
 "Martínez-López, Francisco J.",2
 "Masere, Jonathan",2
-"McAulay, Alastair D.",2
 "McCall, John",2
 "McMahon, Alex",2
 "Meeker, Melissa",2
 "Megson, Graham M.",2
 "Menezes, Rafael Abud",2
-"Merkley, Gary P.",2
 "Métivier, Marc",2
 "Meyer, Christophe",2
 "Meyer, Matthias",2
@@ -796,7 +811,6 @@ author,publications
 "Orvosh, David",2
 "Otero, José",2
 "Özcan, Ender",2
-"Padois, Vincent",2
 "Palacios-Durazo, Ramón Alfonso",2
 "Palareti, Aldopaolo",2
 "Palmer, Richard G.",2
@@ -841,7 +855,6 @@ author,publications
 "Sander, Björn",2
 "Santana, Roberto",2
 "Saremi, Omid",2
-"Sawaragi, Tetsuo",2
 "Scheidler, Alexander",2
 "Schut, Martijn C.",2
 "Sciuto, Donatella",2
@@ -856,7 +869,6 @@ author,publications
 "Sharma, Priyanka",2
 "Shen, Qiang",2
 "Shimada, Sotaro",2
-"Shiose, Takayuki",2
 "Shu, Lingyan",2
 "Sick, Bernhard",2
 "Silva, Álvaro",2
@@ -885,12 +897,12 @@ author,publications
 "Tauritz, Daniel R.",2
 "Thanheiser, Stefan",2
 "Todd, Michael C.",2
-"Tohge, Takahiro",2
 "Tokinaga, Shozo",2
 "Toledo-Suárez, Carlos D.",2
 "Tomassini, Marco",2
 "Toney, Dave",2
 "Tonti, Marco",2
+"Torguet, Patrice",2
 "Toth, Filip",2
 "Tsuge, Kenji",2
 "Tsui, Kwok Ching",2
@@ -925,6 +937,7 @@ author,publications
 "Xianyu, Bo",2
 "Xu, Yang",2
 "Yaghoobikia, Mina",2
+"Yamada, Kazuaki",2
 "Yang, Meihua",2
 "Yang, Ya-Chun",2
 "Yang, Ya-Liang",2
@@ -954,6 +967,7 @@ author,publications
 "Adriaans, Pieter W.",1
 "Aenugu, Sneha",1
 "Aghaei, Mohammad Ali Mehdi",1
+"Agui, Takeshi",1
 "Aguilar-Rivera, Rubén",1
 "Aguirre, Héctor Rafael Orozco",1
 "Ahamed, Mohamed",1
@@ -965,6 +979,7 @@ author,publications
 "Akbar, M. Ali",1
 "Akec, John A.",1
 "Al Naji, Aladdin Jamel Abdulwahid",1
+"Al-Fahed Nuseirat, A. M.",1
 "Al-Muhaideb, Sarab",1
 "Al-Nihoud, Jehad",1
 "Al-Shamery, Eman S.",1
@@ -983,6 +998,7 @@ author,publications
 "Aljarah, Ibrahim",1
 "Almeida, José",1
 "Alorfi, Almuhannad Sulaiman",1
+"Alrashdan, Wesam",1
 "Alrazzaq, Hind",1
 "Alshaikh, Fatema",1
 "Alsina-Pages, Rosa Ma",1
@@ -1104,6 +1120,7 @@ Ata-Ul-Waheed,1
 "Bouajila, Abdelmajid",1
 "Bouvry, Pascal",1
 "Braem, Marieke G. M.",1
+"Brameshuber, Andreas",1
 "Bravo, Crescencio",1
 "Brede, Mathis",1
 "Breitbach, Martin",1
@@ -1116,6 +1133,7 @@ Ata-Ul-Waheed,1
 "Bugarín, Alberto",1
 "Bui, Lam Thu",1
 "Bullock, Seth G.",1
+"Burke, Peter J.",1
 "Burks, Arthur W.",1
 "Burling-Claridge, Francine",1
 "Burton, Chelsea G.",1
@@ -1186,11 +1204,11 @@ Ata-Ul-Waheed,1
 "Chiang, Heien-Kun",1
 "Chiang, Tsung-Che",1
 "Chien, Sheng-Fen",1
-"Chittaladakorn, Suwatana",1
 "Chiu, Yu-Fen",1
 "Chomicki, Joshua A.",1
 "Chou, Chien-Hsing",1
 "Chu-Jiao, Wang",1
+"Chumpitazi, Jose Miguel Avalos",1
 "Chung, Wei-Chan",1
 "Ciaramella, Angelo",1
 "Ciubotariu, Vlad Andrei",1
@@ -1216,6 +1234,7 @@ Ata-Ul-Waheed,1
 "Cudney, Elizabeth A.",1
 "Cui, Deng-Zhi",1
 "Culer, Lukasz",1
+"Cusani, Roberto",1
 "Cyre, Walling R.",1
 "Da Costa Pereira, Celia",1
 "da Silva, Sergio",1
@@ -1263,6 +1282,7 @@ Ata-Ul-Waheed,1
 "Dreßler, Gunnar",1
 "Drissi, Youssef",1
 "Drogoul, Alexis",1
+"Droniou, Alain",1
 "Drugan, Madalina M.",1
 "Druhan, Barry B.",1
 "Drummond, Isabela Neves",1
@@ -1276,6 +1296,7 @@ Ata-Ul-Waheed,1
 "Dutcher, Sylvia Jean",1
 "Dutta, Dipankar",1
 "Dutta, Paramartha",1
+"Dworman, Garett",1
 "Dyrka, Witold",1
 "D’Mello, Sidney",1
 "Ebadzadeh, Mohammad Mehdi",1
@@ -1301,6 +1322,8 @@ Ata-Ul-Waheed,1
 "Elliott, Dylan J.",1
 "Elmroth, Erik",1
 "Elnagar, Ashraf",1
+"Endo, Satoshi",1
+"Endoh, Satoshi",1
 "Engel, Jens",1
 "Ennis, Sean",1
 "Eppstein, Margaret J.",1
@@ -1373,10 +1396,12 @@ Ata-Ul-Waheed,1
 "Gambini, P.",1
 "Garcia-Aguilar, Gregorio",1
 "García-Galán, Sebastián",1
+"García-Sobrecases, Francisco",1
 "Garibaldi, Jonathan M.",1
 "Garratt, Matthew",1
 "Garza-Cuellar, Alejandro",1
 "Garzarán, María Jesús",1
+"Garzia, Fabio",1
 "Gaspar, A.",1
 "Gawali, Mahendra Bhatu",1
 "Ge, Zhiyuan",1
@@ -1452,15 +1477,16 @@ Ata-Ul-Waheed,1
 "Hassan, Syed Rauf ul",1
 "Hassanzadeh, Hiwa",1
 "Hassonah, Mohammad A.",1
+"Hassoun, Mohamad H.",1
 "Hassoun, Mohammad H.",1
 "Hatko, Reinhard",1
 "Hattori, Shimmi",1
-"Hawari, H.",1
 "Hayashi, A.",1
 "He, C.",1
 "He, Jian",1
 "Heckelei, Thomas",1
 "Heidari, Ali Asghar",1
+"Heidorn, P. Bryan",1
 "Henrichs, Elia",1
 "Heričko, Marjan",1
 "Hernández, Javier",1
@@ -1469,6 +1495,7 @@ Ata-Ul-Waheed,1
 "Hexmoor, Henry",1
 "Heydecker, B. G.",1
 "Hiemer, Andreas",1
+"Hilty, John A.",1
 "Hingston, Philip",1
 "Hinton, Fred",1
 "Hirayama, Chiaki",1
@@ -1517,14 +1544,13 @@ Ata-Ul-Waheed,1
 "Imecs, Maria",1
 "Inácio, Pedro R.M.",1
 "Inagaki, Fumitatsu",1
+"Inglis, Ian R.",1
 "Ioup, Elias",1
-"Iran-Nejad, Asghar",1
 "Iseya, Saori",1
 "Ishihara, Hideshi",1
 "Islam, Md. Monirul",1
 "Ismail, Nabil A.",1
 "Itoh, Eri",1
-"Ivaldi, Serena",1
 "Ivarsson, Patrik",1
 "Ivliev, S.",1
 "Iwakoshi, Yasushi",1
@@ -1565,7 +1591,6 @@ Ata-Ul-Waheed,1
 "Kaestner, M.",1
 "Kalisz, Eugenia",1
 "Kalkowski, Edgar",1
-"Kamei, Katsuari",1
 "Kang, Han-Bit",1
 "Kang, Hoon",1
 "Kanniappan, Jayashree",1
@@ -1640,6 +1665,7 @@ Ata-Ul-Waheed,1
 "Lang, R. I. W.",1
 "Lange, Mandy",1
 "Langs, Oswaldo Vélez",1
+"Lassabe, Nicolas",1
 "Lässig, Jörg",1
 "Lataifeh, Mohammed",1
 "Lawson, Alistair",1
@@ -1666,6 +1692,7 @@ Ata-Ul-Waheed,1
 "Leonowicz, Zbigniew M.",1
 "Lesch, Veronika",1
 "Levine, John",1
+"Lewis, Charles Michael",1
 "Lewis, Peter R.",1
 "Lezama, Fernando",1
 "Li, Hui",1
@@ -1697,6 +1724,7 @@ Ata-Ul-Waheed,1
 "Lin, Jia-Huei",1
 "Lin, Jianhua",1
 "Lin, Ju Yin",1
+"Lin, Junqin",1
 "Lin, Mufeng",1
 "Lin, Wei-Li",1
 "Lin, Weili",1
@@ -1756,6 +1784,7 @@ Ata-Ul-Waheed,1
 "Mandiau, René",1
 "Mani, Ganesh",1
 "Manrique, Daniel",1
+"Mansilla, Ester Bernadó",1
 "Mansoori, Eghbal G.",1
 "Manuel, Manu",1
 "Manzano, Daniel",1
@@ -1777,6 +1806,7 @@ Ata-Ul-Waheed,1
 "Mathieu, Philippe",1
 "Matsubara, Yukihiro",1
 "Matsumoto, Takuya",1
+"Matsuo, Kei",1
 "Matsuyama, Hironori J.",1
 "Matwin, Stan",1
 "Mautner, Julian",1
@@ -1805,6 +1835,7 @@ Ata-Ul-Waheed,1
 "Migeon, Frédéric",1
 "Miikkulainen, Risto",1
 "Mikami, Sadayoshi",1
+"Miles, John C.",1
 "Milford, Michael",1
 "Miller, Chad J.",1
 "Minns, Anthony W.",1
@@ -1815,6 +1846,7 @@ Ata-Ul-Waheed,1
 "Mitchell, Matthew",1
 "Mitchell, Melanie",1
 "Miyamoto, H.",1
+"Miyasaka, Kenji",1
 "Miyazaki, Kazuteru",1
 "Mizukoshi, Masataka",1
 "Mnif, Moez",1
@@ -1825,6 +1857,7 @@ Ata-Ul-Waheed,1
 "Moko, Anasuodei",1
 "Molina, Ana I.",1
 "Mondada, Francesco",1
+"Montoro-Pons, Juan D.",1
 "Moore, Johanna D.",1
 "Moore, Rashad L.",1
 "Moran-Mendoza, Onofre",1
@@ -1851,6 +1884,7 @@ Ata-Ul-Waheed,1
 "Nabavizadeh, Nagmalsadat",1
 "Nadeeshani, M.G.U.",1
 "Nadin, Mihai",1
+"Nagahashi, Hiroshi",1
 "Nagamachi, Mitsuo",1
 "Nagasaka, Ichiro",1
 "Naghavi, Nader",1
@@ -1865,6 +1899,7 @@ Ata-Ul-Waheed,1
 "Nakata, Toshiyuki",1
 "Nakazawa, Minoru",1
 "Nami, Mohammad",1
+"Nandhakwang, Teeranan",1
 "Nassif, Ali Bou",1
 "Naumann, Christiane",1
 "Nawa, Norberto Eiji",1
@@ -1891,6 +1926,7 @@ Ata-Ul-Waheed,1
 "Nishikawa, I.",1
 "Nishizono, Takenori",1
 "Niska, Harri",1
+"Niwa, Akihiro",1
 "Nojima, Yusuke",1
 "Norbu, Sonam",1
 "Nowacki, Jerzy P.",1
@@ -1900,7 +1936,6 @@ Ata-Ul-Waheed,1
 "Odetayo, M. O.",1
 "Ohkura, Kazuhiro",1
 "Ohmacht, Martin",1
-"Ohuchi, Azuma",1
 "Okamoto, Takuya",1
 "Okumoto, Takaaki",1
 "Okyay, M. S.",1
@@ -1949,6 +1984,7 @@ Ata-Ul-Waheed,1
 "Pchelkin, Arthur",1
 "Pedrozo, Wendel Goes",1
 "Peeters, Petra H. M.",1
+"Peggs, T.",1
 "Peng, Hao",1
 "Pepple, Mark A.",1
 "Perallos, Asier",1
@@ -1956,6 +1992,7 @@ Ata-Ul-Waheed,1
 "Peregrín, Antonio",1
 "Perez, Manuel Gil",1
 "Pérez, Raúl",1
+"Perna, Cristina",1
 "Perrucci, Alessandro",1
 "Pettipher, Mike",1
 "Pfeiffer, David A.",1
@@ -1993,6 +2030,7 @@ Ata-Ul-Waheed,1
 "Psomopoulos, Fotis",1
 "Purvis, Martin",1
 "Pycka, Grzegorz",1
+"Pyeatt, Larry D.",1
 "Pytlak, Pawel",1
 "Qian, Hong",1
 "Qian, Liqiang",1
@@ -2013,6 +2051,7 @@ Ata-Ul-Waheed,1
 "Ramdinthara, Immanuel Zion",1
 "Ramirez, Alvaro",1
 "Ran, Weizhi",1
+"Randrianasolo, Arisoa S.",1
 "Rasch, Sebastian",1
 "Rasheed, Khaled",1
 "Rastegari, Samaneh",1
@@ -2101,6 +2140,7 @@ Saroj,1
 "Sato, Fumiaki",1
 "Sato, Minato",1
 "Sato, Takuro",1
+"Sattar, Abdul",1
 "Satzger, Benjamin",1
 "Saunders, Venetia A.",1
 "Savage, Tony",1
@@ -2137,6 +2177,7 @@ Saroj,1
 "Serdult, Uwe Imre",1
 "Sergi, Muna",1
 "Serkani, Elham",1
+"Seroglou, Seraphim",1
 "Setiawan, Budi Darma",1
 "Sevilla, C.",1
 "Seyed Ebrahimi, Seyed Hossein",1
@@ -2247,6 +2288,7 @@ Saroj,1
 "Suzuki, Keiji",1
 "Suzuki, Ryo",1
 "Swarup, Samarth",1
+"Symeonidis, Andreas L.",1
 "Szapiro, Tom",1
 "Szathmáry, Eörs",1
 "Szu, Yil-Ju",1
@@ -2304,7 +2346,7 @@ Saroj,1
 "Tjoa, A. Min",1
 "Todd, Peter M.",1
 "Tomko, Nicholas",1
-"Torguet, Patrice",1
+"Torki, Samir",1
 "Torres, Gustavo",1
 "Torresen, Jim",1
 "Toubman, Armon",1
@@ -2320,6 +2362,7 @@ Saroj,1
 "Tseng, Wen-Chuan",1
 "Tsompanas, Michail-Antisthenis",1
 "Tsuchiya, Toshio",1
+"Tsukamoto, Mitsuru",1
 "Tu, James Zhen",1
 "Tucci, Michele",1
 "Tulai, Alexander F.",1
@@ -2339,6 +2382,7 @@ Saroj,1
 "Valencia, Alfonso",1
 "Valenzuela, Christine L.",1
 "Vallim, Rosane M.M.",1
+"Valtos, Evangelos",1
 "van Loon, Emiel",1
 "Van Nimmen, Els",1
 "Van Veldhuizen, David A.",1
@@ -2364,7 +2408,9 @@ Saroj,1
 "Walter, Debbie",1
 "Walther, C.",1
 "Wang, B.",1
+"Wang, Fan",1
 "Wang, Frieda H.",1
+"Wang, Jue",1
 "Wang, Liguo",1
 "Wang, Lingfeng",1
 "Wang, Lori A.",1
@@ -2375,6 +2421,7 @@ Saroj,1
 "Watt, Stephanie",1
 "Wattam, Steve",1
 "Webb, Andrew M.",1
+"Wei, Lijian",1
 "Wen, Yun-Cheng",1
 "Wensauer, Manuel",1
 "Werner, Richard Pazzi",1
@@ -2422,7 +2469,6 @@ Saroj,1
 "Yachida, Masahiko",1
 "Yadollahi, Mohammad Mehdi",1
 "Yamada, D.",1
-"Yamada, Kazuaki",1
 "Yamada, Kentaro",1
 "Yamaguchi, Rie Shigetomi",1
 "Yamaguchi, Tomohiro",1
@@ -2447,6 +2493,7 @@ Saroj,1
 "Yo, Janq Lin",1
 "You, Feng",1
 "Younas, Irfan",1
+"Young, Alex",1
 "Young, David K.",1
 "Yousefi, Ali",1
 "Yousefi, Jamileh",1
