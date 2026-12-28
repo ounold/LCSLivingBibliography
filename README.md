@@ -25,7 +25,7 @@ All files contain the same records. The text files are encoded in UTF-8. Each re
 
 ## Authors
 
-The bibliography lists 2,463 authors. The [list of all authors](authors.md) gives the number of publications for each of them and is also available as a [CSV file](data/lcs-authors.csv).
+The bibliography lists 2,494 authors. The [list of all authors](authors.md) gives the number of publications for each of them and is also available as a [CSV file](data/lcs-authors.csv).
 
 ## How to cite
 

@@ -1,95 +1,96 @@
 # Authors
 
-[LCS Living Bibliography](./) · version of 24 December 2026
+[LCS Living Bibliography](./) · version of 28 December 2026
 
-The bibliography lists 2,463 authors of 2,836 publications. The table gives the number of publications for each author, in descending order. It is also available as a [CSV file](data/lcs-authors.csv).
+The bibliography lists 2,494 authors of 2,868 publications. The table gives the number of publications for each author, in descending order. It is also available as a [CSV file](data/lcs-authors.csv).
 
 Each publication counts once for each of its authors. Variant spellings of an author's name were combined where we could establish that they refer to the same person. Authors with identical names are not distinguished. To report an error, please write to the address given under [Contributing](./#contributing).
 
 | Author | Publications |
 |---|---:|
 | Bull, Larry | 148 |
-| Takadama, Keiki | 113 |
-| Butz, Martin Volker | 112 |
-| Lanzi, Pier Luca | 106 |
+| Butz, Martin Volker | 111 |
+| Takadama, Keiki | 110 |
+| Lanzi, Pier Luca | 107 |
 | Browne, William Neil Longbourne | 105 |
-| Goldberg, David E. | 87 |
-| Kovacs, Tim | 66 |
+| Goldberg, David E. | 88 |
+| Kovacs, Tim | 65 |
 | Wilson, Stewart W. | 62 |
+| Hähner, Jörg | 54 |
 | Urbanowicz, Ryan John | 54 |
-| Hähner, Jörg | 52 |
 | Bacardit, Jaume | 50 |
-| Nakata, Masaya | 48 |
-| Unold, Olgierd | 47 |
+| Nakata, Masaya | 46 |
+| Unold, Olgierd | 45 |
+| Bernadó-Mansilla, Ester | 42 |
 | Llorà, Xavier | 42 |
 | Zhang, Meng-Jie | 42 |
-| Bernadó-Mansilla, Ester | 41 |
 | Smith, Robert Elliott | 41 |
 | Iqbal, Muhammad | 38 |
-| Shimohara, Katsunori | 38 |
-| Terano, Takao | 38 |
-| Fogarty, Terence C. | 37 |
-| Carse, Brian | 35 |
+| Fogarty, Terence C. | 36 |
+| Terano, Takao | 36 |
 | Orriols-Puig, Albert | 35 |
+| Shimohara, Katsunori | 35 |
+| Carse, Brian | 34 |
 | Moore, Jason H. | 32 |
 | Sigaud, Olivier | 31 |
-| Abbass, Hussein A. | 29 |
+| Abbass, Hussein A. | 30 |
 | Dorigo, Marco | 28 |
 | Heider, Michael | 28 |
-| Krasnogor, Natalio | 28 |
+| Holland, John H. | 28 |
 | Loiacono, Daniele | 28 |
-| Holland, John H. | 27 |
-| Holmes, John Haynes | 27 |
-| Stein, Anthony | 27 |
+| Stein, Anthony | 28 |
+| Krasnogor, Natalio | 27 |
+| Holmes, John Haynes | 26 |
 | Stolzmann, Wolfgang | 26 |
 | Pätzel, David | 25 |
 | Satō, Hiroyuki | 25 |
 | Shiraishi, Hiroki | 25 |
+| Chen, An-Pin | 24 |
 | Shafi, Kamran | 24 |
-| Chen, An-Pin | 23 |
+| Tomforde, Sven | 22 |
+| Garrell, Josep Maria | 21 |
+| Grefenstette, John J. | 21 |
 | Stalph, Patrick O. | 21 |
-| Tomforde, Sven | 21 |
 | Barry, Alwyn M. | 20 |
-| Grefenstette, John J. | 20 |
 | Sastry, Kumara | 20 |
-| Garrell, Josep Maria | 19 |
-| Homaifar, Abdollah | 18 |
+| Homaifar, Abdollah | 19 |
+| Bonarini, Andrea | 18 |
+| Hamzeh, Ali | 18 |
 | Bagnall, Anthony J. | 17 |
-| Bonarini, Andrea | 17 |
 | Booker, Lashon Bernard | 17 |
 | Casillas, Jorge | 17 |
 | Colombetti, Marco | 17 |
 | Drugowitsch, Jan | 17 |
-| Hamzeh, Ali | 17 |
 | Pinngern, Ouen | 17 |
 | Siddique, Abubakar | 17 |
+| Tatsumi, Takato | 17 |
 | Forrest, Stephanie | 16 |
 | Pipe, Anthony G. | 16 |
-| Tatsumi, Takato | 16 |
 | Valenzuela-Rendón, Manuel | 16 |
 | Gérard, Pierre | 15 |
+| Hsiao, Tzu-Chien | 15 |
 | Hurst, Jacob | 15 |
 | Lokan, Chris | 15 |
-| Nakasuka, Shinichi | 15 |
-| Hsiao, Tzu-Chien | 14 |
+| Rahmani, Adel T. | 15 |
 | Ishibuchi, Hisao | 14 |
-| Katai, Osamu | 14 |
-| Rahmani, Adel T. | 14 |
+| Nakasuka, Shinichi | 14 |
 | Rejeb, Lilia | 14 |
 | Riolo, Rick L. | 14 |
 | Stone, Christopher | 14 |
 | Dam, Hai Huong (Helen) | 13 |
 | Gao, Yang | 13 |
+| Katai, Osamu | 13 |
 | Santos, Manuel Filipe | 13 |
-| Shao, Jie | 13 |
+| Duthen, Yves | 12 |
 | Hayashida, Tomohiro | 12 |
 | Liu, Yi | 12 |
 | Nishizaki, Ichiro | 12 |
 | Preen, Richard John | 12 |
 | Sette, Stefan | 12 |
+| Shao, Jie | 12 |
 | Tomlinson, Andy | 12 |
+| Al-Sharafat, Wafa' Slaibi | 11 |
 | Davis, Lawrence | 11 |
-| Duthen, Yves | 11 |
 | Hercog, Luis Miramontes | 11 |
 | Herkersdorf, Andreas | 11 |
 | Kharbat, Faten F. | 11 |
@@ -97,37 +98,41 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Seredyński, Franciszek | 11 |
 | Tamee, Kreangsak | 11 |
 | Von Zuben, Fernando José | 11 |
-| Wada, Atsushi | 11 |
 | Xue, Bing | 11 |
 | Énée, Gilles | 10 |
 | Hayamizu, Yohei | 10 |
 | Herrera, Francisco | 10 |
-| Inoue, Hiroyasu | 10 |
+| Kirley, Michael | 10 |
+| Muruzábal, Jorge | 10 |
 | Nguyen, Trung Bao | 10 |
 | Rosenbauer, Lukas | 10 |
+| Sanza, Cédric | 10 |
 | Schulenburg, Sonia | 10 |
 | Sen, Sandip | 10 |
 | Starita, Antonina | 10 |
 | Stegherr, Helena | 10 |
 | Stout, Michael | 10 |
-| Al-Sharafat, Wafa' Slaibi | 9 |
+| Wada, Atsushi | 10 |
+| Westerdale, Thomas H. | 10 |
+| Abedini, Mani | 9 |
 | Arif, Muhammad Hassan | 9 |
 | Chen, Liang-Yu | 9 |
 | Escazut, Cathy | 9 |
 | Hirst, Jonathan D. | 9 |
+| Inoue, Hiroyasu | 9 |
+| Isasi, Pedro | 9 |
+| Knittel, Anthony | 9 |
 | Kozłowski, Norbert | 9 |
+| Lee, Po-Ming | 9 |
 | Mehra, Raman K. | 9 |
-| Munro, Alistair | 9 |
+| Molina, José M. | 9 |
 | Nazmi, Shabnam | 9 |
-| Richards, Robert A. | 9 |
 | Ross, Peter D. | 9 |
-| Sanza, Cédric | 9 |
+| Sanchis, Araceli | 9 |
 | Schönberner, Connor | 9 |
 | Smith, Stephen F. | 9 |
-| Westerdale, Thomas H. | 9 |
 | Wyatt, David F. | 9 |
 | Zatuchna, Zhanna V. | 9 |
-| Abedini, Mani | 8 |
 | Bashir, Lubna Zaghlul | 8 |
 | Behdad, Mohammad | 8 |
 | Ben Said, Lamjed | 8 |
@@ -138,64 +143,64 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Franco, María A. | 8 |
 | French, Tim | 8 |
 | Hashemi, Sattar | 8 |
-| Kirley, Michael | 8 |
-| Knittel, Anthony | 8 |
 | Landau, Samuel | 8 |
-| Lee, Po-Ming | 8 |
 | Marzukhi, Syahaneim | 8 |
 | Mitkas, Pericles A. | 8 |
-| Muruzábal, Jorge | 8 |
+| Munro, Alistair | 8 |
 | Odeh, Mohammed H. | 8 |
 | O’Hara, Toby | 8 |
 | Ravichandran, Bharadwaj | 8 |
+| Richards, Robert A. | 8 |
 | Sato, Yuji | 8 |
 | Sraj, Roman | 8 |
 | Studley, Matthew | 8 |
 | Tzima, Fani A. | 8 |
 | Wurth, Jonathan | 8 |
-| Yang, Jing-yu | 8 |
+| Yamada, Seiji | 8 |
 | Alvarez, Isidro M. | 7 |
 | Barone, Luigi | 7 |
 | Baronti, Flavio | 7 |
+| Bernauer, Andreas | 7 |
 | Cielecki, Lukasz | 7 |
 | Dixon, Phillip William | 7 |
 | Djartov, Boris | 7 |
 | Dumitrescu, Dumitru | 7 |
 | Federman, Francine | 7 |
+| Furuhashi, Takeshi | 7 |
 | Hansmeier, Tim | 7 |
 | Horn, Jeffrey D. | 7 |
 | Howard, Gerard David | 7 |
 | Iba, Hitoshi | 7 |
 | Jeannin-Girardon, Anne | 7 |
-| Matsushima, Hiroyasu | 7 |
 | Maurer, Florian | 7 |
+| Müller-Schloer, Christian | 7 |
 | Neri, Filippo | 7 |
 | Nievola, Julio Cesar | 7 |
 | Nordsieck, Richard | 7 |
 | Oh, Jae Chan | 7 |
 | Orhand, Romain | 7 |
 | Paton, Ray C. | 7 |
+| Segovia, Javier | 7 |
 | Shariat Panahi, Masoud | 7 |
-| Yamada, Seiji | 7 |
+| Yang, Jing-yu | 7 |
 | Abbattista, Fabio | 6 |
 | Adamatzky, Andrew | 6 |
 | Bandhey, Harsh | 6 |
 | Bennamoun, Mohammed | 6 |
-| Bernauer, Andreas | 6 |
 | Collet, Pierre | 6 |
 | Congdon, Clare Bates | 6 |
 | Corne, David W. | 6 |
 | De Jong, Kenneth Alan | 6 |
+| Farooq, Muddassar | 6 |
 | Ferjani, Rahma | 6 |
 | Fredivianus, Nugroho | 6 |
-| Furuhashi, Takeshi | 6 |
 | Giani, Antonella | 6 |
 | Greene, David Perry | 6 |
 | Grimshaw, Gina M. | 6 |
 | Huang, Chung Yuan | 6 |
 | Irvan, Mhd | 6 |
+| Kawakami, Takashi | 6 |
 | Kuber, Karthik | 6 |
-| Kurahashi, Setsuya | 6 |
 | Li, Xianneng | 6 |
 | Liepins, Gunar E. | 6 |
 | Marín-Blázquez, Javier G. | 6 |
@@ -203,7 +208,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Matteucci, Matteo | 6 |
 | Mellor, Drew | 6 |
 | Meyer, Jean-Arcady | 6 |
-| Müller-Schloer, Christian | 6 |
+| Montanari, Daniele | 6 |
 | Oates, Martin John | 6 |
 | Parrend, Pierre | 6 |
 | Patel, Mukesh J. | 6 |
@@ -211,17 +216,18 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Ramos, Félix F. | 6 |
 | Ramos, Marco Antonio | 6 |
 | Rojanavasu, Pornthep | 6 |
-| Sato, Keiji | 6 |
+| Rosenstiel, Wolfgang | 6 |
 | Saunders, Jon R. | 6 |
 | Shankar, Anil | 6 |
-| Sheppard, Sheri D. | 6 |
 | Sun, Chuen-Tsai | 6 |
 | Surhonne, Anmol Prakash | 6 |
 | Terashima-Marín, Hugo | 6 |
 | Tsai, Wen Chih | 6 |
+| Uchikawa, Yoshiki | 6 |
 | Uwano, Fumito | 6 |
 | Van Langenhove, Lieva | 6 |
-| Vargas, Patricia Amancio | 6 |
+| Vargas, Danilo Vasconcellos | 6 |
+| von Mammen, Sebastian | 6 |
 | Wang, Chang | 6 |
 | Wang, Jun Ying | 6 |
 | Warwick, Kevin | 6 |
@@ -232,14 +238,16 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Baiardi, Fabrizio | 5 |
 | Bay, John S. | 5 |
 | Brown, Gavin | 5 |
+| Cádrik, Tomáš | 5 |
 | Cao, Yijia | 5 |
 | Cazangi, Renato Reder | 5 |
 | Chen, Gang | 5 |
 | Collard, Philippe | 5 |
 | de Lacy Costello, Ben | 5 |
 | El-Fallah, Adel | 5 |
+| Esterline, Albert | 5 |
 | Fairley, Andrew | 5 |
-| Farooq, Muddassar | 5 |
+| Figueiredo, Mauricio F. | 5 |
 | Foitong, Sombut | 5 |
 | Gandhe, Avinash | 5 |
 | García, Salvador | 5 |
@@ -250,17 +258,22 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Irfan, Muhammad | 5 |
 | Jabin, Suraiya | 5 |
 | Jiang, Max Kun | 5 |
-| Kawakami, Takashi | 5 |
+| Kakazu, Yukinori | 5 |
+| Katagami, Daisuke | 5 |
 | Kerber, Manfred | 5 |
 | Korczak, Jerzy | 5 |
+| Kurahashi, Setsuya | 5 |
 | Li, Jianxin | 5 |
 | Louis, Sushil J. | 5 |
+| Mach, Marián | 5 |
 | Malhotra, Ruchika | 5 |
 | Marshall, James A. R. | 5 |
+| Martínez, Ivette C. | 5 |
+| Matsushima, Hiroyasu | 5 |
 | Mohan, Chilukuri Krishna | 5 |
-| Montanari, Daniele | 5 |
 | Moore, Carolynne Jane | 5 |
 | Moschoyiannis, Sotiris K. | 5 |
+| Murata, Junichi | 5 |
 | Nakaoka, Ken | 5 |
 | Pacher, Mathias | 5 |
 | Parmee, Ian C. | 5 |
@@ -269,21 +282,19 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Picault, Sébastien | 5 |
 | Platzner, Marco | 5 |
 | Richter, Urban | 5 |
-| Rosenstiel, Wolfgang | 5 |
-| Sager, Jennifer A. | 5 |
 | Schultz, Alan C. | 5 |
 | Sekizaki, Shinya | 5 |
+| Sheppard, Sheri D. | 5 |
 | Shoeleh, Farzaneh | 5 |
+| Sim, Kwee-Bo | 5 |
 | Smith, George Davey | 5 |
 | Sommer, Matthias | 5 |
 | Stoean, Cătălin | 5 |
 | Tadokoro, Masakazu | 5 |
-| Troć, Maciej | 5 |
-| Uchikawa, Yoshiki | 5 |
-| Vargas, Danilo Vasconcellos | 5 |
+| Takano, Hirotaka | 5 |
+| Vargas, Patricia Amancio | 5 |
 | Vasilyev, Alexey S. | 5 |
 | Vlachos, Costas | 5 |
-| von Mammen, Sebastian | 5 |
 | Wagner, Alexander R. M. | 5 |
 | Weiss, Gerhard | 5 |
 | Wild, Thomas J. | 5 |
@@ -296,29 +307,26 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Alayón, Silvia | 4 |
 | Ball, Nigel R. | 4 |
 | Baneamoon, Saeed Mohammed | 4 |
-| Bartlett, L. M. | 4 |
-| Bilker, Warren B. | 4 |
+| Bartlett, Lisa M. | 4 |
 | Bonelli, Pierre | 4 |
 | Bringmann, Oliver | 4 |
 | Brinkschulte, Uwe | 4 |
 | Budd, Adam | 4 |
 | Bullock, John D. | 4 |
 | Burke, Edmund K. | 4 |
-| Cádrik, Tomas | 4 |
 | Carnegie, Dale A. | 4 |
 | Catucci, Graziano | 4 |
 | Chen, Hao | 4 |
 | Chen, Kuang-Yuan | 4 |
 | Chen, Mu-Yen | 4 |
+| Compiani, Mario | 4 |
 | Cribbs, H. Brown I. I. I. | 4 |
 | Decraene, James | 4 |
 | Donnart, Jean-Yves | 4 |
 | Douch, Colin I. J. | 4 |
-| Esterline, Albert C. | 4 |
 | Feist, Melanie | 4 |
 | Fernández, Alberto | 4 |
 | Fernando, Chrisantha | 4 |
-| Figueiredo, Mauricio F. | 4 |
 | Fu, Chunsheng | 4 |
 | Gaines, David A. | 4 |
 | Giordana, Attilio | 4 |
@@ -333,28 +341,27 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Hilliard, Michael R. | 4 |
 | Hirasawa, Kotaro | 4 |
 | Holley, Julian C. | 4 |
-| Hori, Koichi | 4 |
 | Hsu, Yu-Chia | 4 |
 | Huang, Joshua Zhexue | 4 |
 | Janikow, Cezary Z. | 4 |
-| Kakazu, Yukinori | 4 |
 | Karlsen, Matthew R. | 4 |
-| Katagami, Daisuke | 4 |
+| Katagiri, Hideki | 4 |
 | Krupitzer, Christian | 4 |
 | Lattaud, Claude | 4 |
 | Li, De Hua | 4 |
 | Li, Guoqiang | 4 |
+| Liu, Shumei | 4 |
 | Luengo, Julián | 4 |
 | Luga, Hervé | 4 |
-| Mach, Marian | 4 |
-| Martínez, Ivette C. | 4 |
 | McMullin, Barry | 4 |
 | Merrick, Kathryn Elizabeth | 4 |
 | Miles, Roger | 4 |
 | Mitchell, George G. | 4 |
+| Moriwake, Keita | 4 |
 | Moshtaghi Yazdani, Navid | 4 |
-| Murata, Junichi | 4 |
+| Nagao, Tomoharu | 4 |
 | Nakashima, Tomoharu | 4 |
+| Naqvi, Syed Saud | 4 |
 | Neves, José | 4 |
 | Novak, Damijan | 4 |
 | Olson, Randal S. | 4 |
@@ -366,17 +373,21 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Pattichis, Constantinos S. | 4 |
 | Prothmann, Holger | 4 |
 | Quirin, Arnaud | 4 |
+| Ramsey, Connie Loggia | 4 |
+| Rauh, Dominik | 4 |
 | Romao, Luiz Melo | 4 |
+| Sager, Jennifer A. | 4 |
 | Saitta, Lorenza | 4 |
 | Salam, Rosalina Abdul | 4 |
 | Saniee Abadeh, Mohammad | 4 |
 | Santos, Henrique | 4 |
-| Schaffer, J. David | 4 |
+| Schaffer, James David | 4 |
 | Schizas, Christos N. | 4 |
 | Scott, Dan | 4 |
 | Semeraro, Giovanni | 4 |
-| Takano, Hirotaka | 4 |
+| Serra, Roberto | 4 |
 | Toledo, Pedro | 4 |
+| Troc, Maciej | 4 |
 | Twardowski, Kirk Edward | 4 |
 | Udomthanapong, Sornchai | 4 |
 | Ueda, Kanji | 4 |
@@ -396,17 +407,23 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Zou, Hua | 4 |
 | Acheson, James Michael | 3 |
 | Aguilar-Ruiz, Jesús S. | 3 |
+| Ahmed-Nacer, Mohamed | 3 |
+| Aknine, Samir | 3 |
 | Alam, Sameer | 3 |
 | Andrews, John D. | 3 |
 | Armano, Giuliano | 3 |
 | Barrett, Geoff | 3 |
 | Baum, Eric B. | 3 |
+| Benatchba, Karima | 3 |
 | Bhargava, Rohit | 3 |
+| Bilker, Warren B. | 3 |
 | Bishop, Jordan T. | 3 |
+| Blair, Alan D. | 3 |
 | Blazewicz, Jacek | 3 |
 | Blowers, Misty K. | 3 |
 | Borghi, Giuseppe | 3 |
 | Bossomaier, Terry R. J. | 3 |
+| Bou-Saba, Chafic W. | 3 |
 | Branke, Jürgen | 3 |
 | Bu, Seok-Jun | 3 |
 | Callaghan, Victor | 3 |
@@ -414,9 +431,9 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Chen, Ying-Ping | 3 |
 | Chen, Yong | 3 |
 | Cheng, Xiu | 3 |
+| Chiong, Raymond | 3 |
 | Cichosz, Paweł | 3 |
 | Colley, Martin | 3 |
-| Compiani, Mario | 3 |
 | Correa, Jan M. | 3 |
 | del Jesus, María José | 3 |
 | Destruel, Christophe | 3 |
@@ -428,7 +445,6 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Estevez, Jose Ignacio | 3 |
 | Fent, Thomas | 3 |
 | Fister, Iztok | 3 |
-| Gaff, Douglas G. | 3 |
 | Gallagher, Marcus | 3 |
 | Geyer-Schulz, Andreas | 3 |
 | Gu, Da-Qian | 3 |
@@ -436,20 +452,25 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Habibi, Jafar | 3 |
 | Hagras, Hani | 3 |
 | Hajiri, Koichiro | 3 |
+| Handa, Hisashi | 3 |
 | Hart, Emma | 3 |
+| Hedjazi, Badiâa | 3 |
 | Herbort, Oliver | 3 |
 | Higuchi, Tetsuya | 3 |
+| Hori, Koichi | 3 |
 | Horiuchi, Motoki | 3 |
 | Huang, Dijia | 3 |
 | Huang, Jian | 3 |
+| Hunjet, Robert | 3 |
 | Ishikawa, Yasushi | 3 |
 | Jia, Peifa | 3 |
 | Johnson, Teresa R. | 3 |
+| Jordan, Tobias | 3 |
 | Kaczmarek, Agnieszka | 3 |
 | Kalra, Angad | 3 |
 | Kamoun, Malek | 3 |
 | Karr, Charles L. | 3 |
-| Katagiri, Hideki | 3 |
+| Khan, Asad I. | 3 |
 | Khanna, Megha | 3 |
 | Kiernan, L. | 3 |
 | Kilicay-Ergin, Nil H. | 3 |
@@ -463,9 +484,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Lin, Hai Xia | 3 |
 | Lindsay, Peter A. | 3 |
 | Lipschutz-Villa, Gabriel | 3 |
-| Liu, Shumei | 3 |
 | Luo, Yupin | 3 |
-| Lyra, Christiano | 3 |
 | Mackensen, Armin | 3 |
 | Mahjoob, Mohammad J. | 3 |
 | Maier, Roland | 3 |
@@ -478,13 +497,10 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Mitlöhner, Johann | 3 |
 | Mohamadi, Hamid | 3 |
 | Morales-Ortigosa, Sergio | 3 |
-| Moriwake, Keita | 3 |
 | Muelly, Michael | 3 |
 | Murata, Tadahiko | 3 |
 | Naoum, Reyadh | 3 |
-| Naqvi, Syed Saud | 3 |
 | Nasim, Muhammad Fawad | 3 |
-| Nguyen, Hung Tan | 3 |
 | Nguyen, Thach Huy | 3 |
 | Nomura, Tatsuya | 3 |
 | Okada, Michio | 3 |
@@ -494,13 +510,12 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Pezzulo, Giovanni | 3 |
 | Preuss, Mike | 3 |
 | Ramírez-Ruiz, José Abdón | 3 |
-| Ramsey, Connie Loggia | 3 |
-| Rauh, Dominik | 3 |
 | Reicher, Joshua Jay | 3 |
 | Robert, Gabriel | 3 |
 | Roberts, Gary | 3 |
 | Robertson, George G. | 3 |
 | Rodgers, Dan | 3 |
+| Sabeti, Malihe | 3 |
 | Sadeghipour, Ehsan | 3 |
 | Sakakibara, Kazutoshi | 3 |
 | Sana, Shib Sankar | 3 |
@@ -508,13 +523,14 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Sanchez, Stéphane | 3 |
 | Sancho-Asensio, Andreu | 3 |
 | Sarkar, Bikash Kanti | 3 |
+| Sato, Keiji | 3 |
 | Schaeffer, Jonathan | 3 |
 | Schnepf, Uwe | 3 |
 | Schröder, Gijs | 3 |
-| Serra, Roberto | 3 |
 | Shi, Liang-Dong | 3 |
 | Shi, Ying-Huan | 3 |
 | Skinner, Bradley T. | 3 |
+| Smith, Phillip | 3 |
 | Srinil, Phaitoon | 3 |
 | Steneck, Robert S. | 3 |
 | Svinin, Mikhail M. | 3 |
@@ -522,8 +538,10 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Taura, Toshiharu | 3 |
 | Textor, Johannes C. | 3 |
 | Tharakunnel, Kurian K. | 3 |
+| Tran, Trung Hau | 3 |
 | Traus, Ivan | 3 |
 | Ventura, Sebastián | 3 |
+| Venturini, Gilles | 3 |
 | Wasielewska, Katarzyna | 3 |
 | Wies, Matthias | 3 |
 | Winston, Flaura Koplin | 3 |
@@ -531,6 +549,8 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Wyns, Bart | 3 |
 | Yang, Jiadong | 3 |
 | Yoshinaga, Kazuyuki | 3 |
+| Zanini, Matteo | 3 |
+| Zhang, Caili | 3 |
 | Zhang, Robert F. | 3 |
 | Zhang, Yong | 3 |
 | Zhang, Zheming | 3 |
@@ -540,18 +560,16 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Abdelkarim, Chedi | 2 |
 | Abelha, António | 2 |
 | Abu Zitar, Raed | 2 |
-| Abu, Hasnat Elias Mohammad | 2 |
 | Adhikari, Kabita | 2 |
 | Afanasyeva, Helen | 2 |
 | Aggarwal, Swati | 2 |
 | Aguilar, Jose L. | 2 |
 | Ahmad, Idrees | 2 |
-| Ahmed-Nacer, Mohamed | 2 |
 | Aickelin, Uwe | 2 |
-| Aknine, Samir | 2 |
 | Akram, Sheeraz | 2 |
 | Al-Ajeli, Ahmed | 2 |
-| Alcalá-Fdez, Jesus | 2 |
+| Al-Terkawi, Laila | 2 |
+| Alcalá-Fdez, Jesús | 2 |
 | Aleti, Aldeida | 2 |
 | Allamanis, Miltiadis | 2 |
 | Andrew, Angeline S. | 2 |
@@ -559,6 +577,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Anzai, Yuichiro | 2 |
 | Arbelaitz, Olatz | 2 |
 | Arthur, W. Brian | 2 |
+| Baba, Mitsuru | 2 |
 | Babu, Sooraj K. | 2 |
 | Barbaroux, Pierre | 2 |
 | Barlow, Michael | 2 |
@@ -566,17 +585,14 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Bearman, R.A. | 2 |
 | Becker, Christian | 2 |
 | Belew, Richard K. | 2 |
-| Benatchba, Karima | 2 |
 | Bender, Axel | 2 |
 | Benouhiba, Toufik | 2 |
 | Berro, Alain | 2 |
 | Bharadwaj, Kamal K. | 2 |
-| Blair, Alan D. | 2 |
 | Bolchini, Cristiana | 2 |
 | Bonacina, Claudio | 2 |
 | Bontempi, Bruno | 2 |
 | Borisov, Arkady | 2 |
-| Bou-Saba, Chafic W. | 2 |
 | Boukerche, Azzedine | 2 |
 | Brownlee, Alexander Edward Ian | 2 |
 | Butt, Talal Ashraf | 2 |
@@ -599,7 +615,6 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Chetouani, Mohamed | 2 |
 | Chi, Hung-Ming | 2 |
 | Chiba, Kazuhisa | 2 |
-| Chiong, Raymond | 2 |
 | Chu, Xing-Chen | 2 |
 | Chu, Yen-Wei | 2 |
 | Cielecki, Łukasz | 2 |
@@ -619,7 +634,6 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | de Castro, Leandro Nunes | 2 |
 | de Lima Neto, Fernando Buarque | 2 |
 | De Stefano, Claudio | 2 |
-| de Vega, F. F. | 2 |
 | De Wilde, Philippe | 2 |
 | Deb, Kalyanmoy | 2 |
 | Deklel, Amr K. | 2 |
@@ -637,8 +651,8 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | El-Ghalayini, Haya | 2 |
 | Endler, Anke | 2 |
 | Enke, David L. | 2 |
-| Esfandyari, Mohammad Javad | 2 |
 | Farmer, J. Doyne | 2 |
+| Fernández de Vega, Francisco | 2 |
 | Ferrandi, Fabrizio | 2 |
 | Ferrandi, Paolo | 2 |
 | Ferworn, Alex | 2 |
@@ -647,6 +661,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Fujii, Nobutada | 2 |
 | Fukumoto, Yukiko | 2 |
 | Gabor, Mateusz | 2 |
+| Gaff, Douglas G. | 2 |
 | Gatzoulis, Christos | 2 |
 | Glaab, Enrico | 2 |
 | Gomes, Mário Rui | 2 |
@@ -659,16 +674,13 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Haghighi, Hassan | 2 |
 | Hamdy, Alaa M. | 2 |
 | Han, Changhee | 2 |
-| Handa, Hisashi | 2 |
-| Harada, Tomohiro | 2 |
-| Hartmann, Uwe | 2 |
+| Hartmann, Uwe Herbert | 2 |
 | Hasegawa, Satoshi | 2 |
 | Hatam, Ahmad | 2 |
 | Hayden, Anne | 2 |
 | Hayes, Linda J. | 2 |
 | Hayes, Peter S. | 2 |
 | He, Wen | 2 |
-| Hedjazi, Badiâa | 2 |
 | Heer, Rakesh | 2 |
 | Heguy, Olivier | 2 |
 | Hemberg, Erik | 2 |
@@ -678,6 +690,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Hindriks, Koen V. | 2 |
 | Hirose, Kazuyuki | 2 |
 | Hládek, Daniel | 2 |
+| Ho, Chiahsun | 2 |
 | Ho, Tin Kam | 2 |
 | Hodjat, Babak | 2 |
 | Holland, Owen E. | 2 |
@@ -692,33 +705,32 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Hu, Yong | 2 |
 | Huang, Chien Hua | 2 |
 | Huang, Zhangqin | 2 |
-| Hunjet, Robert | 2 |
 | Husbands, Philip | 2 |
 | Iacca, Giovanni | 2 |
 | Ibarguren, Igor | 2 |
 | Inoue, Yuhki | 2 |
 | Inoue, Yutaka | 2 |
-| Isasi, P. | 2 |
 | Jaffar, Arfan | 2 |
 | Jain, Lakhmi C. | 2 |
 | Javadi, Bahman | 2 |
 | Jiang, Rui | 2 |
 | Johannes, James D. | 2 |
 | Jolfaei, Alireza | 2 |
-| Jordan, Tobias | 2 |
+| Joung, Chi-Sun | 2 |
 | Karagas, Margaret Rita | 2 |
 | Karatzas, Kostas D. | 2 |
 | Kasahara, Hitomi | 2 |
+| Katebi, Seraj D. | 2 |
 | Kaufmann, Paul | 2 |
 | Kendall, Graham | 2 |
 | Kersula, Michael E. | 2 |
-| Khan, Asad I. | 2 |
 | Khosravi, Mohammad R. | 2 |
 | Kim, Soo-Jin | 2 |
-| Kinoshita, M. | 2 |
+| Kinoshita, Masahiro | 2 |
 | Klügl, Franziska | 2 |
 | Kneissler, Jan | 2 |
 | Kohout, Karel | 2 |
+| Konishi, Tadataka | 2 |
 | Kozlova, Olga | 2 |
 | Krämer, Oliver | 2 |
 | Kueble, Roman | 2 |
@@ -727,7 +739,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Lazzerini, Beatrice | 2 |
 | LeBaron, Blake D. | 2 |
 | Lee, Anita | 2 |
-| Leitner, Juergen | 2 |
+| Lee, Dong-Wook | 2 |
 | Lettau, Martin | 2 |
 | Li, Jingpeng | 2 |
 | Li, Zhao | 2 |
@@ -736,9 +748,9 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Liu, Lei | 2 |
 | Liu, Mei | 2 |
 | Lones, Michael A. | 2 |
-| Lujan, Alejandro | 2 |
 | Luke, Sean | 2 |
 | Lynch, Shannon M. | 2 |
+| Lyra, Christiano | 2 |
 | M'Hallah, Rym | 2 |
 | Ma, Jin-Sheng | 2 |
 | Maggini, Valentina | 2 |
@@ -763,7 +775,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Micheli, Alessio | 2 |
 | Middendorf, Martin | 2 |
 | Middleton, Lefkos T. | 2 |
-| Molina, José M. | 2 |
+| Migliavacca, Matteo | 2 |
 | Moradi, Parham | 2 |
 | Morehead, Graham | 2 |
 | Moreno-Torres, Jose Garcia | 2 |
@@ -777,19 +789,21 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Muro, Zen-ichirou | 2 |
 | Murru, Andrea | 2 |
 | Musilek, Petr | 2 |
-| Nagao, Tomoharu | 2 |
 | Nagino, Norikatsu | 2 |
 | Nahodil, Pavel | 2 |
 | Najar, Anis | 2 |
+| Nakada, Tomohiro | 2 |
 | Nantogma, Sulemana | 2 |
 | Navarro, Joan | 2 |
+| Nguyen, Hung Tan | 2 |
 | Nigro, Jean-Marc | 2 |
 | Nissen, Volker | 2 |
+| Noda, Takashi | 2 |
 | Ochoa, Gabriela V. | 2 |
 | Ogasawara, Yuki | 2 |
 | Ojeda, David | 2 |
 | Orvosh, David | 2 |
-| Otero, Jose | 2 |
+| Otero, José | 2 |
 | Özcan, Ender | 2 |
 | Padois, Vincent | 2 |
 | Palacios-Durazo, Ramón Alfonso | 2 |
@@ -804,7 +818,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Peterson, Gilbert L. | 2 |
 | Phelan, Steven E. | 2 |
 | Pour-Hosseini, Mohammad R. | 2 |
-| Pryor, R. J. | 2 |
+| Pryor, Richard J. | 2 |
 | Qiu, Wanhua | 2 |
 | Rabino, Giovanni A. | 2 |
 | Rafiee, Milad | 2 |
@@ -825,7 +839,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Rua, Fernando | 2 |
 | Rubinsztajn, Jérémie | 2 |
 | Rudd, James E. | 2 |
-| Sabeti, Malihe | 2 |
+| Rudolph, Stefan | 2 |
 | Sabzehzar, Amin | 2 |
 | Sadatnezhad, Khadijeh | 2 |
 | Sadreddini, M. H. | 2 |
@@ -833,14 +847,13 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Saleh, Mohamed A. | 2 |
 | Salice, Fabio | 2 |
 | Sanchez, J. M. | 2 |
-| Sanchis, Araceli | 2 |
+| Sander, Björn | 2 |
 | Santana, Roberto | 2 |
 | Saremi, Omid | 2 |
 | Sawaragi, Tetsuo | 2 |
 | Scheidler, Alexander | 2 |
 | Schut, Martijn C. | 2 |
 | Sciuto, Donatella | 2 |
-| Segovia, J. | 2 |
 | Sekaran, Mahendra | 2 |
 | Seneviratne, Gihan P. | 2 |
 | Sepúlveda, Tiago | 2 |
@@ -856,13 +869,12 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Shu, Lingyan | 2 |
 | Sick, Bernhard | 2 |
 | Silva, Álvaro | 2 |
-| Sim, Kwee-Bo | 2 |
+| Simonini, Paolo | 2 |
 | Sincak, Peter | 2 |
 | Small, Ryan | 2 |
 | Śmierzchała, Łukasz | 2 |
 | Smith, Justin T. H. | 2 |
 | Smith, Noah W. | 2 |
-| Smith, Phillip | 2 |
 | Solari, Stefania | 2 |
 | Soomro, Naeem | 2 |
 | Spears, William M. | 2 |
@@ -878,6 +890,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Takano, Ryo | 2 |
 | Takasu, Ryohei | 2 |
 | Taleb-Bendiab, Azzelarabe | 2 |
+| Tanwani, Ajay Kumar | 2 |
 | Tauritz, Daniel R. | 2 |
 | Thanheiser, Stefan | 2 |
 | Todd, Michael C. | 2 |
@@ -888,17 +901,14 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Toney, Dave | 2 |
 | Tonti, Marco | 2 |
 | Toth, Filip | 2 |
-| Tran, Trung Hau | 2 |
 | Tsuge, Kenji | 2 |
 | Tsui, Kwok Ching | 2 |
 | Tufts, Patrick | 2 |
 | Uhlig, Harald | 2 |
 | Usui, Kotaro | 2 |
-| Vallim, Rosane M.M. | 2 |
 | Vecchiola, Christian | 2 |
 | Veeramachaneni, Kalyan K. | 2 |
 | Venter, J.J. | 2 |
-| Venturini, Gilles | 2 |
 | Verber, Domen | 2 |
 | Verma, Siddharth | 2 |
 | Volger, Benedikt | 2 |
@@ -917,13 +927,13 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Witkowski, Mark | 2 |
 | Wolf, Matt B. | 2 |
 | Wortel, Inge M. N. | 2 |
+| Wu, Yao Ming | 2 |
 | Wuillemin, Pierre-Henri | 2 |
 | Würfel, Jakob | 2 |
 | Xi, Haifeng | 2 |
 | Xianyu, Bo | 2 |
 | Xu, Yang | 2 |
 | Yaghoobikia, Mina | 2 |
-| Yamada, Kazuaki | 2 |
 | Yang, Meihua | 2 |
 | Yang, Ya-Chun | 2 |
 | Yang, Ya-Liang | 2 |
@@ -934,10 +944,8 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Yıldızoğlu, Murat | 2 |
 | Zafra, Amelia | 2 |
 | Zamora, Ezequiel A. | 2 |
-| Zanini, Matteo | 2 |
 | Zeng, Lingfang | 2 |
 | Zhang, Byoung-Tak | 2 |
-| Zhang, Caili | 2 |
 | Zhang, Kaibian | 2 |
 | Zhang, Xiangzhou | 2 |
 | Zhao, Chengdong | 2 |
@@ -947,8 +955,8 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Aavani, Amir | 1 |
 | Abdelguerfi, Mahdi | 1 |
 | Abdullah Alam, Naser | 1 |
-| Abdullah, B. | 1 |
 | Abe, Noriyuki | 1 |
+| Abu, Hasnat Elias Mohammad | 1 |
 | Addison, J. D. | 1 |
 | Adegunsoye, Ayodeji | 1 |
 | Adineh-Vand, Mohammad | 1 |
@@ -977,7 +985,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Alaya, Hajer | 1 |
 | Alaybeyoğlu, A. | 1 |
 | Alcaraz-Herrera, Hugo | 1 |
-| Alexandre, F. | 1 |
+| Alexandre, Frédéric | 1 |
 | Alexiou, Katerina | 1 |
 | Alikalfa, Mete | 1 |
 | Aliprandi, Davide | 1 |
@@ -986,10 +994,8 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Alorfi, Almuhannad Sulaiman | 1 |
 | Alrazzaq, Hind | 1 |
 | Alshaikh, Fatema | 1 |
-| Alsharafat, Slaibi | 1 |
 | Alsina-Pages, Rosa Ma | 1 |
 | Altamirano Robles, Leopoldo | 1 |
-| Alterkawi, Laila | 1 |
 | Alubady, Raaid | 1 |
 | Alves, Victor | 1 |
 | Alzboon, Kawthar | 1 |
@@ -1005,6 +1011,8 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Anciutti, Isabela | 1 |
 | Andersen, Hayden | 1 |
 | Angerer, Andreas | 1 |
+| Antonelo, Eric Aislan | 1 |
+| Antonisse, H. James | 1 |
 | Antonopoulos, Ioannis | 1 |
 | Antora, Kaniz Fatema | 1 |
 | Anwar, Muhammad | 1 |
@@ -1031,7 +1039,6 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Ayele, Elias B. | 1 |
 | Aytug, Haldun | 1 |
 | Azvine, B. | 1 |
-| Baba, Mitsuru | 1 |
 | Babovic, V. | 1 |
 | Babuska, Robert | 1 |
 | Babutsidze, Zakaria | 1 |
@@ -1059,6 +1066,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Bartin, Bekir Oguz | 1 |
 | Barton, C. Michael | 1 |
 | Barton, Dianne C. | 1 |
+| Bartscht, Eckhard | 1 |
 | Barzegar, Zeynab | 1 |
 | Bashir, Maryam | 1 |
 | Basiri, Alireza | 1 |
@@ -1078,6 +1086,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Benelghali, Seifeddine | 1 |
 | Bensefia, Hassina | 1 |
 | Berger, Uta | 1 |
+| Berlanga, Antonio | 1 |
 | Berlanga, Francisco Jose | 1 |
 | Berner, Michael | 1 |
 | Bernhardt, Sebastian | 1 |
@@ -1088,7 +1097,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Bhavani, M. | 1 |
 | Bianchi, Dario | 1 |
 | Biethahn, Jörg | 1 |
-| Biondi, J. | 1 |
+| Biondi, Joëlle | 1 |
 | Bishop, Julian | 1 |
 | Blekas, Konstantinos | 1 |
 | Blount, Jonathan Joseph | 1 |
@@ -1110,7 +1119,6 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Briegel, Hans J. | 1 |
 | Brinkschulte, Melanie | 1 |
 | Brudaru, O. | 1 |
-| Bryša, Marek | 1 |
 | Buche, Cédric | 1 |
 | Buckling, Patrick | 1 |
 | Buffoni, Federico | 1 |
@@ -1129,6 +1137,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Cakar, Emre | 1 |
 | Calderoni, Stéphane | 1 |
 | Calian, Dan Andrei | 1 |
+| Calvo, Rodrigo | 1 |
 | Camastra, Francesco | 1 |
 | Camilli, Alessio | 1 |
 | Campbell, Andrew | 1 |
@@ -1138,11 +1147,10 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Cao, Chun | 1 |
 | Carbonaro, Antonella | 1 |
 | Card, Stuart W. | 1 |
-| Cardeira, C. | 1 |
+| Cardeira, Carlos | 1 |
 | Carrascal, Alberto | 1 |
 | Carroll, C. C. | 1 |
 | Carvalho, André C. P. L. F. de | 1 |
-| Carvell, Ian | 1 |
 | Casanova, Isidoro J. | 1 |
 | Castellani, Marco | 1 |
 | Castellanos, Erick | 1 |
@@ -1168,7 +1176,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Chao, Xu | 1 |
 | Chaoxia, S. H. I. | 1 |
 | Chappin, Émile | 1 |
-| Charpillet, F. | 1 |
+| Charpillet, François | 1 |
 | Chatzidimitriou, Kyriakos C. | 1 |
 | Chen, Chaofang | 1 |
 | Chen, Chia-Mei | 1 |
@@ -1179,6 +1187,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Chen, Shuai | 1 |
 | Chen, Yen-Chu | 1 |
 | Cheng, Chi Pin | 1 |
+| Cheng, D. J. | 1 |
 | Cheng, Tung Wan | 1 |
 | Cheng, Yue | 1 |
 | Chetouane, Nour | 1 |
@@ -1193,14 +1202,14 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Chu-Jiao, Wang | 1 |
 | Chung, Wei-Chan | 1 |
 | Ciaramella, Angelo | 1 |
-| Ciftci, Osman A. | 1 |
 | Ciubotariu, Vlad Andrei | 1 |
+| Clymer, John R. | 1 |
 | Coello Coello, Carlos A. | 1 |
 | Conant-Pablos, Santiago Enrique | 1 |
 | Conrady, Simon | 1 |
 | Coombe, Cameron | 1 |
 | Corcoran, A.L. | 1 |
-| Cordón, O. | 1 |
+| Cordón, Oscar | 1 |
 | Corns, Steven Michael | 1 |
 | Cortellessa, Vittorio | 1 |
 | Cosa, Stefan Marius | 1 |
@@ -1229,7 +1238,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Dasgupta, Dipankar | 1 |
 | de Boer, Bart | 1 |
 | De Felice, F. | 1 |
-| de Garis, H. | 1 |
+| de Garis, Hugo | 1 |
 | De Keyser, Robain | 1 |
 | de la Maza, Michael | 1 |
 | de la Ossa, Luis | 1 |
@@ -1281,15 +1290,17 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Ebadzadeh, Mohammad Mehdi | 1 |
 | Edenhofer, Sarah | 1 |
 | Edmonds, Bruce | 1 |
-| Eftekhari, M. | 1 |
+| Eftekhari, Mahdi | 1 |
 | Egert, Chris | 1 |
 | Ehlen, Mark A. | 1 |
 | Ehlers, Elizabeth Marie | 1 |
-| Eiben, A.E. | 1 |
+| Ehrentraut, G. | 1 |
+| Ehrentreich, Norman | 1 |
+| Eiben, Agoston Endre | 1 |
 | Eick, Christoph F. | 1 |
 | Eidson, Eric D. | 1 |
 | Eisenbarth, Hedwig | 1 |
-| El Bachir Menai, M. | 1 |
+| El Bachir Menai, Mohamed | 1 |
 | El-Rabeey, M. | 1 |
 | Elarbi, Maha | 1 |
 | Elberrichi, Zakaria | 1 |
@@ -1299,11 +1310,14 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Elliott, Dylan J. | 1 |
 | Elmroth, Erik | 1 |
 | Elnagar, Ashraf | 1 |
+| Engel, Jens | 1 |
 | Ennis, Sean | 1 |
 | Eppstein, Margaret J. | 1 |
 | Erickson, Micah A. | 1 |
 | Escalante, Diego M. | 1 |
 | Esfandiar, Pooya | 1 |
+| Esfandyari, Mohammad Javad | 1 |
+| Esfandyari, Mojtaba | 1 |
 | Esp, D.G. | 1 |
 | Espié, Stéphane | 1 |
 | Everson, Raymond Cecil | 1 |
@@ -1317,13 +1331,12 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Faris, Hossam | 1 |
 | Fatene, M. | 1 |
 | Fazendeiro, Paulo A.P. | 1 |
-| Federico, J. | 1 |
 | Feng, Bin | 1 |
 | Feng, Limei | 1 |
 | Ferdaus, Md Meftahul | 1 |
 | Fernandes, Diogo A.B. | 1 |
 | Fernandez, Benito R. | 1 |
-| Fernández, J. C. | 1 |
+| Fernández, Juan Carlos | 1 |
 | Ficek, Rhonda | 1 |
 | Fidock, Justin | 1 |
 | Filatova, Tatiana | 1 |
@@ -1331,6 +1344,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Filipiak, Sylwester | 1 |
 | Filotheou, Alexandros | 1 |
 | Filzmoser, Michael | 1 |
+| Fiorellato, Fabio | 1 |
 | Fiorentini, Riccardo | 1 |
 | Firoozpour, Loghman | 1 |
 | Fisch, Dominik | 1 |
@@ -1357,6 +1371,8 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Fu, Shih-Chuan | 1 |
 | Fu, Xian | 1 |
 | Fujii, Kozo | 1 |
+| Fukuyori, Masahiro | 1 |
+| Funk, Shelby | 1 |
 | Furuholmen, Marcus | 1 |
 | Furukawa, Kiyoshi | 1 |
 | Furuya, Yushi | 1 |
@@ -1369,6 +1385,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Garibaldi, Jonathan M. | 1 |
 | Garratt, Matthew | 1 |
 | Garza-Cuellar, Alejandro | 1 |
+| Garzarán, María Jesús | 1 |
 | Gaspar, A. | 1 |
 | Gawali, Mahendra Bhatu | 1 |
 | Ge, Zhiyuan | 1 |
@@ -1389,11 +1406,9 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Giráldez, Raúl | 1 |
 | Glette, Kyrre | 1 |
 | Glize, Pierre | 1 |
-| Goldberg, M. | 1 |
 | Goldsmith, S. Y. | 1 |
 | Gong, Jianxing | 1 |
 | Goňo, Radomír | 1 |
-| Gonzalez, V. | 1 |
 | Goodarzian, Saeid | 1 |
 | Goodloe, Mike | 1 |
 | Goodman, Erik D. | 1 |
@@ -1408,6 +1423,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Grimm, Volker | 1 |
 | Gruhl, Christian | 1 |
 | Gu, Dong-Bing | 1 |
+| Gudwin, Ricardo Ribeiro | 1 |
 | Guevara, César | 1 |
 | Gulpan, Eldrey | 1 |
 | Guo, Qiao | 1 |
@@ -1448,6 +1464,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Hassoun, Mohammad H. | 1 |
 | Hatko, Reinhard | 1 |
 | Hattori, Shimmi | 1 |
+| Hawari, H. | 1 |
 | Hayashi, A. | 1 |
 | He, C. | 1 |
 | He, Jian | 1 |
@@ -1460,13 +1477,12 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Hewahi, Nabil | 1 |
 | Hexmoor, Henry | 1 |
 | Heydecker, B. G. | 1 |
-| Hideki, K. | 1 |
 | Hiemer, Andreas | 1 |
 | Hingston, Philip | 1 |
 | Hinton, Fred | 1 |
 | Hirayama, Chiaki | 1 |
 | Hirsbrunner, B. | 1 |
-| Ho, C. | 1 |
+| Höfferer, Max | 1 |
 | Hofmeyr, Steven A. | 1 |
 | Holdsworth, Michael J. | 1 |
 | Holliday, Matthew J. | 1 |
@@ -1476,7 +1492,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Hong, Yu-Rong | 1 |
 | Hoseini, Shokoofeh | 1 |
 | Hoshino, Yukinobu | 1 |
-| Hosoe, S. | 1 |
+| Hosoe, Shigeyuki | 1 |
 | Hossain, Murad | 1 |
 | Hovin, Mats | 1 |
 | Hsieh, Shang-Lin | 1 |
@@ -1496,22 +1512,22 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Hufschlag, Klaus | 1 |
 | Hung, Chih-Cheng | 1 |
 | Hurley, John K. | 1 |
-| Hussein, Prince | 1 |
 | Huy, Thach Nguyen | 1 |
 | Huygens, Christophe | 1 |
+| Hwang, Chul-Min | 1 |
 | Hyde, Matthew | 1 |
 | Iacopetta, Maurizio | 1 |
 | Ibrahim, Hamza Awad Hamza | 1 |
-| Ichiro, N. | 1 |
 | Ieumwananonthachai, Arthur | 1 |
 | Igari, Fumie | 1 |
 | Igusa, Takeru | 1 |
 | Ii, H. | 1 |
-| Iizuka, H. | 1 |
+| Iizuka, Hiroyuki | 1 |
 | Imecs, Maria | 1 |
 | Inácio, Pedro R.M. | 1 |
 | Inagaki, Fumitatsu | 1 |
 | Ioup, Elias | 1 |
+| Iran-Nejad, Asghar | 1 |
 | Iseya, Saori | 1 |
 | Ishihara, Hideshi | 1 |
 | Islam, Md. Monirul | 1 |
@@ -1520,6 +1536,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Ivaldi, Serena | 1 |
 | Ivarsson, Patrik | 1 |
 | Ivliev, S. | 1 |
+| Iwakoshi, Yasushi | 1 |
 | Izuchukwu, Amannah Constance | 1 |
 | Jacques, Julie | 1 |
 | Jaime, Karina | 1 |
@@ -1546,10 +1563,12 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Jouffe, Lionel | 1 |
 | Jourdan, Laetitia | 1 |
 | Juan, Alejandro | 1 |
+| Juan, Yu-Fang | 1 |
 | Juaquera, John Emman | 1 |
 | Juhár, Jozef | 1 |
 | Juliano, Benjoe | 1 |
 | Junaid, Muhammad Bilal | 1 |
+| Jungbluth, Johannes | 1 |
 | Junges, Robert | 1 |
 | Jurado, Francisco | 1 |
 | Kaestner, M. | 1 |
@@ -1557,6 +1576,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Kalkowski, Edgar | 1 |
 | Kamei, Katsuari | 1 |
 | Kang, Han-Bit | 1 |
+| Kang, Hoon | 1 |
 | Kanniappan, Jayashree | 1 |
 | Kanno, Ryutaro | 1 |
 | Kapanoglu, Muzaffer | 1 |
@@ -1566,20 +1586,18 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Karl, Wolfgang | 1 |
 | Kasmarik, Kathryn | 1 |
 | Katada, Yoshiaki | 1 |
-| Katebi, Seraj D. | 1 |
 | Kato, Jefferson Satoshi | 1 |
 | Kaur, Arvinder | 1 |
 | Kaur, Kamadeep | 1 |
 | Kazakov, Dimitar | 1 |
-| Kearney, P. J. | 1 |
-| Keenan, B. T. | 1 |
-| Keita, M. | 1 |
+| Kearney, Paul J. | 1 |
+| Keenan, Brendan T. | 1 |
 | Kelemen, Arpad | 1 |
 | Keller, Hubert B. | 1 |
 | Khalaf, Osamah Ibrahim | 1 |
 | Khandakar, Amith | 1 |
 | Khezri, Edris | 1 |
-| Khorshidi, M. | 1 |
+| Khorshidi, Maryam | 1 |
 | Kiesel, Andrea | 1 |
 | Kim, Dai-Jin | 1 |
 | Kim, Heebal | 1 |
@@ -1603,7 +1621,6 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Kokol, Peter | 1 |
 | Kolehmainen, Mikko | 1 |
 | Kong, Jiangtao | 1 |
-| Konishi, Tadataka | 1 |
 | Korovkin, Kostyantyn | 1 |
 | Kounev, Samuel | 1 |
 | Koyama, Yuhsuke | 1 |
@@ -1619,6 +1636,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Kumar, Swaraj | 1 |
 | Kumar, T. S. Sanal | 1 |
 | Kunde, Wilfried | 1 |
+| Kushchu, Ibrahim | 1 |
 | Kushida, Jun-ichi | 1 |
 | Kusiak, Andrew | 1 |
 | La Cava, William | 1 |
@@ -1629,7 +1647,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Lamarca, Mariano | 1 |
 | Lanaridis, Aris | 1 |
 | Lang, R. I. W. | 1 |
-| Lange, M. | 1 |
+| Lange, Mandy | 1 |
 | Langs, Oswaldo Vélez | 1 |
 | Lässig, Jörg | 1 |
 | Lataifeh, Mohammed | 1 |
@@ -1639,7 +1657,6 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Leal e Sousa, Rita | 1 |
 | Lee, Allen | 1 |
 | Lee, Chang Seok | 1 |
-| Lee, Dong-Wook | 1 |
 | Lee, Jia-Hua | 1 |
 | Lee, Jonathan | 1 |
 | Lee, Jongsoo | 1 |
@@ -1648,6 +1665,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Lee-Johnson, Christopher Peter | 1 |
 | Lehner, Patrick | 1 |
 | Lehre, Per Kristian | 1 |
+| Leitner, Juergen | 1 |
 | Lelu, Alain | 1 |
 | Lemon, Oliver | 1 |
 | Lemouzy, Sylvain | 1 |
@@ -1669,6 +1687,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Li, Xi | 1 |
 | Li, Xianpei | 1 |
 | Li, Xiaodong | 1 |
+| Li, Xiaoming | 1 |
 | Li, Xin | 1 |
 | Li, Xiukui | 1 |
 | Li, Xuanlu | 1 |
@@ -1682,6 +1701,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Lin, Chang-Li | 1 |
 | Lin, Feng-Tse | 1 |
 | Lin, Hsiao-Chung | 1 |
+| Lin, Hsio-Yi | 1 |
 | Lin, Hsuan-Ta | 1 |
 | Lin, Jia-Huei | 1 |
 | Lin, Jianhua | 1 |
@@ -1707,7 +1727,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Lode, Clemens | 1 |
 | Loiseau, Irène | 1 |
 | Lopez, Aurelio Lopez | 1 |
-| Lopez-Garcia, P. | 1 |
+| Lopez-Garcia, Pedro | 1 |
 | Lorscheid, Iris | 1 |
 | Lotfi, Sima | 1 |
 | Lou, Hua Jane | 1 |
@@ -1716,6 +1736,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Lu, Xin | 1 |
 | Lu, Yiming | 1 |
 | Lucas, Caro | 1 |
+| Lujan, Alejandro | 1 |
 | Lukins, Timothy Campbell | 1 |
 | Luo, Renwei | 1 |
 | Luo, Wenjian | 1 |
@@ -1727,6 +1748,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Machado, Jose Manuel | 1 |
 | Madani, Afsaneh | 1 |
 | Madkour, Youssef | 1 |
+| Madrid, Marconi Kolm | 1 |
 | Maeda, Tatsushi | 1 |
 | Maezawa, Chikara | 1 |
 | Magdalena, Luis | 1 |
@@ -1737,7 +1759,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Majd, Mahshid | 1 |
 | Makmal, Adi | 1 |
 | Malliris, Efthimios | 1 |
-| Mammeri, Z. | 1 |
+| Mammeri, Zoubir | 1 |
 | Mancastroppa, Alex | 1 |
 | Mandala, Rila | 1 |
 | Mandiau, René | 1 |
@@ -1756,7 +1778,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Márquez-Chamorro, Alfonso | 1 |
 | Martin, J. F. | 1 |
 | Martinez, D. Leal | 1 |
-| Masegosa, A.D. | 1 |
+| Masegosa, Antonio David | 1 |
 | Massoud Amin, S. | 1 |
 | Matarić, Maja J. | 1 |
 | Matesic, Brian | 1 |
@@ -1771,29 +1793,30 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | McDonnell, John R. | 1 |
 | McGrattan, Ellen | 1 |
 | McIntyre-Wyma, Nicholas D. | 1 |
+| McKay, Robert I. | 1 |
 | Mduma, Neema | 1 |
 | Medsker, Larry R. | 1 |
 | Meguro, Yuuhou | 1 |
 | Mehrotra, Kishan G. | 1 |
 | Mei, Yi | 1 |
 | Meidinger, Michael | 1 |
+| Mekaouche, Abdelouahab | 1 |
 | Meng, Chen-Lu | 1 |
 | Meng, Xianquan | 1 |
 | Mengel, Susan A. | 1 |
 | Menssen, Simon | 1 |
 | Meredith, D. L. | 1 |
-| Merlat, W. | 1 |
+| Merlat, Walter | 1 |
 | Mgawe, Bonny | 1 |
 | Mianowski, Marcin | 1 |
 | Michalski, Ryszard S. | 1 |
 | Michelan, Roberto | 1 |
 | Migeon, Frédéric | 1 |
-| Migliavacca, Matteo | 1 |
 | Miikkulainen, Risto | 1 |
 | Mikami, Sadayoshi | 1 |
 | Milford, Michael | 1 |
 | Miller, Chad J. | 1 |
-| Minns, A. W. | 1 |
+| Minns, Anthony W. | 1 |
 | Miranda, Miguel F. | 1 |
 | Miranda, Thiago Zafalon | 1 |
 | Miranda, Tiago | 1 |
@@ -1814,17 +1837,18 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Moore, Johanna D. | 1 |
 | Moore, Rashad L. | 1 |
 | Moran-Mendoza, Onofre | 1 |
+| Moreno, José Alí | 1 |
 | Moreno, Miguel Ángel Mendoza | 1 |
 | Moriarty, David E. | 1 |
 | Morikawa, Koji | 1 |
 | Morrow, Michael | 1 |
 | Moschner, Markus | 1 |
 | Moulet, Sonia | 1 |
+| Moussi, Lubnen Name | 1 |
 | Mozolin, Mikhail Victorovich | 1 |
 | Mucientes, Manuel | 1 |
 | Mück, Tiago | 1 |
 | Müller, Birgit | 1 |
-| Müller, K. | 1 |
 | Munkhdalai, Lkhagvadorj | 1 |
 | Munkhdalai, Tsendsuren | 1 |
 | Muñoz, Alberto | 1 |
@@ -1842,7 +1866,6 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Nagwanshi, Kapil Kumar | 1 |
 | Naj, Adam C. | 1 |
 | Najera, Guillermo | 1 |
-| Nakada, Tomohiro | 1 |
 | Nakajima, Akira | 1 |
 | Nakajima, Nobuo | 1 |
 | Nakamura, Masaki | 1 |
@@ -1856,12 +1879,12 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Nawa, Norberto Eiji | 1 |
 | Negatu, Aregahegn | 1 |
 | Netchaev, Anton | 1 |
-| Neto, A. Miranda | 1 |
+| Neto, Arthur de Miranda | 1 |
 | Neumann, Frank | 1 |
 | Neves, R. | 1 |
 | Newall, Jim | 1 |
 | Nezhad, J. Tahmores | 1 |
-| Ngai, E. W. T. | 1 |
+| Ngai, Eric W.T. | 1 |
 | Nguyen, Dinh Truc | 1 |
 | Nguyễn, Quang Ngọc | 1 |
 | Nguyen, Thuc Dinh | 1 |
@@ -1871,12 +1894,12 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Nidorf, David G. | 1 |
 | Nielsen, Morten | 1 |
 | Nikanjam, Amin | 1 |
+| Nikolopoulos, Chris | 1 |
 | Niles, Kendall N. | 1 |
 | Nisbett, Richard E. | 1 |
 | Nishikawa, I. | 1 |
 | Nishizono, Takenori | 1 |
 | Niska, Harri | 1 |
-| Noda, Takashi | 1 |
 | Nojima, Yusuke | 1 |
 | Norbu, Sonam | 1 |
 | Nowacki, Jerzy P. | 1 |
@@ -1884,25 +1907,26 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Oberoi, Karmanya | 1 |
 | Ochieng, Seth | 1 |
 | Odetayo, M. O. | 1 |
-| Ohkura, K. | 1 |
+| Ohkura, Kazuhiro | 1 |
 | Ohmacht, Martin | 1 |
-| Ohuchi, A. | 1 |
+| Ohuchi, Azuma | 1 |
 | Okamoto, Takuya | 1 |
 | Okumoto, Takaaki | 1 |
 | Okyay, M. S. | 1 |
 | Oliveira, Luiz Otavio Vilas Boas | 1 |
 | Olson, Richard L. | 1 |
 | Onan, A. | 1 |
-| Onieva, E. | 1 |
+| Onieva, Enrique | 1 |
 | Onland-Moret, N. Charlotte | 1 |
 | Oomen, Roelof | 1 |
 | Oppacher, Franz | 1 |
 | Oppong, Yea | 1 |
 | Ordonez G, Bertha E. | 1 |
+| Orellana-Moyao, David R. | 1 |
 | Ortega, Manuel | 1 |
 | Ortiz Esquivel, Ariel Esaú | 1 |
 | Ortíz-Bayliss, José Carlos | 1 |
-| Osaba, E. | 1 |
+| Osaba, Eneko | 1 |
 | Otte, Christoph | 1 |
 | Ouahada, Khmaies | 1 |
 | Ouanes, Abdelhamid | 1 |
@@ -1910,6 +1934,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Packard, Norman H. | 1 |
 | Padhy, N. | 1 |
 | Padrón, Joaquín Rivera | 1 |
+| Padua, David A. | 1 |
 | Pakraei, Ahmad Reza | 1 |
 | Palacios, Ana Maria | 1 |
 | Palado, Gabrielle | 1 |
@@ -1931,12 +1956,11 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Pathak, Shray | 1 |
 | Pazzi, Richard W. | 1 |
 | Pchelkin, Arthur | 1 |
-| Peddola, Srinivas | 1 |
 | Pedrozo, Wendel Goes | 1 |
 | Peeters, Petra H. M. | 1 |
 | Peng, Hao | 1 |
 | Pepple, Mark A. | 1 |
-| Perallos, A. | 1 |
+| Perallos, Asier | 1 |
 | Perdigau, Eric | 1 |
 | Peregrín, Antonio | 1 |
 | Perez, Manuel Gil | 1 |
@@ -1955,6 +1979,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Pinto, Filipe | 1 |
 | Piou, Cyril | 1 |
 | Pirsch, Peter | 1 |
+| Pitangui, Cristiano Grijó | 1 |
 | Plumbley, Mark | 1 |
 | Podgorelec, Vili | 1 |
 | Podlasek, Szymon | 1 |
@@ -1963,7 +1988,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Portela, Carlos Filipe | 1 |
 | Portela, Filipe | 1 |
 | Portier, Pierre | 1 |
-| Portmann, M.-C. | 1 |
+| Portmann, Marie-Claude | 1 |
 | Potter, Mitchell A. | 1 |
 | Pourbasheer, Eslam | 1 |
 | Pourmohseni, Behnaz | 1 |
@@ -1972,7 +1997,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Power, June | 1 |
 | Prado, Rocío P. | 1 |
 | Price, G. | 1 |
-| Priya, A. T. R. Krishna | 1 |
+| Priya, Anusha | 1 |
 | Proli, Gianluca | 1 |
 | Psomopoulos, Fotis | 1 |
 | Purvis, Martin | 1 |
@@ -1981,7 +2006,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Qian, Hong | 1 |
 | Qian, Liqiang | 1 |
 | Qu, Rong | 1 |
-| Quint, T. | 1 |
+| Quint, Thomas | 1 |
 | Quintela, Hélder | 1 |
 | Radchuk, Viktoriia | 1 |
 | Radu, Șerban | 1 |
@@ -1998,6 +2023,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Ramirez, Alvaro | 1 |
 | Ran, Weizhi | 1 |
 | Rasch, Sebastian | 1 |
+| Rasheed, Khaled | 1 |
 | Rastegari, Samaneh | 1 |
 | Rastelli, Valentina | 1 |
 | Ravi, Prabha | 1 |
@@ -2024,8 +2050,8 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Ríos, Juan | 1 |
 | Rios-Boutin, Joaquin | 1 |
 | Riquelme, José C. | 1 |
-| Rivas, V. M. | 1 |
-| Rivero, S. L. de Medeiros | 1 |
+| Rivas, Víctor M. | 1 |
+| Rivero, Sérgio Luiz de Medeiros | 1 |
 | Rizzo, Donna M. | 1 |
 | Roberts, Barry A. | 1 |
 | Roberts, Blake Jr. | 1 |
@@ -2041,7 +2067,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Rogula, Edyta | 1 |
 | Rohal-Ilkiv, Boris | 1 |
 | Rojas, Raul Fernandez | 1 |
-| Romero, C. | 1 |
+| Romero, Cristóbal | 1 |
 | Rosner, Mike | 1 |
 | Ross, Susi | 1 |
 | Rossi, Anna Maria | 1 |
@@ -2051,7 +2077,6 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Rowe, Jonathan E. | 1 |
 | Roxburgh, Nicholas | 1 |
 | Rozman, Ivan | 1 |
-| Rudolph, Stefan | 1 |
 | Rudziński, Filip | 1 |
 | Ruiter, Aad | 1 |
 | Rullo, Pasquale | 1 |
@@ -2072,9 +2097,8 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Sami, Ashkan | 1 |
 | Samuel, Prithi | 1 |
 | Sanatkar, Hooman | 1 |
-| Sanchez, E. | 1 |
+| Sanchez, Élie | 1 |
 | Sánchez, J.L. | 1 |
-| Sander, Björn | 1 |
 | Sandnes, Frode Eika | 1 |
 | Sannier, Adrian V. | 1 |
 | Santini, Cristina C. | 1 |
@@ -2087,7 +2111,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Sato, Minato | 1 |
 | Sato, Takuro | 1 |
 | Satzger, Benjamin | 1 |
-| Saunders, V. A. | 1 |
+| Saunders, Venetia A. | 1 |
 | Savage, Tony | 1 |
 | Saxon, Shaun | 1 |
 | Sbicca, Adriana | 1 |
@@ -2096,6 +2120,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Schlemmer, Matthias | 1 |
 | Schlueter, Martin | 1 |
 | Schmitt, Peter | 1 |
+| Schneider, Nicolas | 1 |
 | Schneider, Tim | 1 |
 | Schoenauer, Marc | 1 |
 | Schog, Sabrina | 1 |
@@ -2122,6 +2147,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Sergi, Muna | 1 |
 | Serkani, Elham | 1 |
 | Setiawan, Budi Darma | 1 |
+| Sevilla, C. | 1 |
 | Seyed Ebrahimi, Seyed Hossein | 1 |
 | Sha'Aban, J. | 1 |
 | Shabbir, Wasif | 1 |
@@ -2155,7 +2181,6 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Sillanpaa, Nora | 1 |
 | Simões, Luís F. | 1 |
 | Simon, M. C. | 1 |
-| Simonini, Paolo | 1 |
 | Singh, Munindar P. | 1 |
 | Singla, Abhishek | 1 |
 | Sinnott-Armstrong, Nicholas A. | 1 |
@@ -2182,7 +2207,6 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Sood, Neera | 1 |
 | Sorrenti, D. | 1 |
 | Sougné, Jacques | 1 |
-| Sowden, Daniel | 1 |
 | Sparkman, Gayle | 1 |
 | Spiessens, Piet | 1 |
 | Spohn, Bryan G. | 1 |
@@ -2246,6 +2270,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Tamborini, Roberto | 1 |
 | Tamijeselvy, P. | 1 |
 | Tan, Chew Lim | 1 |
+| Tan, Jianxiong | 1 |
 | Tan, Jie | 1 |
 | Tanabe, K. | 1 |
 | Tanaka, Hisashi | 1 |
@@ -2258,7 +2283,6 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Taniguchi, Noriyuki | 1 |
 | Tantar, Alexandru-Adrian | 1 |
 | Tantar, Emilia | 1 |
-| Tanwani, Ajay Kumar | 1 |
 | Tao, Hua Min | 1 |
 | Tardieu, Samuel | 1 |
 | Tasharrofi, Shahab | 1 |
@@ -2280,16 +2304,15 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Theodosiou, A. | 1 |
 | Thomas, James G. | 1 |
 | Thompson, Ruth J. | 1 |
-| Thongnim, P. | 1 |
+| Thongnim, Pattharaporn | 1 |
 | Tian, Weixian | 1 |
 | Tianrungroj, Yossathorn | 1 |
 | Tiersch, Markus | 1 |
 | Tindale, Robin | 1 |
 | Tinoco, Joaquim | 1 |
+| Tjoa, A. Min | 1 |
 | Todd, Peter M. | 1 |
 | Tomko, Nicholas | 1 |
-| Tomohiro, H. | 1 |
-| Tonev, Anton Z. | 1 |
 | Torguet, Patrice | 1 |
 | Torres, Gustavo | 1 |
 | Torresen, Jim | 1 |
@@ -2309,11 +2332,14 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Tu, James Zhen | 1 |
 | Tucci, Michele | 1 |
 | Tulai, Alexander F. | 1 |
+| Tunstel, Eddie | 1 |
 | Turk, Benjamin E. | 1 |
 | Turner, Roy M. | 1 |
 | Tuszyński, Krzysztof | 1 |
 | Tzeng, Sz-Ting | 1 |
+| U, ManChon | 1 |
 | Uchimura, Keiichi | 1 |
+| Untersmeyer, P. | 1 |
 | Ustyuzhanin, Andrey | 1 |
 | Uz Zaman, S. M. Ashfaq | 1 |
 | Vadas, Robert | 1 |
@@ -2321,6 +2347,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Vale, Zita | 1 |
 | Valencia, Alfonso | 1 |
 | Valenzuela, Christine L. | 1 |
+| Vallim, Rosane M.M. | 1 |
 | van Loon, Emiel | 1 |
 | Van Nimmen, Els | 1 |
 | Van Veldhuizen, David A. | 1 |
@@ -2332,15 +2359,15 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Vikas, K. Sree | 1 |
 | Vilalta, Ricardo | 1 |
 | Villar, Pedro | 1 |
-| Villmann, T. | 1 |
+| Villmann, Thomas | 1 |
 | Vinogradov, Alexander | 1 |
 | Vinothini, Arumugham | 1 |
 | Vitků, Jaroslav | 1 |
+| Vizcaíno González, José Federico | 1 |
 | Voigt, Daniel | 1 |
 | von Proeck, David | 1 |
 | Voukantsis, Dimitris | 1 |
 | Wade, Stephen J. | 1 |
-| Wafa', N.A. | 1 |
 | Wah, Benjamin Wan-Sang | 1 |
 | Waleed, Zina | 1 |
 | Walter, Debbie | 1 |
@@ -2387,10 +2414,10 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Wu, Ping | 1 |
 | Wu, Shelly Xiaonan | 1 |
 | Wu, Shizhe | 1 |
-| Wu, Yao-Ming | 1 |
 | Wu, Zhengping | 1 |
 | Wyard-Scott, Loren | 1 |
 | Xi, Jiazhen | 1 |
+| Xi, PengJian | 1 |
 | Xia, Dan | 1 |
 | Xia, Xiao-Lei | 1 |
 | Xiang, Xiaojia | 1 |
@@ -2404,6 +2431,8 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Yachida, Masahiko | 1 |
 | Yadollahi, Mohammad Mehdi | 1 |
 | Yamada, D. | 1 |
+| Yamada, Kazuaki | 1 |
+| Yamada, Kentaro | 1 |
 | Yamaguchi, Rie Shigetomi | 1 |
 | Yamaguchi, Tomohiro | 1 |
 | Yamamoto, Masahito | 1 |
@@ -2445,6 +2474,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Zamenopoulos, Theodore | 1 |
 | Zanni-Merk, Cecilia | 1 |
 | Zatko, Gregor | 1 |
+| Zaverucha, Gerson | 1 |
 | Zeeshan, Hafiz Muhammad | 1 |
 | Zeiglar, B. P. | 1 |
 | Zeits, James M. | 1 |
@@ -2471,3 +2501,4 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Zini, Floriano | 1 |
 | Zolghadri, Mansoor J. | 1 |
 | Zouri, Nicoleta | 1 |
+| Zozaya-Gorostiza, Carlos | 1 |
