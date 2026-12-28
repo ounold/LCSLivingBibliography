@@ -145,7 +145,7 @@ UR  - https://doi.org/10.1145/3638530.3654307
 AN  - P-cca028b5-d1cf-5039-a39b-7d3751bc3314
 ER  - 
 
-TY  - GEN
+TY  - RPRT
 ID  - Abbass2004Online
 AU  - Abbass, Hussein A.
 AU  - Bacardit, Jaume
@@ -153,6 +153,8 @@ AU  - Butz, Martin Volker
 AU  - Llorà, Xavier
 TI  - Online Adaptation in Learning Classifier Systems: Stream Data Mining
 PY  - 2004
+M1  - 2004031
+PB  - Illinois Genetic Algorithms Laboratory
 AN  - P-c0ef93b7-61fd-53eb-92c1-9060e53860ae
 ER  - 
 
@@ -3893,6 +3895,7 @@ TY  - JOUR
 ID  - Bashir2014Compare
 AU  - Bashir, Lubna Zaghlul
 TI  - Compare Between Flat and Hierarchical Architecture In Learning Classifier System for Robotics Controller
+T2  - International Journal of Scientific & Engineering Research
 PY  - 2014
 AN  - P-01f1d38f-efc7-5c1b-b14a-c2be13179811
 ER  - 
@@ -5630,7 +5633,10 @@ ID  - Borisov2002Learning
 AU  - Borisov, Arkady
 AU  - Vasilyev, Alexey S.
 TI  - Learning Classifier Systems in Autonomous Agent Control Tasks
+T2  - Proceedings of the 5th International Conference on Application of Fuzzy Systems and Soft Computing (ICAFS 2002)
 PY  - 2002
+SP  - 36
+EP  - 42
 AN  - P-25d1e7fc-e1a7-54dd-be97-b27aa369f372
 ER  - 
 
@@ -7663,12 +7669,16 @@ UR  - https://doi.org/10.1007/978-3-540-87702-8_5
 AN  - P-93bb22d7-d1c2-5eb6-9eb9-72f5ab97cc23
 ER  - 
 
-TY  - GEN
+TY  - CPAPER
 ID  - Butz1999Action
 AU  - Butz, Martin Volker
 AU  - Stolzmann, Wolfgang
+A2  - Wu, Annie S.
 TI  - Action-Planning in Anticipatory Classifier Systems
+T2  - Proceedings of the 1999 Genetic and Evolutionary Computation Conference Workshop Program
 PY  - 1999
+SP  - 242
+EP  - 249
 AN  - P-4439c545-147c-59ae-897e-adf7a6c6912e
 ER  - 
 
@@ -8919,7 +8929,11 @@ ID  - Cadrik2014Extracting
 AU  - Cádrik, Tomas
 AU  - Mach, Marian
 TI  - Extracting rules from ZCS evolutionary classifier system for the purpose of future usage in robotic systems
+T2  - Proceedings of the 20th International Conference on Soft Computing (MENDEL 2014)
 PY  - 2014
+SP  - 393
+EP  - 396
+CY  - Brno
 UR  - https://www.researchgate.net/profile/Tomas-Cadrik/publication/287198016_Exracting_rules_from_ZCS_evolutionary_classifier_system_for_the_purpose_of_future_usage_in_robotic_systems/links/5672853908ae54b5e462b07e/Exracting-rules-from-ZCS-evolutionary-classifier-system-for-the-purpose-of-future-usage-in-robotic-systems.pdf
 AN  - P-b24d3489-8759-5a68-b207-045c3487ea53
 ER  - 
@@ -11005,6 +11019,7 @@ ID  - Cichosz1996Faster
 AU  - Cichosz, Paweł
 AU  - Mulawka, Jan J.
 TI  - Faster temporal credit assignment in learning classifier systems
+T2  - Proceedings of the First Polish Conference on Evolutionary Algorithms (KAE-96)
 PY  - 1996
 AN  - P-edd8b4a8-cbb2-55fb-8dc5-b3724541b313
 ER  - 
@@ -12740,7 +12755,9 @@ AU  - Decraene, James
 AU  - Mitchell, George G.
 AU  - McMullin, Barry
 TI  - Studying complex adaptive systems using molecular classifier systems
+T2  - Proceedings of the European Conference on Complex Systems (ECCS 2007)
 PY  - 2007
+SP  - 174
 AN  - P-c7272e25-4eb7-5973-8e1b-a2f1d956e18b
 ER  - 
 
@@ -13096,12 +13113,13 @@ UR  - https://ethos.bl.uk/OrderDetails.do?uin=uk.bl.ethos.430946
 AN  - P-0bed3f9f-2755-5e50-963f-4fc20a830e0b
 ER  - 
 
-TY  - JOUR
+TY  - CPAPER
 ID  - Dixon2004Strategies
 AU  - Dixon, Phillip William
 AU  - Corne, David W.
 AU  - Oates, Martin John
 TI  - Strategies and Techniques to Combat Over-Generality in a Learning Classifier System
+T2  - 6th International Workshop on Learning Classifier Systems (IWLCS 2003)
 PY  - 2004
 AN  - P-53336358-4134-549a-bdbc-c7dec9a69d82
 ER  - 
@@ -14281,6 +14299,7 @@ ID  - ElGhalayini2008New
 AU  - El-Ghalayini, Haya
 AU  - Kharbat, Faten F.
 TI  - A New Approach for Developing Ontology From Generated Ruleset
+T2  - Proceedings of the International Arab Conference on Information Technology (ACIT 2008)
 PY  - 2008
 UR  - https://www.researchgate.net/profile/Faten-Kharbat/publication/255670766_A_New_Approach_for_Developing_Ontology_from_Generated_Ruleset/links/54cb2cf00cf22f98631e33c9/A-New-Approach-for-Developing-Ontology-from-Generated-Ruleset.pdf
 AN  - P-82b91bfd-a60c-5296-bcd6-d22fef7c89f6
@@ -15173,6 +15192,7 @@ AU  - Pathak, Ken
 AU  - Niles, Kendall N.
 TI  - Kolmogorov-Arnold Networks for Time Series Forecasting: Architectures, Implementation, and Evaluation
 PY  - 2026
+PB  - Institute of Electrical and Electronics Engineers (IEEE)
 DO  - 10.36227/techrxiv.177130591.14244418/v1
 UR  - https://doi.org/10.36227/techrxiv.177130591.14244418/v1
 AN  - P-07d5c8c6-3236-537d-a121-2d1367dc486d
@@ -15923,11 +15943,12 @@ UR  - https://books.google.com/books?hl=en&lr=lang_en&id=PeKcIfLySL4C&oi=fnd&pg=
 AN  - P-796828b3-9a2e-59c8-a8a2-7168ae2127e8
 ER  - 
 
-TY  - GEN
+TY  - CPAPER
 ID  - Forrest1999John
 AU  - Forrest, Stephanie
 AU  - Hofmeyr, Steven A.
 TI  - John Holland's invisible hand: An artificial immune system
+T2  - Festschrift held in honor of John Holland, University of Michigan
 PY  - 1999
 UR  - https://neuro.bstu.by/our/festschrift.pdf
 AN  - P-2dc630e2-435f-512e-92aa-b9cc0af0d219
@@ -19633,6 +19654,7 @@ AU  - Pätzel, David
 AU  - Wurth, Jonathan
 TI  - Suprb in the Context of Rule-Based Machine Learning
 PY  - 2023
+PB  - Elsevier BV
 UR  - https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4481895
 AN  - P-342ee87d-7a0a-5028-b082-6a8975db4bbf
 ER  - 
@@ -19941,6 +19963,7 @@ AU  - Hernández, Jairo Ernesto Castillo
 AU  - Ha, Wonsook
 AU  - Sridhar, Venkataramana
 TI  - Assessing Canal Structure Automation Rules Using an Accuracy-Based Learning Classifier System, a Genetic Algorithm, and a Hydraulic Simulation Model in the Boise River
+T2  - Proceedings of the 2012 World Environmental and Water Resources Congress (EWRI-ASCE)
 PY  - 2012
 UR  - https://scholarworks.boisestate.edu/civileng_facpubs/37/
 AN  - P-e0ddb9be-b148-5da1-a56a-5751b047e9c6
@@ -20754,11 +20777,13 @@ UR  - https://www.academia.edu/download/41905705/download.pdf#page=33
 AN  - P-1a70c731-42d2-5fae-8996-170a7a315c26
 ER  - 
 
-TY  - GEN
+TY  - RPRT
 ID  - Holley2004First
 AU  - Holley, Julian C.
 TI  - First Investigations of Dream- like Cognitive Processing using the Anticipatory Classifier System
 PY  - 2004
+M1  - UWELCSG04-002
+PB  - University of the West of England
 AN  - P-c3587d99-2aa5-530c-8fc2-d4607af1085e
 ER  - 
 
@@ -22505,13 +22530,14 @@ UR  - https://doi.org/10.1109/cira.2003.1222149
 AN  - P-df010f02-23f4-5597-b5aa-f52d6154f18b
 ER  - 
 
-TY  - GEN
+TY  - CPAPER
 ID  - Inoue2003Index
 AU  - Inoue, Hiroyasu
 AU  - Takadama, Keiki
 AU  - Shimohara, Katsunori
 AU  - Katai, Osamu
 TI  - An Index of Degrees of Confusion between Knowledge Acquired in a Learning Classifier System
+T2  - The 8th International Symposium on Artificial Life and Robotics (AROB 2003)
 PY  - 2003
 AN  - P-9f27afc1-11e1-586a-8458-2318f5f80548
 ER  - 
@@ -23981,6 +24007,7 @@ ID  - Kapanoglu2006Developing
 AU  - Kapanoglu, Muzaffer
 AU  - Alikalfa, Mete
 TI  - Developing Scheduling Policies In Dynamic Job Shops Using Pitts-Based Learning
+T2  - Late Breaking Papers at the Genetic and Evolutionary Computation Conference (GECCO 2006)
 PY  - 2006
 UR  - https://www.academia.edu/download/95748885/lbp140.pdf
 AN  - P-4bbe9aaf-ffd6-5c41-86ce-43c8249e03eb
@@ -24370,12 +24397,14 @@ EP  - 284
 AN  - P-5faa490a-5492-5267-9a6f-2023dc9fe8e4
 ER  - 
 
-TY  - GEN
+TY  - CPAPER
 ID  - Kawakami1998Evolutionary
 AU  - Kawakami, Takashi
 AU  - Kakazu, Yukinori
 TI  - Evolutionary Acquisition of Reinforcement Modules in Classifier Systems
+T2  - Intelligent Autonomous Systems 5 (IAS-5)
 PY  - 1998
+PB  - IOS Press
 UR  - https://books.google.com/books?hl=en&lr=lang_en&id=v0MzaDRFnzUC&oi=fnd&pg=PA312&dq=%22learning+classifier+system%22&ots=AFLcoGY21M&sig=hvtIixnO2oVGecBd5sF4ykrXatU
 AN  - P-44598d5b-224d-52bc-9c01-908ee7ac9a98
 ER  - 
@@ -25336,6 +25365,7 @@ ID  - Kovacs1997Steady
 AU  - Kovacs, Tim
 TI  - Steady State Deletion Techniques in a Classifier System
 PY  - 1997
+PB  - School of Computer Science, University of Birmingham
 AN  - P-04acdf11-424f-59cb-9c42-39ea9cfbff88
 ER  - 
 
@@ -26904,11 +26934,12 @@ UR  - https://doi.org/10.1007/978-94-011-1068-6_17
 AN  - P-b632bead-0e6d-5a05-89ec-ff607e634127
 ER  - 
 
-TY  - GEN
+TY  - RPRT
 ID  - Lang2000Future
 AU  - Lang, R. I. W.
 TI  - A Future for Dynamic Neural Networks
 PY  - 2000
+PB  - Department of Cybernetics, University of Reading
 UR  - https://www.researchgate.net/publication/243782722_A_Future_for_Dynamic_Neural_Networks
 AN  - P-02f05bc3-5e65-5cfe-a31e-9ecbc01a8e61
 ER  - 
@@ -26995,7 +27026,11 @@ TY  - CPAPER
 ID  - Lanzi1998Adding
 AU  - Lanzi, Pier Luca
 TI  - Adding memory to wilson's xcs classifier system: to learn in partially observable environments
+T2  - Proceedings of the AAAI Fall Symposium on Planning with Partially Observable Markov Decision Processes
 PY  - 1998
+SP  - 91
+EP  - 98
+PB  - AAAI Press
 AN  - P-9a8ec000-6cc2-5fa0-8ef8-d91f94ba2661
 ER  - 
 
@@ -29913,6 +29948,7 @@ ID  - Loiacono2007Playing
 AU  - Loiacono, Daniele
 TI  - Playing the Ant Wars with XCS
 PY  - 2007
+PB  - Dipartimento di Elettronica e Informazione, Politecnico di Milano
 AN  - P-85c03de0-7733-53e7-8fb1-92859f4418be
 ER  - 
 
@@ -31127,11 +31163,13 @@ UR  - https://doi.org/10.20965/jaciii.2017.p0868
 AN  - P-67d6d588-511d-5678-b57f-7f8c7239cfac
 ER  - 
 
-TY  - GEN
+TY  - RPRT
 ID  - Matteucci1999Fuzzy
 AU  - Matteucci, Matteo
 TI  - Fuzzy learning classifier system: Issues and architecture
 PY  - 1999
+M1  - 99.71
+PB  - Dipartimento di Elettronica e Informazione, Politecnico di Milano
 AN  - P-935e9879-a646-58e8-af71-0f2d121ed279
 ER  - 
 
@@ -32403,6 +32441,9 @@ ID  - Murtza2019Current
 AU  - Murtza, Zeshan
 TI  - Current Trends in Extended Classifier System
 PY  - 2019
+M1  - viXra:1903.0260
+PB  - viXra
+UR  - https://vixra.org/abs/1903.0260
 AN  - P-2c2b3e70-af64-51c7-bba9-3df2a2a69be4
 ER  - 
 
@@ -34287,7 +34328,7 @@ TY  - JOUR
 ID  - Ochoa2014HyperILS
 AU  - Ochoa, Gabriela V.
 AU  - Burke, Edmund K.
-TI  - HyperILS: An Eective Iterated Local Search Hyper-heuristic for Combinatorial Optimisation
+TI  - HyperILS: An Effective Iterated Local Search Hyper-heuristic for Combinatorial Optimisation
 PY  - 2014
 AN  - P-eafa36d6-d221-5d73-9bee-4f0f1fcc75c3
 ER  - 
@@ -42880,7 +42921,7 @@ SN  - 1349-4198
 AN  - P-fbe4088c-33d3-589a-964b-350866066b41
 ER  - 
 
-TY  - JOUR
+TY  - GEN
 ID  - Shoeleh2015Knowledge
 AU  - Shoeleh, Farzaneh
 AU  - Majd, Mahshid
@@ -42888,6 +42929,7 @@ AU  - Hamzeh, Ali
 AU  - Hashemi, Sattar
 TI  - Knowledge Representation in Learning Classifier Systems: A Review
 PY  - 2015
+M1  - arXiv:1506.04002
 DO  - 10.48550/arxiv.1506.04002
 UR  - https://doi.org/10.48550/arxiv.1506.04002
 AN  - P-7168dc2f-8526-5194-962f-ff3d982ae946
@@ -43070,6 +43112,7 @@ AU  - Browne, William Neil Longbourne
 AU  - Grimshaw, Gina M.
 TI  - Lateralization in Agents' Decision Making: Evidence of Benefits/Costs from Artificial Intelligence
 PY  - 2023
+M1  - arXiv:2302.01542
 UR  - https://arxiv.org/abs/2302.01542
 AN  - P-e7a1b910-b85b-5d7e-ba1c-2b837d26d4b4
 ER  - 
@@ -45174,7 +45217,12 @@ AU  - Gorunescu, Ruxandra
 AU  - Preuss, Mike
 AU  - Dumitrescu, Dan Andrei
 TI  - An Evolutionary Learning Classifier System Applied to Text Categorization
+T2  - Annals of University of Timisoara, Mathematics and Computer Science Series
 PY  - 2004
+VL  - 42
+IS  - 1
+SP  - 265
+EP  - 278
 AN  - P-de88e203-d3c8-508f-9b7b-f0ad9d7fdc9a
 ER  - 
 
@@ -47105,6 +47153,7 @@ AU  - Igari, Fumie
 AU  - Urbanowicz, Ryan John
 TI  - A practical approach for targeting structural variants genome-wide in plasma cell-free DNA
 PY  - 2024
+PB  - Research Square Platform LLC
 UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC10802711/
 AN  - P-e2864d8d-708a-576c-92cc-fdbbe17ebcb0
 ER  - 
@@ -48712,11 +48761,14 @@ UR  - https://doi.org/10.1109/2.330041
 AN  - P-0070e7fb-2ad7-5d59-9c8e-25881cd52a30
 ER  - 
 
-TY  - JOUR
+TY  - THES
 ID  - Twardowski1994Associativea
 AU  - Twardowski, Kirk Edward
 TI  - An associative architecture for machine learning by genetic algorithms in embedded systems
 PY  - 1994
+M3  - PhD thesis
+PB  - Syracuse University
+UR  - https://www.proquest.com/docview/304146137
 AN  - P-c163f00d-ebb0-521c-8249-e2f2275dbd70
 ER  - 
 
@@ -49277,6 +49329,7 @@ AU  - Kaczmarek, Agnieszka
 AU  - Culer, Łukasz
 TI  - Iterative method of generating artificial context-free grammars
 PY  - 2019
+M1  - arXiv:1911.05801
 DO  - 10.48550/arxiv.1911.05801
 UR  - https://doi.org/10.48550/arxiv.1911.05801
 AN  - P-dfd5bd8d-46fb-52b4-94bb-3fa0aa3fbb76
@@ -49370,6 +49423,7 @@ AU  - Unold, Olgierd
 AU  - Franczyk, Stanislaw
 TI  - Preliminary Tests of the Anticipatory Classifier System with Hindsight Experience Replay
 PY  - 2026
+M1  - arXiv:2601.09400
 DO  - 10.48550/arxiv.2601.09400
 UR  - https://doi.org/10.48550/arxiv.2601.09400
 AN  - P-2e420623-e4e1-550c-93ab-361efe71bc9f
@@ -50695,7 +50749,14 @@ TY  - JOUR
 ID  - Vasilyev2000Classifier
 AU  - Vasilyev, Alexey S.
 TI  - Classifier Systems Learning in Dynamic Environment
+T2  - Scientific Proceedings of Riga Technical University, Series 5: Computer Science. Information Technology and Management Science
 PY  - 2000
+VL  - 5
+SP  - 175
+EP  - 187
+PB  - RTU
+CY  - Riga
+SN  - 1407-7493
 AN  - P-547a55f6-ca99-5c7b-abd9-e04a61295842
 ER  - 
 
@@ -50708,11 +50769,16 @@ PY  - 2002
 AN  - P-0def5ae6-6dd0-53dd-9b2f-8433a00273fc
 ER  - 
 
-TY  - GEN
+TY  - CPAPER
 ID  - Vasilyev2002Connectionist
 AU  - Vasilyev, Alexey S.
 TI  - Connectionist Learning Classifier System
+T2  - Proceedings of International Conference Traditional and Innovations in Sustainable Development of Society
 PY  - 2002
+SP  - 288
+EP  - 297
+CY  - Rezekne, Latvia
+SN  - 9984585026
 AN  - P-dc8e2cf6-b6f3-55e7-9d63-6d5380f118c8
 ER  - 
 
@@ -50725,7 +50791,7 @@ UR  - https://alephfiles.rtu.lv/TUA01/000022347_e.pdf
 AN  - P-90fe9308-01ac-55a2-a551-6ed0770ad0f6
 ER  - 
 
-TY  - GEN
+TY  - RPRT
 ID  - Vecchiola2009Classification
 AU  - Vecchiola, Christian
 AU  - Abedini, Mani
@@ -50734,6 +50800,7 @@ AU  - Chu, Xing-Chen
 AU  - Buyya, Rajkumar
 TI  - Classification of Gene Expression Data on Public Clouds
 PY  - 2009
+PB  - Cloud Computing and Distributed Systems (CLOUDS) Laboratory, The University of Melbourne
 AN  - P-c7e99a5b-7452-5191-8166-2047db0ea09d
 ER  - 
 
@@ -53979,6 +54046,7 @@ AU  - Youssef, K
 AU  - Rejeb, Lilia
 AU  - Bedoui, M
 TI  - A multi-agent System for the classification of sleep stages using EEG signals
+T2  - Proceedings of the Tunisia-Japan Symposium on Society, Science and Technology
 PY  - 2012
 UR  - https://www.researchgate.net/profile/Khaoula-Youssef/publication/281201908_A_multi-agent_System_for_the_classification_of_sleep_stages_using_EEG_signals/links/55dad20f08aeb38e8a8a229d/A-multi-agent-System-for-the-classification-of-sleep-stages-using-EEG-signals.pdf
 AN  - P-75ba2e22-5a30-5531-ace5-035b55c550eb
