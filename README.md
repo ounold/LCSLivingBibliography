@@ -3,7 +3,7 @@ A Living Bibliography of Learning Classifier Systems
 
 ## Download
 
-The current version, dated 28 December 2026, contains 3,145 records published from 1975 to 2026.
+The current version, dated 28 December 2026, contains 3,144 records published from 1975 to 2026.
 
 | Format | File |
 |---|---|
