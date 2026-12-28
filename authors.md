@@ -2,7 +2,7 @@
 
 [LCS Living Bibliography](./) · version of 28 December 2026
 
-The bibliography lists 2,753 authors of 3,145 publications. The table gives the number of publications for each author, in descending order. It is also available as a [CSV file](data/lcs-authors.csv).
+The bibliography lists 2,753 authors of 3,144 publications. The table gives the number of publications for each author, in descending order. It is also available as a [CSV file](data/lcs-authors.csv).
 
 Each publication counts once for each of its authors. Variant spellings of an author's name were combined where we could establish that they refer to the same person. Authors with identical names are not distinguished. To report an error, please write to the address given under [Contributing](./#contributing).
 
@@ -22,7 +22,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Nakata, Masaya | 47 |
 | Unold, Olgierd | 45 |
 | Bernadó-Mansilla, Ester | 43 |
-| Llorà, Xavier | 43 |
+| Llorà, Xavier | 42 |
 | Zhang, Meng-Jie | 42 |
 | Smith, Robert Elliott | 41 |
 | Fogarty, Terence C. | 39 |
