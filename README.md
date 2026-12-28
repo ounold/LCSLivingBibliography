@@ -23,6 +23,10 @@ All files contain the same records. The text files are encoded in UTF-8. Each re
 
 ![Bar chart: LCS publications by type](charts/publications-by-type.svg)
 
+## Authors
+
+The bibliography lists 2,463 authors. The [list of all authors](authors.md) gives the number of publications for each of them and is also available as a [CSV file](data/lcs-authors.csv).
+
 ## How to cite
 
 If you use this bibliography, please cite the accompanying paper, which will be available on arXiv.org:
