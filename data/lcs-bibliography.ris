@@ -407,6 +407,32 @@ SN  - 978-4-907764-35-7
 AN  - P-678b6adb-ddc2-5476-bcbe-8a9f563a8246
 ER  - 
 
+TY  - THES
+ID  - Zitar1993Machine
+AU  - Abu Zitar, Raed
+TI  - Machine learning with rule extraction by genetic assisted reinforcement (REGAR) application to nonlinear control
+PY  - 1993
+M3  - PhD thesis
+PB  - Wayne State University
+UR  - https://dl.acm.org/doi/abs/10.5555/192994
+AN  - P-5078127d-7e23-50e7-a0b5-64c4bf1cb480
+ER  - 
+
+TY  - CPAPER
+ID  - Zitar1993Regulator
+AU  - Abu Zitar, Raed
+AU  - Hassoun, Mohammad H.
+A2  - Forrest, Stephanie
+TI  - Regulator Control via Genetic Search Assisted Reinforcement
+T2  - Proceedings of the 5th International Conference on Genetic Algorithms (ICGA 1993)
+PY  - 1993
+SP  - 254
+EP  - 263
+PB  - Morgan Kaufmann
+SN  - 1-55860-299-2
+AN  - P-d2bab93a-f8e9-56fc-be86-5035aff2513a
+ER  - 
+
 TY  - CPAPER
 ID  - AbuZitar1993Genetic
 AU  - Abu Zitar, Raed A.
@@ -1216,7 +1242,7 @@ ER  -
 
 TY  - JOUR
 ID  - AlSharafat2013Applying
-AU  - AlSharafat, Wafa’
+AU  - Alsharafat, Wafa’
 TI  - Applying Artificial Neural Network and eXtended Classifier System for Network Intrusion Detection (ANNXCS-NID)
 T2  - The International Arab Journal of Information Technology
 PY  - 2013
@@ -2589,24 +2615,6 @@ AN  - P-dc47fa59-b5bf-5aa9-b8f9-de9de6986d02
 ER  - 
 
 TY  - CPAPER
-ID  - Badiaa2012Interbank
-AU  - Badiâa, Hedjazi
-AU  - Mohamed, Ahmed-Nacer
-AU  - Samir, Aknine
-AU  - Karima, Benatchba
-TI  - Interbank Payment System (RTGS) Simulation using Multi-agent Approach
-T2  - Proceedings of the 4th International Conference on Agents and Artificial Intelligence - Volume 2: ICAART
-PY  - 2012
-SP  - 362
-EP  - 365
-PB  - SciTePress
-SN  - 978-989-8425-96-6
-DO  - 10.5220/0003750503620365
-UR  - https://doi.org/10.5220/0003750503620365
-AN  - P-5549aad7-d2ee-51f5-ad8b-52b29dfe003f
-ER  - 
-
-TY  - CPAPER
 ID  - Baghdadchi2000Classifier
 AU  - Baghdadchi, Jalal
 A2  - Whitley, L. Darrell
@@ -3528,7 +3536,7 @@ ER  -
 TY  - JOUR
 ID  - Bashir2010Simple
 AU  - Bashir, Lubna Zaghlul
-AU  - .A. Alrazzaq, Hind
+AU  - Alrazzaq, Hind A.
 TI  - Simple Learning Classifier Machine
 T2  - Engineering and Technology Journal
 PY  - 2010
@@ -12122,7 +12130,7 @@ TY  - CHAP
 ID  - Dixon2004Encouraging
 AU  - Dixon, Philip W.
 AU  - Corne, David W.
-AU  - Oates, Martin I.
+AU  - Oates, Martin J.
 A2  - Bull, Larry
 TI  - Encouraging Compact Rulesets from XCS for Enhanced Data Mining
 T2  - Applications of Learning Classifier Systems
@@ -18108,6 +18116,24 @@ AN  - P-a8118363-1266-54f3-b63b-ea5658eb8636
 ER  - 
 
 TY  - CPAPER
+ID  - Badiaa2012Interbank
+AU  - Hedjazi, Badiâa
+AU  - Ahmed-Nacer, Mohamed
+AU  - Aknine, Samir
+AU  - Benatchba, Karima
+TI  - Interbank Payment System (RTGS) Simulation using Multi-agent Approach
+T2  - Proceedings of the 4th International Conference on Agents and Artificial Intelligence - Volume 2: ICAART
+PY  - 2012
+SP  - 362
+EP  - 365
+PB  - SciTePress
+SN  - 978-989-8425-96-6
+DO  - 10.5220/0003750503620365
+UR  - https://doi.org/10.5220/0003750503620365
+AN  - P-5549aad7-d2ee-51f5-ad8b-52b29dfe003f
+ER  - 
+
+TY  - CPAPER
 ID  - Heguy2004Generic
 AU  - Heguy, Olivier
 AU  - Sanchez, Stéphane
@@ -21560,7 +21586,7 @@ ER  -
 TY  - JOUR
 ID  - Irfan2021Novel
 AU  - Irfan, Muhammad
-AU  - Jiangbin, Zheng
+AU  - Zheng, Jiangbin
 AU  - Iqbal, Muhammad
 AU  - Arif, Muhammad Hassan
 TI  - A novel lifelong learning model based on cross domain knowledge extraction and transfer to classify underwater images
@@ -21579,7 +21605,7 @@ ER  -
 TY  - JOUR
 ID  - Irfan2021Brain
 AU  - Irfan, Muhammad
-AU  - Jiangbin, Zheng
+AU  - Zheng, Jiangbin
 AU  - Iqbal, Muhammad
 AU  - Masood, Zafar
 AU  - Arif, Muhammad Hassan
@@ -21598,7 +21624,7 @@ ER  -
 TY  - JOUR
 ID  - Irfan2021Enhancing
 AU  - Irfan, Muhammad
-AU  - Jiangbin, Zheng
+AU  - Zheng, Jiangbin
 AU  - Iqbal, Muhammad
 AU  - Arif, Muhammad Hassan
 TI  - Enhancing learning classifier systems through convolutional autoencoder to classify underwater images
@@ -22123,31 +22149,6 @@ PY  - 2009
 M3  - PhD thesis
 PB  - University College London
 AN  - P-a3a04fd3-6c3c-581a-a83e-cbaefe54100a
-ER  - 
-
-TY  - JOUR
-ID  - Jie2010Multi
-AU  - Jie, Shao
-TI  - Multi-robot Reinforcement Learning Strategy Based on ILCS
-T2  - Communications technology
-PY  - 2010
-AN  - P-ffe86272-f52f-5250-8295-899ec13a4c8e
-ER  - 
-
-TY  - JOUR
-ID  - Jie2011Autonomous
-AU  - Jie, Shao
-AU  - Yang, Jing-yu
-AU  - Chaoxia, SHI
-TI  - Autonomous Land Vehicle Path Planning Based on Learning Classifier System in Narrow Environments
-T2  - Information and Control
-PY  - 2011
-VL  - 40
-IS  - 3
-SP  - 413
-EP  - 417
-SN  - 1002-0411
-AN  - P-d38978fc-681e-56a7-802d-a0adc836d856
 ER  - 
 
 TY  - CPAPER
@@ -28853,9 +28854,9 @@ ER  -
 TY  - JOUR
 ID  - Masood2024Novel
 AU  - Masood, Zafar
-AU  - Jiangbin, Zheng
+AU  - Zheng, Jiangbin
 AU  - Ahmad, Idrees
-AU  - Dongdong, Chai
+AU  - Chai, Dongdong
 AU  - Shabbir, Wasif
 AU  - Irfan, Muhammad
 TI  - A novel continual reinforcement learning-based expert system for self-optimization of soft real-time systems
@@ -29620,8 +29621,8 @@ ER  -
 
 TY  - JOUR
 ID  - Moghaddam2019Comparative
-AU  - Moghaddam, RK
-AU  - Yazdan, NM
+AU  - Moghaddam, Reihaneh Kardehi
+AU  - Yazdan, Navid Moshtaghi
 TI  - A Comparative Analisis of Artificial Intelligence–Based Methods for Fault Diagnosis of Mechanical Systems
 T2  - Mechanics and Mechanical Engineering
 PY  - 2019
@@ -33710,27 +33711,8 @@ AN  - P-09e05046-c218-581b-b4e0-c3e1af291735
 ER  - 
 
 TY  - CPAPER
-ID  - Peroumalnaik2010Prediction
-AU  - Peroumalnaïk, Mathias
-AU  - Énée, Gilles
-A2  - Pelikan, Martin
-A2  - Branke, Jürgen
-TI  - Prediction using Pittsburgh Learning Classifier Systems: APCS use case
-T2  - Proceedings of the 12th Annual Conference Companion on Genetic and Evolutionary Computation (GECCO 2010)
-PY  - 2010
-SP  - 1901
-EP  - 1907
-PB  - ACM
-CY  - New York, NY, USA
-SN  - 978-1-4503-0073-5
-DO  - 10.1145/1830761.1830823
-UR  - https://doi.org/10.1145/1830761.1830823
-AN  - P-e63bc36b-ca51-5be6-8504-6d1f31629bce
-ER  - 
-
-TY  - CPAPER
 ID  - Perournalnaik2008Self
-AU  - Perournalnaïk, Mathias
+AU  - Peroumalnaik, Mathias
 AU  - Énée, Gilles
 A2  - Xhafa, Fatos
 A2  - Herrera, Francisco
@@ -33747,6 +33729,25 @@ SN  - 978-0-7695-3326-1
 DO  - 10.1109/his.2008.105
 UR  - https://doi.org/10.1109/his.2008.105
 AN  - P-8ba13f33-5f32-5bac-9e0d-1840eaeea659
+ER  - 
+
+TY  - CPAPER
+ID  - Peroumalnaik2010Prediction
+AU  - Peroumalnaïk, Mathias
+AU  - Énée, Gilles
+A2  - Pelikan, Martin
+A2  - Branke, Jürgen
+TI  - Prediction using Pittsburgh Learning Classifier Systems: APCS use case
+T2  - Proceedings of the 12th Annual Conference Companion on Genetic and Evolutionary Computation (GECCO 2010)
+PY  - 2010
+SP  - 1901
+EP  - 1907
+PB  - ACM
+CY  - New York, NY, USA
+SN  - 978-1-4503-0073-5
+DO  - 10.1145/1830761.1830823
+UR  - https://doi.org/10.1145/1830761.1830823
+AN  - P-e63bc36b-ca51-5be6-8504-6d1f31629bce
 ER  - 
 
 TY  - CHAP
@@ -36218,7 +36219,7 @@ TY  - CPAPER
 ID  - Ross2002Hyper
 AU  - Ross, Peter D.
 AU  - Schulenburg, Sonia
-AU  - Marı́n-Blázquez, Javier G.
+AU  - Marín-Blázquez, Javier G.
 AU  - Hart, Emma
 A2  - Langdon, William B.
 A2  - Cantú-Paz, Erick
@@ -38399,6 +38400,24 @@ UR  - https://popups.uliege.be/3041-539x/index.php?id=492&file=1
 AN  - P-ab1ad0aa-6240-550e-a8bf-594770f3539e
 ER  - 
 
+TY  - CPAPER
+ID  - Serendynski1995Learning
+AU  - Seredyński, Franciszek
+AU  - Cichosz, Paweł
+AU  - Klebus, Grzegorz P.
+TI  - Learning classifier systems in multi-agent environments
+T2  - 1st International Conference on Genetic Algorithms in Engineering Systems: Innovations and Applications (GALESIA)
+PY  - 1995
+SP  - 287
+EP  - 292
+PB  - IET
+SN  - 0-85296-650-4
+SN  - 0537-9989
+DO  - 10.1049/cp:19951064
+UR  - https://doi.org/10.1049/cp:19951064
+AN  - P-584da00d-4d0a-52f0-9a54-3d36809a1466
+ER  - 
+
 TY  - JOUR
 ID  - Seredynski1997Competitive
 AU  - Seredyński, Franciszek
@@ -38500,24 +38519,6 @@ SN  - 0387405321
 DO  - 10.1007/0-387-27705-6_4
 UR  - https://doi.org/10.1007/0-387-27705-6_4
 AN  - P-08f14665-f1ee-5494-8aa3-87cd581814ee
-ER  - 
-
-TY  - CPAPER
-ID  - Serendynski1995Learning
-AU  - Serendynski, F.
-AU  - Cichosz, Pawea
-AU  - Klebus, G.P.
-TI  - Learning classifier systems in multi-agent environments
-T2  - 1st International Conference on Genetic Algorithms in Engineering Systems: Innovations and Applications (GALESIA)
-PY  - 1995
-SP  - 287
-EP  - 292
-PB  - IET
-SN  - 0-85296-650-4
-SN  - 0537-9989
-DO  - 10.1049/cp:19951064
-UR  - https://doi.org/10.1049/cp:19951064
-AN  - P-584da00d-4d0a-52f0-9a54-3d36809a1466
 ER  - 
 
 TY  - CPAPER
@@ -39162,6 +39163,15 @@ EP  - 2455
 AN  - P-cc55e711-046b-5fd0-8de8-9372041e6669
 ER  - 
 
+TY  - JOUR
+ID  - Jie2010Multi
+AU  - Shao, Jie
+TI  - Multi-robot Reinforcement Learning Strategy Based on ILCS
+T2  - Communications technology
+PY  - 2010
+AN  - P-ffe86272-f52f-5250-8295-899ec13a4c8e
+ER  - 
+
 TY  - CPAPER
 ID  - Shao2010Robot
 AU  - Shao, Jie
@@ -39184,6 +39194,22 @@ SN  - 1865-0929
 DO  - 10.1007/978-3-642-14831-6_27
 UR  - https://doi.org/10.1007/978-3-642-14831-6_27
 AN  - P-7fc58579-65cf-58fa-b67d-7f9c7a16768c
+ER  - 
+
+TY  - JOUR
+ID  - Jie2011Autonomous
+AU  - Shao, Jie
+AU  - Yang, Jing-yu
+AU  - Shi, Chaoxia
+TI  - Autonomous Land Vehicle Path Planning Based on Learning Classifier System in Narrow Environments
+T2  - Information and Control
+PY  - 2011
+VL  - 40
+IS  - 3
+SP  - 413
+EP  - 417
+SN  - 1002-0411
+AN  - P-d38978fc-681e-56a7-802d-a0adc836d856
 ER  - 
 
 TY  - CHAP
@@ -39678,7 +39704,7 @@ ER  -
 TY  - CPAPER
 ID  - Shiraishi2022Beta
 AU  - Shiraishi, Hiroki
-AU  - Havamizu, Yohei
+AU  - Hayamizu, Yohei
 AU  - Satō, Hiroyuki
 AU  - Takadama, Keiki
 TI  - Beta Distribution based XCS Classifier System
@@ -40595,7 +40621,7 @@ ER  -
 
 TY  - JOUR
 ID  - SlaibiAlsharafat2014Classifier
-AU  - SlaibiAlsharafat, Wafa apos
+AU  - Slaibi Alsharafat, Wafa'
 TI  - Classifier System in Cloud Environment to Detect Denial of Service Attack
 T2  - International Journal of Computer Applications
 PY  - 2014
@@ -40775,7 +40801,7 @@ ID  - Smith2019Swarm
 AU  - Smith, Phillip
 AU  - Hunjet, Robert
 AU  - Aleti, Aldeida
-AU  - Khan, Asad Mohammed
+AU  - Khan, Asad
 TI  - Swarm Behaviour Evolution via Rule Sharing and Novelty Search
 PY  - 2019
 PB  - arXiv
@@ -43464,7 +43490,7 @@ ER  -
 TY  - CPAPER
 ID  - Takadama2000Autonomously
 AU  - Takadama, Keiki
-AU  - Inoue, Hiroyuki
+AU  - Inoue, Hiroyasu
 AU  - Shimohara, Katsunori
 TI  - How to autonomously decide boundary between self and others?
 T2  - 2000 26th Annual Conference of the IEEE Industrial Electronics Society. IECON 2000. 2000 IEEE International Conference on Industrial Electronics, Control and Instrumentation. 21st Century Technologies and Industrial Opportunities
@@ -51286,32 +51312,6 @@ EP  - 2228
 DO  - 10.1109/tevc.2024.3476443
 UR  - https://doi.org/10.1109/tevc.2024.3476443
 AN  - P-4b10b0a3-37da-5ad4-bb2e-9048467be24a
-ER  - 
-
-TY  - THES
-ID  - Zitar1993Machine
-AU  - Zitar, Raed Abu
-TI  - Machine learning with rule extraction by genetic assisted reinforcement (REGAR) application to nonlinear control
-PY  - 1993
-M3  - PhD thesis
-PB  - Wayne State University
-UR  - https://dl.acm.org/doi/abs/10.5555/192994
-AN  - P-5078127d-7e23-50e7-a0b5-64c4bf1cb480
-ER  - 
-
-TY  - CPAPER
-ID  - Zitar1993Regulator
-AU  - Zitar, Raed Abu
-AU  - Hassoun, Mohammad H.
-A2  - Forrest, Stephanie
-TI  - Regulator Control via Genetic Search Assisted Reinforcement
-T2  - Proceedings of the 5th International Conference on Genetic Algorithms (ICGA 1993)
-PY  - 1993
-SP  - 254
-EP  - 263
-PB  - Morgan Kaufmann
-SN  - 1-55860-299-2
-AN  - P-d2bab93a-f8e9-56fc-be86-5035aff2513a
 ER  - 
 
 TY  - CPAPER

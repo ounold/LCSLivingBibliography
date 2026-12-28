@@ -1008,7 +1008,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Almeida, José | 1 |
 | Alorfi, Almuhannad Sulaiman | 1 |
 | Alrashdan, Wesam | 1 |
-| Alrazzaq, Hind | 1 |
+| Alrazzaq, Hind A. | 1 |
 | Alshaikh, Fatema | 1 |
 | Alsina-Pages, Rosa Ma | 1 |
 | Altamirano Robles, Leopoldo | 1 |
@@ -1178,6 +1178,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Cavarero, Jean-Louis | 1 |
 | Cerri, Ricardo | 1 |
 | Chabbouh, Marwa | 1 |
+| Chai, Dongdong | 1 |
 | Chakhlevitch, Konstantin | 1 |
 | Chakrabarti, Prąsun | 1 |
 | Chakraborty, Uday K. | 1 |
@@ -1192,7 +1193,6 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Chang, Yung-Hua | 1 |
 | Chantemargue, Fabrice | 1 |
 | Chao, Xu | 1 |
-| Chaoxia, S. H. I. | 1 |
 | Chappin, Émile | 1 |
 | Charpillet, François | 1 |
 | Chatzidimitriou, Kyriakos C. | 1 |
@@ -1286,7 +1286,6 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Doan, Nguyen Anh Vu | 1 |
 | Dobashi, Koji | 1 |
 | Dong, Yilin | 1 |
-| Dongdong, Chai | 1 |
 | Doniec, Arnaud | 1 |
 | Dreßler, Gunnar | 1 |
 | Drissi, Youssef | 1 |
@@ -1638,7 +1637,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Kitamura, Shinzo | 1 |
 | Kitamura, Yasuhiko | 1 |
 | Kitano, Hiroaki | 1 |
-| Klebus, G.P. | 1 |
+| Klebus, Grzegorz P. | 1 |
 | Klingebiel, Karl R. | 1 |
 | Knap, Pawel | 1 |
 | Koehler, Gary J. | 1 |
@@ -1859,7 +1858,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Miyazaki, Kazuteru | 1 |
 | Mizukoshi, Masataka | 1 |
 | Mnif, Moez | 1 |
-| Moghaddam, R. K. | 1 |
+| Moghaddam, Reihaneh Kardehi | 1 |
 | Mohammadi Pasand, Ehsan | 1 |
 | Mohammed, Hind Ibrahim | 1 |
 | Moioli, Renan C. | 1 |
@@ -2210,6 +2209,7 @@ Each publication counts once for each of its authors. Variant spellings of an au
 | Sheng, Mingkai | 1 |
 | Sheppard, John W. | 1 |
 | Sheu, Chau-Chyun | 1 |
+| Shi, Chaoxia | 1 |
 | Shi, Jiefu | 1 |
 | Shi-Xiong, Xia | 1 |
 | Shintaro, Bando | 1 |
