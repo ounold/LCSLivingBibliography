@@ -3,7 +3,7 @@ A Living Bibliography of Learning Classifier Systems
 
 ## Download
 
-The current version, dated 28 December 2026, contains 2,914 records published from 1975 to 2026.
+The current version, dated 28 December 2026, contains 3,155 records published from 1975 to 2026.
 
 | Format | File |
 |---|---|
@@ -25,7 +25,7 @@ All files contain the same records. The text files are encoded in UTF-8. Each re
 
 ## Authors
 
-The bibliography lists 2,541 authors. The [list of all authors](authors.md) gives the number of publications for each of them and is also available as a [CSV file](data/lcs-authors.csv).
+The bibliography lists 2,763 authors. The [list of all authors](authors.md) gives the number of publications for each of them and is also available as a [CSV file](data/lcs-authors.csv).
 
 ## How to cite
 

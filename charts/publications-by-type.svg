@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 266" width="500" height="266" role="img" aria-labelledby="t d" font-family="'Noto Sans','Helvetica Neue',Helvetica,Arial,sans-serif">
-<title id="t">LCS publications by type</title><desc id="d">Conference papers: 1354; Journal articles: 752; Book chapters: 451; Theses: 126; Reports: 120; Preprints: 37; Books: 26; Type undetermined: 48</desc>
+<title id="t">LCS publications by type</title><desc id="d">Conference papers: 1472; Journal articles: 817; Book chapters: 470; Theses: 151; Reports: 130; Preprints: 36; Books: 27; Type undetermined: 52</desc>
 <rect width="500" height="266" fill="#ffffff"/>
 <text x="8" y="20" font-size="14" font-weight="600" fill="#191919">LCS publications by type</text>
-<text x="8" y="37" font-size="11.5" fill="#666666">2,914 records, version of 28 December 2026</text>
-<text x="120" y="65" font-size="12" text-anchor="end" fill="#191919">Conference papers</text><path d="M128 52H446.0Q450.0 52 450.0 56.0V66.0Q450.0 70 446.0 70H128Z" fill="#257de0"/><text x="456.0" y="65" font-size="12" fill="#191919">1,354</text>
-<text x="120" y="91" font-size="12" text-anchor="end" fill="#191919">Journal articles</text><path d="M128 78H302.8Q306.8 78 306.8 82.0V92.0Q306.8 96 302.8 96H128Z" fill="#257de0"/><text x="312.8" y="91" font-size="12" fill="#191919">752</text>
-<text x="120" y="117" font-size="12" text-anchor="end" fill="#191919">Book chapters</text><path d="M128 104H231.3Q235.3 104 235.3 108.0V118.0Q235.3 122 231.3 122H128Z" fill="#257de0"/><text x="241.3" y="117" font-size="12" fill="#191919">451</text>
-<text x="120" y="143" font-size="12" text-anchor="end" fill="#191919">Theses</text><path d="M128 130H154.0Q158.0 130 158.0 134.0V144.0Q158.0 148 154.0 148H128Z" fill="#257de0"/><text x="164.0" y="143" font-size="12" fill="#191919">126</text>
-<text x="120" y="169" font-size="12" text-anchor="end" fill="#191919">Reports</text><path d="M128 156H152.5Q156.5 156 156.5 160.0V170.0Q156.5 174 152.5 174H128Z" fill="#257de0"/><text x="162.5" y="169" font-size="12" fill="#191919">120</text>
-<text x="120" y="195" font-size="12" text-anchor="end" fill="#191919">Preprints</text><path d="M128 182H132.8Q136.8 182 136.8 186.0V196.0Q136.8 200 132.8 200H128Z" fill="#257de0"/><text x="142.8" y="195" font-size="12" fill="#191919">37</text>
-<text x="120" y="221" font-size="12" text-anchor="end" fill="#191919">Books</text><path d="M128 208H130.2Q134.2 208 134.2 212.0V222.0Q134.2 226 130.2 226H128Z" fill="#257de0"/><text x="140.2" y="221" font-size="12" fill="#191919">26</text>
-<text x="120" y="247" font-size="12" text-anchor="end" fill="#191919">Type undetermined</text><path d="M128 234H135.4Q139.4 234 139.4 238.0V248.0Q139.4 252 135.4 252H128Z" fill="#257de0"/><text x="145.4" y="247" font-size="12" fill="#191919">48</text>
+<text x="8" y="37" font-size="11.5" fill="#666666">3,155 records, version of 28 December 2026</text>
+<text x="120" y="65" font-size="12" text-anchor="end" fill="#191919">Conference papers</text><path d="M128 52H446.0Q450.0 52 450.0 56.0V66.0Q450.0 70 446.0 70H128Z" fill="#257de0"/><text x="456.0" y="65" font-size="12" fill="#191919">1,472</text>
+<text x="120" y="91" font-size="12" text-anchor="end" fill="#191919">Journal articles</text><path d="M128 78H302.7Q306.7 78 306.7 82.0V92.0Q306.7 96 302.7 96H128Z" fill="#257de0"/><text x="312.7" y="91" font-size="12" fill="#191919">817</text>
+<text x="120" y="117" font-size="12" text-anchor="end" fill="#191919">Book chapters</text><path d="M128 104H226.8Q230.8 104 230.8 108.0V118.0Q230.8 122 226.8 122H128Z" fill="#257de0"/><text x="236.8" y="117" font-size="12" fill="#191919">470</text>
+<text x="120" y="143" font-size="12" text-anchor="end" fill="#191919">Theses</text><path d="M128 130H157.0Q161.0 130 161.0 134.0V144.0Q161.0 148 157.0 148H128Z" fill="#257de0"/><text x="167.0" y="143" font-size="12" fill="#191919">151</text>
+<text x="120" y="169" font-size="12" text-anchor="end" fill="#191919">Reports</text><path d="M128 156H152.4Q156.4 156 156.4 160.0V170.0Q156.4 174 152.4 174H128Z" fill="#257de0"/><text x="162.4" y="169" font-size="12" fill="#191919">130</text>
+<text x="120" y="195" font-size="12" text-anchor="end" fill="#191919">Preprints</text><path d="M128 182H131.9Q135.9 182 135.9 186.0V196.0Q135.9 200 131.9 200H128Z" fill="#257de0"/><text x="141.9" y="195" font-size="12" fill="#191919">36</text>
+<text x="120" y="221" font-size="12" text-anchor="end" fill="#191919">Books</text><path d="M128 208H129.9Q133.9 208 133.9 212.0V222.0Q133.9 226 129.9 226H128Z" fill="#257de0"/><text x="139.9" y="221" font-size="12" fill="#191919">27</text>
+<text x="120" y="247" font-size="12" text-anchor="end" fill="#191919">Type undetermined</text><path d="M128 234H135.4Q139.4 234 139.4 238.0V248.0Q139.4 252 135.4 252H128Z" fill="#257de0"/><text x="145.4" y="247" font-size="12" fill="#191919">52</text>
 <line x1="128" x2="128" y1="48" y2="256" stroke="#b5b5b5"/>
 </svg>
