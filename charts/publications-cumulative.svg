@@ -2,7 +2,7 @@
 <title id="t">Cumulative number of LCS publications</title><desc id="d">1975: 1; 1976: 2; 1977: 4; 1978: 5; 1979: 5; 1980: 7; 1981: 8; 1982: 9; 1983: 14; 1984: 18; 1985: 29; 1986: 43; 1987: 59; 1988: 82; 1989: 123; 1990: 149; 1991: 204; 1992: 251; 1993: 306; 1994: 383; 1995: 448; 1996: 512; 1997: 589; 1998: 664; 1999: 759; 2000: 869; 2001: 969; 2002: 1078; 2003: 1182; 2004: 1305; 2005: 1447; 2006: 1576; 2007: 1733; 2008: 1895; 2009: 2014; 2010: 2115; 2011: 2214; 2012: 2309; 2013: 2404; 2014: 2496; 2015: 2567; 2016: 2623; 2017: 2685; 2018: 2730; 2019: 2786; 2020: 2855; 2021: 2914; 2022: 2974; 2023: 3010; 2024: 3060; 2025: 3101; 2026: 3155</desc>
 <rect width="500" height="256" fill="#ffffff"/>
 <text x="8" y="20" font-size="14" font-weight="600" fill="#191919">Cumulative number of LCS publications</text>
-<text x="8" y="37" font-size="11.5" fill="#666666">3,155 records, version of 28 December 2026. 2026 is incomplete.</text>
+<text x="8" y="37" font-size="11.5" fill="#666666">3,155 records, version of 28 December 2026</text>
 <line x1="44" x2="486" y1="232.0" y2="232.0" stroke="#b5b5b5"/><text x="38" y="236.0" font-size="11" text-anchor="end" fill="#666666">0</text>
 <line x1="44" x2="486" y1="188.5" y2="188.5" stroke="#e4e4e4"/><text x="38" y="192.5" font-size="11" text-anchor="end" fill="#666666">1,000</text>
 <line x1="44" x2="486" y1="145.0" y2="145.0" stroke="#e4e4e4"/><text x="38" y="149.0" font-size="11" text-anchor="end" fill="#666666">2,000</text>
