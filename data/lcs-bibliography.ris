@@ -392,6 +392,17 @@ UR  - https://doi.org/10.4066/amj.2013.1641
 AN  - P-1eed9df4-ac57-523e-8ce5-e808c4b2dece
 ER  - 
 
+TY  - THES
+ID  - Abedini2013High
+AU  - Abedini, Mani
+TI  - Towards high-dimensional classification using Michigan style generic based machine learning
+PY  - 2013
+M3  - PhD thesis
+PB  - University of Melbourne
+UR  - https://hdl.handle.net/11343/38440
+AN  - P-834591a6-95ef-5242-bcf4-fe3f45911a7f
+ER  - 
+
 TY  - CPAPER
 ID  - Abu2010Holonic
 AU  - Abu, Hasnat Elias Mohammad
@@ -449,6 +460,23 @@ AN  - P-5f48da82-ef1b-5093-a7e8-63ea3b1140c5
 ER  - 
 
 TY  - JOUR
+ID  - AbuZitar2002Performance
+AU  - Abu-Zitar, R.
+AU  - Nuseirat, A. M. Al-Fahed
+TI  - Performance evaluation of genetic algorithms and evolutionary programming in optimization and machine learning
+T2  - Cybernetics and Systems
+PY  - 2002
+VL  - 33
+IS  - 3
+SP  - 203
+EP  - 223
+SN  - 0196-9722
+DO  - 10.1080/019697202753551611
+UR  - https://doi.org/10.1080/019697202753551611
+AN  - P-b8ac057d-f3c9-5871-980c-2ce5dbaf3a01
+ER  - 
+
+TY  - JOUR
 ID  - AbuZitar2001Theoretical
 AU  - Abu-Zitar, Raed
 AU  - Al-Fahed Nuseirat, A. M.
@@ -464,6 +492,15 @@ SN  - 0921-0296
 DO  - 10.1023/a:1012094400369
 UR  - https://doi.org/10.1023/a:1012094400369
 AN  - P-38db764e-8a19-5c81-bcdc-5968e67089f6
+ER  - 
+
+TY  - GEN
+ID  - Acosta2001Rule
+AU  - Acosta, J.
+TI  - Rule Extraction from Neural Network Robot Controller using Classifier Systems
+PY  - 2001
+UR  - https://www.semanticscholar.org/paper/5bb68de6f5433c6f8ba6286f735d436f1d948fec
+AN  - P-75eb5844-5f70-52c7-9384-db54e6c546e1
 ER  - 
 
 TY  - CPAPER
@@ -506,6 +543,24 @@ AN  - P-87aaffdb-c308-53be-8d76-155883e71927
 ER  - 
 
 TY  - CPAPER
+ID  - Afridi2010Performance
+AU  - Afridi, Muhammad Jamal
+AU  - Manzoor, Salman
+AU  - Rasheed, Umer
+AU  - Ahmed, Mariam
+AU  - Faraz, Kunwar
+TI  - Performance evaluation of evolutionary algorithms for road detection
+T2  - Proceedings of the 12th annual conference on Genetic and evolutionary computation
+PY  - 2010
+SP  - 1331
+EP  - 1332
+PB  - ACM
+DO  - 10.1145/1830483.1830728
+UR  - https://doi.org/10.1145/1830483.1830728
+AN  - P-00ee8e77-3b82-54c1-aaaa-c8730cd8fedb
+ER  - 
+
+TY  - CPAPER
 ID  - Aguilar2001Fuzzy
 AU  - Aguilar, Jose
 AU  - Cerrada, Mariela
@@ -516,6 +571,25 @@ SP  - 1245
 EP  - 1251
 PB  - Morgan Kaufmann
 AN  - P-c19178f3-88dc-55ef-831c-b8fc6eaed207
+ER  - 
+
+TY  - JOUR
+ID  - Aguilar2024Strategy
+AU  - Aguilar, José
+AU  - Díaz, Francisco
+AU  - Pinto, Angel Dario
+AU  - Perez, Nelson
+TI  - Strategy adaptive system to learning processes for emerging serious games using a fuzzy classifier system
+T2  - International Journal of Knowledge-Based and Intelligent Engineering Systems
+PY  - 2024
+VL  - 28
+IS  - 2
+SP  - 295
+EP  - 312
+SN  - 1327-2314
+DO  - 10.3233/kes-230113
+UR  - https://doi.org/10.3233/kes-230113
+AN  - P-aac44639-c0ad-565f-a662-0c8b7c19cafe
 ER  - 
 
 TY  - CPAPER
@@ -926,6 +1000,17 @@ UR  - https://doi.org/10.1007/978-981-32-9990-0_2
 AN  - P-4ce22da4-26bc-5016-bf86-0f906a0f17d8
 ER  - 
 
+TY  - THES
+ID  - Alam2008Evolving
+AU  - Alam, Sameer
+TI  - Evolving complexity towards risk: a massive scenario generation approach for evaluating advanced air traffic management concepts
+PY  - 2008
+M3  - PhD thesis
+PB  - UNSW Sydney
+UR  - https://research.ebsco.com/plink/a03d6eee-bdf0-3ff3-a547-07ccde88e57b
+AN  - P-2254b4d4-1e50-5c86-89c8-199dc413cd73
+ER  - 
+
 TY  - JOUR
 ID  - Alam2009Ensemble
 AU  - Alam, Sameer
@@ -1176,6 +1261,20 @@ SN  - 0010-4620
 DO  - 10.1093/comjnl/bxaf077
 UR  - https://doi.org/10.1093/comjnl/bxaf077
 AN  - P-210c2a3b-cb2d-59b1-b615-6c4a8a6f80ed
+ER  - 
+
+TY  - CPAPER
+ID  - Alsharafat2009Steady
+AU  - Alsharafat, Wafa
+AU  - Naoum, Reyadh S.
+TI  - Steady state genetic-based machine learning for network intrusion detection (SSGBML-NID)
+T2  - EDULEARN09 Proceedings
+PY  - 2009
+SP  - 199
+EP  - 206
+PB  - IATED
+UR  - https://library.iated.org/view/ALSHARAFAT2009STE
+AN  - P-4516cb33-b043-588e-ba24-3225578cdfe4
 ER  - 
 
 TY  - JOUR
@@ -1436,6 +1535,21 @@ AN  - P-f343cf39-00df-56c1-9f6c-2714f9680065
 ER  - 
 
 TY  - CPAPER
+ID  - Ameur2006Interactive
+AU  - Ameur, Rym
+AU  - Heudin, Jean-Claude
+TI  - Interactive Intelligent Agent Architecture
+T2  - 2006 IEEE/WIC/ACM International Conference on Web Intelligence and Intelligent Agent Technology Workshops
+PY  - 2006
+SP  - 331
+EP  - 334
+PB  - IEEE
+DO  - 10.1109/wi-iatw.2006.83
+UR  - https://doi.org/10.1109/wi-iatw.2006.83
+AN  - P-acd8c73e-da3b-599a-b88a-693efa80a581
+ER  - 
+
+TY  - CPAPER
 ID  - Aming2026Review
 AU  - Aming, Franck Jumar
 AU  - Juaquera, John Emman
@@ -1522,6 +1636,23 @@ AN  - P-2073d6ef-8e10-5f6e-8416-c5d2684b1b54
 ER  - 
 
 TY  - JOUR
+ID  - Andrey1994Unsupervised
+AU  - Andrey, Philippe
+AU  - Tarroux, Philippe
+TI  - Unsupervised image segmentation using a distributed genetic algorithm
+T2  - Pattern Recognition
+PY  - 1994
+VL  - 27
+IS  - 5
+SP  - 659
+EP  - 673
+SN  - 0031-3203
+DO  - 10.1016/0031-3203(94)90045-0
+UR  - https://doi.org/10.1016/0031-3203(94)90045-0
+AN  - P-56318cb9-a55d-5693-921d-6006827c5644
+ER  - 
+
+TY  - JOUR
 ID  - Antonisse1990Unsupervised
 AU  - Antonisse, H. James
 TI  - Unsupervised credit assignment in knowledge-based sensor fusion systems
@@ -1570,6 +1701,38 @@ PB  - Institute of Electrical and Electronics Engineers (IEEE)
 DO  - 10.36227/techrxiv.23512038.v1
 UR  - https://doi.org/10.36227/techrxiv.23512038.v1
 AN  - P-67aad889-37cf-51cf-a379-ee835baa3638
+ER  - 
+
+TY  - CPAPER
+ID  - Arai2001Credit
+AU  - Arai, Sachiyo
+AU  - Sycara, Katia P.
+TI  - Credit Assignment Method for Learning Effective Stochastic Policies in Uncertain Domains
+T2  - Proceedings of the Genetic and Evolutionary Computation Conference (GECCO-2001)
+PY  - 2001
+SP  - 815
+EP  - 822
+PB  - Morgan Kaufmann
+UR  - https://dl.acm.org/doi/10.5555/2955239.2955390
+AN  - P-b9a3a089-6498-5084-9c2f-ee838f2033e5
+ER  - 
+
+TY  - JOUR
+ID  - Araujo2012Evolutionary
+AU  - Araújo, Gustavo Medeiros de
+AU  - Pinto, Alex Sandro Roschildt
+AU  - Kaiser, Jörg
+AU  - Becker, Leandro Buss
+TI  - An Evolutionary Approach to Improve Connectivity Prediction in Mobile Wireless Sensor Networks
+T2  - Procedia Computer Science
+PY  - 2012
+VL  - 10
+SP  - 1100
+EP  - 1105
+SN  - 1877-0509
+DO  - 10.1016/j.procs.2012.06.156
+UR  - https://doi.org/10.1016/j.procs.2012.06.156
+AN  - P-46630a3b-d057-5d5a-8659-423bf1b03f31
 ER  - 
 
 TY  - CPAPER
@@ -1692,6 +1855,24 @@ SN  - 9781461508359
 DO  - 10.1007/978-1-4615-0835-9_6
 UR  - https://doi.org/10.1007/978-1-4615-0835-9_6
 AN  - P-af8962ae-a4e0-592b-aee1-7927706f8a1e
+ER  - 
+
+TY  - JOUR
+ID  - Armano2002Stock
+AU  - Armano, Giuliano
+AU  - Murru, Andrea
+AU  - Roli, Fabio
+TI  - Stock market prediction by a mixture of genetic-neural experts
+T2  - International Journal of Pattern Recognition and Artificial Intelligence
+PY  - 2002
+VL  - 16
+IS  - 5
+SP  - 501
+EP  - 526
+SN  - 0218-0014
+DO  - 10.1142/s0218001402001861
+UR  - https://doi.org/10.1142/s0218001402001861
+AN  - P-1ec29ab1-75de-5397-b9a9-77da1da5dafd
 ER  - 
 
 TY  - CHAP
@@ -1923,6 +2104,17 @@ UR  - https://doi.org/10.3182/20080706-5-kr-1001.02613
 AN  - P-d00e227f-650b-594d-8bb9-a5ffe89c257c
 ER  - 
 
+TY  - THES
+ID  - Aytug1993Decision
+AU  - Aytug, Haldun
+TI  - A decision support system for dynamic scheduling: Practice and theory
+PY  - 1993
+M3  - PhD thesis
+PB  - University of Florida
+UR  - https://www.proquest.com/docview/304049305
+AN  - P-c05cdb1e-d191-5883-a4fc-f8f1de3c41f5
+ER  - 
+
 TY  - JOUR
 ID  - Aytug1994Review
 AU  - Aytug, Haldun
@@ -1940,6 +2132,24 @@ PB  - Institute of Electrical and Electronics Engineers (IEEE)
 DO  - 10.1109/17.293383
 UR  - https://doi.org/10.1109/17.293383
 AN  - P-e05622c3-2ea7-5196-979a-577788d0f439
+ER  - 
+
+TY  - JOUR
+ID  - Aytug1994Genetic
+AU  - Aytug, Haldun
+AU  - Koehler, Gary J.
+AU  - Snowdon, Jane L.
+TI  - Genetic learning of dynamic scheduling within a simulation environment
+T2  - Computers & Operations Research
+PY  - 1994
+VL  - 21
+IS  - 8
+SP  - 909
+EP  - 925
+SN  - 0305-0548
+DO  - 10.1016/0305-0548(94)90020-5
+UR  - https://doi.org/10.1016/0305-0548(94)90020-5
+AN  - P-743a8e6b-1f77-5912-9b11-38848970937b
 ER  - 
 
 TY  - CPAPER
@@ -2030,6 +2240,17 @@ AN  - P-e1b04a30-9384-5056-a7da-4df4b5412dbe
 ER  - 
 
 TY  - CPAPER
+ID  - Bacardit2003Comparison
+AU  - Bacardit, Jaume
+AU  - Garrell, Josep Maria
+TI  - Comparison of training set reduction techniques for Pittsburgh approach genetic classifier systems
+T2  - X Conferencia de la Asociación Española para la Inteligencia Artificial (CAEPIA 2003)
+PY  - 2003
+UR  - https://www.semanticscholar.org/paper/9b22f25efd3f95fd3118d91798c21c0f00c369ca
+AN  - P-98064dbb-4598-55bc-a960-d35548f80d8c
+ER  - 
+
+TY  - CPAPER
 ID  - Bacardit2003Evolving
 AU  - Bacardit, Jaume
 AU  - Garrell, Josep Maria
@@ -2064,6 +2285,16 @@ SN  - 0302-9743
 DO  - 10.1007/3-540-45110-2_80
 UR  - https://doi.org/10.1007/3-540-45110-2_80
 AN  - P-00a10cef-7467-5ce1-8a66-8bd101a434a3
+ER  - 
+
+TY  - CPAPER
+ID  - Bacardit2003Incremental
+AU  - Bacardit, Jaume
+AU  - Garrell, Josep Maria
+TI  - Incremental learning for Pittsburgh approach classifier systems
+T2  - Segundo Congreso Español de Metaheurísticas, Algoritmos Evolutivos y Bioinspirados (MAEB 2003)
+PY  - 2003
+AN  - P-a59dc316-36dc-5367-8e17-438188b816fd
 ER  - 
 
 TY  - CPAPER
@@ -2572,6 +2803,25 @@ UR  - https://doi.org/10.1002/widm.1078
 AN  - P-71c171a2-6de0-5ab5-9fbf-d21068ddd4cc
 ER  - 
 
+TY  - JOUR
+ID  - Bacardit2014Hard
+AU  - Bacardit, Jaume
+AU  - Widera, Paweł
+AU  - Lazzarini, Nicola
+AU  - Krasnogor, Natalio
+TI  - Hard Data Analytics Problems Make for Better Data Analysis Algorithms: Bioinformatics as an Example
+T2  - Big Data
+PY  - 2014
+VL  - 2
+IS  - 3
+SP  - 164
+EP  - 176
+SN  - 2167-6461
+DO  - 10.1089/big.2014.0023
+UR  - https://doi.org/10.1089/big.2014.0023
+AN  - P-e1fa5466-b670-5139-944d-632ce25ee858
+ER  - 
+
 TY  - CPAPER
 ID  - Bacardit2022Intersection
 AU  - Bacardit, Jaume
@@ -2614,6 +2864,23 @@ UR  - https://doi.org/10.1109/4235.585888
 AN  - P-dc47fa59-b5bf-5aa9-b8f9-de9de6986d02
 ER  - 
 
+TY  - JOUR
+ID  - Badami1991Classifier
+AU  - Badami, Vinay S.
+AU  - Parks, Charles M.
+TI  - A classifier based approach to flow shop scheduling
+T2  - Computers & Industrial Engineering
+PY  - 1991
+VL  - 21
+IS  - 1-4
+SP  - 401
+EP  - 405
+SN  - 0360-8352
+DO  - 10.1016/0360-8352(91)90125-p
+UR  - https://doi.org/10.1016/0360-8352(91)90125-p
+AN  - P-8b1f0ca4-dc24-5fd1-b735-70ec26ccd1fd
+ER  - 
+
 TY  - CPAPER
 ID  - Baghdadchi2000Classifier
 AU  - Baghdadchi, Jalal
@@ -2630,6 +2897,21 @@ SP  - 870
 PB  - Morgan Kaufmann
 SN  - 1-55860-708-0
 AN  - P-911b9111-a22c-59b6-b32a-b5bcc459fe6e
+ER  - 
+
+TY  - CPAPER
+ID  - Baghdadchi2000Learning
+AU  - Baghdadchi, Jalal
+TI  - A learning model for intelligent agents based on classifier systems and approximate reasoning
+T2  - Proceedings of the 39th IEEE Conference on Decision and Control
+PY  - 2000
+VL  - 4
+SP  - 3433
+EP  - 3438
+PB  - IEEE
+DO  - 10.1109/cdc.2000.912234
+UR  - https://doi.org/10.1109/cdc.2000.912234
+AN  - P-f3eda4c3-49d8-50c0-9e00-b1ff43d8a1e5
 ER  - 
 
 TY  - JOUR
@@ -2713,6 +2995,17 @@ SN  - 0-7803-6338-8
 DO  - 10.1109/icpst.2000.897139
 UR  - https://doi.org/10.1109/icpst.2000.897139
 AN  - P-b67b0b9c-ab19-5029-8952-30e061423c08
+ER  - 
+
+TY  - THES
+ID  - Bagnall2000Modelling
+AU  - Bagnall, Anthony J.
+TI  - Modelling the UK market in electricity generation with autonomous adaptive agents
+PY  - 2000
+M3  - PhD thesis
+PB  - University of East Anglia
+UR  - https://research.ebsco.com/plink/44bf14b1-2908-3b0e-af92-45f5ec99203c
+AN  - P-f41cbebe-fe7a-56f6-9043-6a9beffa16b3
 ER  - 
 
 TY  - CPAPER
@@ -2934,6 +3227,22 @@ SN  - 3-211-82459-6
 DO  - 10.1007/978-3-7091-7533-0_103
 UR  - https://doi.org/10.1007/978-3-7091-7533-0_103
 AN  - P-8ab24318-0072-548b-8e28-6fa7f1ca66fc
+ER  - 
+
+TY  - JOUR
+ID  - Ball1993Self
+AU  - Ball, Nigel R.
+AU  - Warwick, Kevin
+TI  - Using self-organising feature maps for the control of artificial organisms
+T2  - IEE Proceedings D Control Theory and Applications
+PY  - 1993
+VL  - 140
+IS  - 3
+SP  - 176
+SN  - 0143-7054
+DO  - 10.1049/ip-d.1993.0025
+UR  - https://doi.org/10.1049/ip-d.1993.0025
+AN  - P-5a979661-f26a-52f7-b490-9ec6524ac387
 ER  - 
 
 TY  - CHAP
@@ -3604,6 +3913,19 @@ AN  - P-be87adff-805a-58cc-91a6-2a2f3c746118
 ER  - 
 
 TY  - JOUR
+ID  - Bashir2015Intelligent
+AU  - Bashir, Lubna Zaghlul
+AU  - Hasan, Rajaa Salih Mohammed
+TI  - Intelligent Robotic Behaviour Based On Bucket Brigade Algorithm
+T2  - World Scientific News
+PY  - 2015
+VL  - 19
+SP  - 95
+EP  - 119
+AN  - P-19a4dcb2-7356-5b74-9dfd-23e944e53231
+ER  - 
+
+TY  - JOUR
 ID  - Bashir2015Use
 AU  - Bashir, Lubna Zaghlul
 TI  - Use Genetic Algorithm in Designing an Adaptive System
@@ -3669,6 +3991,21 @@ SN  - 9783540399636
 DO  - 10.1007/3-540-39963-1_17
 UR  - https://doi.org/10.1007/3-540-39963-1_17
 AN  - P-f9c2fef3-880f-52f1-ae70-6bee416d72f0
+ER  - 
+
+TY  - CPAPER
+ID  - Bassett2011Multivariate
+AU  - Bassett, Jeffrey Kermes
+AU  - De Jong, Kenneth Alan
+TI  - Using multivariate quantitative genetics theory to assist in EA customization
+T2  - Proceedings of the 11th workshop proceedings on Foundations of genetic algorithms
+PY  - 2011
+SP  - 219
+EP  - 230
+PB  - ACM
+DO  - 10.1145/1967654.1967674
+UR  - https://doi.org/10.1145/1967654.1967674
+AN  - P-5fcb13ea-aa7b-5632-9a1c-23c05d6f267c
 ER  - 
 
 TY  - RPRT
@@ -4421,6 +4758,27 @@ UR  - https://doi.org/10.33012/2026.20870
 AN  - P-adf51419-3dc7-54d6-a4ae-6698fb57a167
 ER  - 
 
+TY  - CPAPER
+ID  - Bharadwaj1996Adaptive
+AU  - Bharadwaj, K. K.
+AU  - Hewahi, Nabil M.
+AU  - Brandao, Maria Augusta
+TI  - Adaptive Hierarchical Censored Production Rule-based system: A genetic algorithm approach
+T2  - Advances in Artificial Intelligence
+T3  - Lecture Notes in Computer Science
+PY  - 1996
+VL  - 1159
+SP  - 81
+EP  - 90
+PB  - Springer Berlin Heidelberg
+SN  - 9783540618591
+SN  - 9783540707424
+SN  - 0302-9743
+DO  - 10.1007/3-540-61859-7_9
+UR  - https://doi.org/10.1007/3-540-61859-7_9
+AN  - P-bf29cf8b-9deb-5864-8f30-8899bf1526dd
+ER  - 
+
 TY  - CHAP
 ID  - Bhargava2010Homogenization
 AU  - Bhargava, Rohit
@@ -4472,6 +4830,21 @@ SN  - 3-211-82459-6
 DO  - 10.1007/978-3-7091-7533-0_67
 UR  - https://doi.org/10.1007/978-3-7091-7533-0_67
 AN  - P-c87ebd0b-887b-5de6-9508-3d9ddffd437c
+ER  - 
+
+TY  - JOUR
+ID  - Birchenhall1995Genetic
+AU  - Birchenhall, C. R.
+TI  - Genetic Algorithms, Classifier Systems and Genetic Programming and their Use in the Models of Adaptive Behaviour and Learning
+T2  - The Economic Journal
+PY  - 1995
+VL  - 105
+IS  - 430
+SP  - 788
+SN  - 0013-0133
+DO  - 10.2307/2235055
+UR  - https://doi.org/10.2307/2235055
+AN  - P-8e9293a3-4391-5f01-8c02-3d6fbbd994d1
 ER  - 
 
 TY  - CPAPER
@@ -5379,6 +5752,20 @@ AN  - P-e586d212-b6eb-51ba-a5b1-730577016fe8
 ER  - 
 
 TY  - CPAPER
+ID  - Brandao2003Genetic
+AU  - Brandão, Felipe V.
+AU  - Howell, Mark N.
+TI  - Genetic Learning Automata and Fuzzy Controller Applied to Active Suspension
+T2  - SAE Technical Paper Series
+PY  - 2003
+PB  - SAE International
+SN  - 0148-7191
+DO  - 10.4271/2003-01-0133
+UR  - https://doi.org/10.4271/2003-01-0133
+AN  - P-b9eb8543-9277-5174-825d-e6d699d30921
+ER  - 
+
+TY  - CPAPER
 ID  - Brede2022XCS
 AU  - Brede, Mathis
 AU  - Hansmeier, Tim
@@ -5836,6 +6223,26 @@ SN  - 978-1-5386-7242-6
 DO  - 10.1109/iccc.2018.00019
 UR  - https://doi.org/10.1109/iccc.2018.00019
 AN  - P-d7f1b4e1-f00e-5566-a7f0-0b6a4bfd433b
+ER  - 
+
+TY  - CPAPER
+ID  - Buitrago2017Exploring
+AU  - Buitrago, Dante Giovanni Sterpin
+AU  - Santa, Fernando Martínez
+TI  - Exploring Elitism in Genetic Algorithms for License Plate Recognition with Michigan-Style Classifiers
+T2  - Intelligent Data Engineering and Automated Learning – IDEAL 2017
+T3  - Lecture Notes in Computer Science
+PY  - 2017
+VL  - 10585
+SP  - 425
+EP  - 435
+PB  - Springer International Publishing
+SN  - 9783319689340
+SN  - 9783319689357
+SN  - 0302-9743
+DO  - 10.1007/978-3-319-68935-7_46
+UR  - https://doi.org/10.1007/978-3-319-68935-7_46
+AN  - P-36ab472e-7d83-57a2-abd0-362120749f6b
 ER  - 
 
 TY  - CPAPER
@@ -6992,6 +7399,25 @@ AN  - P-2cc44f62-dbc7-50be-9cdd-868a066d0ee5
 ER  - 
 
 TY  - CPAPER
+ID  - Burks1986Radically
+AU  - Burks, Arthur W.
+TI  - A radically non-von-Neumann-architecture for learning and discovery
+T2  - CONPAR 86
+T3  - Lecture Notes in Computer Science
+PY  - 1986
+VL  - 237
+SP  - 1
+EP  - 17
+PB  - Springer Berlin Heidelberg
+SN  - 9783540168119
+SN  - 9783540448563
+SN  - 0302-9743
+DO  - 10.1007/3-540-16811-7_148
+UR  - https://doi.org/10.1007/3-540-16811-7_148
+AN  - P-5f4bf2d4-8072-541e-be5b-44a6ba929c16
+ER  - 
+
+TY  - CPAPER
 ID  - BurlingClaridge2016Evolutionary
 AU  - Burling-Claridge, Francine
 AU  - Iqbal, Muhammad
@@ -7107,6 +7533,23 @@ SN  - 0302-9743
 DO  - 10.1007/3-540-44640-0_4
 UR  - https://doi.org/10.1007/3-540-44640-0_4
 AN  - P-4fac1c48-ff17-5c32-aa9e-5ec9196a2673
+ER  - 
+
+TY  - CHAP
+ID  - Butz2002Experiments
+AU  - Butz, Martin V.
+TI  - Experiments with ACS2
+T2  - Anticipatory Learning Classifier Systems
+PY  - 2002
+SP  - 51
+EP  - 80
+PB  - Springer US
+SN  - 9781461352907
+SN  - 9781461508915
+SN  - 1568-2587
+DO  - 10.1007/978-1-4615-0891-5_3
+UR  - https://doi.org/10.1007/978-1-4615-0891-5_3
+AN  - P-c4729170-4e7e-5c40-9d64-162e25332cde
 ER  - 
 
 TY  - CHAP
@@ -8906,6 +9349,20 @@ UR  - https://doi.org/10.1007/3-540-58483-8_16
 AN  - P-31faab84-b95b-584e-9373-0f1913e208a5
 ER  - 
 
+TY  - CPAPER
+ID  - Carse1995Adaptive
+AU  - Carse, Brian
+AU  - Fogarty, Terence C.
+AU  - Munro, Alistair
+TI  - Adaptive Distributed Routing Using Evolutionary Fuzzy Control
+T2  - Proceedings of the 6th International Conference on Genetic Algorithms (ICGA 1995)
+PY  - 1995
+SP  - 389
+EP  - 396
+PB  - Morgan Kaufmann
+AN  - P-6cceb8b3-1113-5462-9aca-29173450b45b
+ER  - 
+
 TY  - CHAP
 ID  - Carse1995Evolutionary
 AU  - Carse, Brian
@@ -9022,6 +9479,17 @@ PY  - 1996
 SP  - 76
 EP  - 86
 AN  - P-384fcbf8-cbce-55ec-8fa9-7fd42083c1c8
+ER  - 
+
+TY  - THES
+ID  - Carse1997Artificial
+AU  - Carse, Brian
+TI  - Artificial evolution of fuzzy and temporal rule based systems
+PY  - 1997
+M3  - PhD thesis
+PB  - University of the West of England, Bristol
+UR  - https://www.proquest.com/docview/301526606
+AN  - P-93ea9d81-b238-5dde-9a4e-11b5e13cabdc
 ER  - 
 
 TY  - JOUR
@@ -9284,6 +9752,23 @@ SN  - 2373-0889
 DO  - 10.1109/gefs.2008.4484573
 UR  - https://doi.org/10.1109/gefs.2008.4484573
 AN  - P-ddbc97a2-5bdb-54da-bc54-591fbbdd31dc
+ER  - 
+
+TY  - JOUR
+ID  - CastanedaJ2023Adaptive
+AU  - Castañeda J, G. E.
+AU  - Ferreira, Janito Vaqueiro
+TI  - Adaptive Complex Systems Applied in Electrical Submersible Pumps Control
+T2  - SPE Journal
+PY  - 2023
+VL  - 28
+IS  - 5
+SP  - 2593
+EP  - 2603
+SN  - 1086-055X
+DO  - 10.2118/214672-pa
+UR  - https://doi.org/10.2118/214672-pa
+AN  - P-ff8b31f3-d27f-5cce-99d9-4ad850868d8a
 ER  - 
 
 TY  - CPAPER
@@ -10175,6 +10660,50 @@ AN  - P-f594bfd4-f44b-5bff-bf05-4c997819c4ad
 ER  - 
 
 TY  - CPAPER
+ID  - Chen2001John
+AU  - Chen, Shu-Heng
+TI  - John Holland's Legacy in Economics: Artificial Adaptive Economic Agents --From 1986 to the Present in Retrospect
+T2  - Computing in Economics and Finance 2001
+T3  - Society for Computational Economics
+PY  - 2001
+UR  - https://EconPapers.repec.org/RePEc:sce:scecf1:158
+AN  - P-955ff64a-24ef-5c90-8767-ba97d8068034
+ER  - 
+
+TY  - JOUR
+ID  - Chen1993Spatial
+AU  - Chen, Su-Shing
+TI  - Spatial Mental Models in Cognitive Systems
+T2  - Fundamenta Informaticae
+PY  - 1993
+VL  - 18
+IS  - 2-4
+SP  - 183
+EP  - 192
+SN  - 1875-8681
+DO  - 10.3233/fi-1993-182-407
+UR  - https://doi.org/10.3233/fi-1993-182-407
+AN  - P-38c458f1-b799-579b-9e3a-6f60804155fa
+ER  - 
+
+TY  - JOUR
+ID  - Chen2004Multi
+AU  - Chen, Xiaorong
+AU  - Tokinaga, Shozo
+TI  - Multi-agent-based modeling of artificial stock markets by using the co-evolutionary GP approach
+T2  - Journal of the Operations Research Society of Japan
+PY  - 2004
+VL  - 47
+IS  - 3
+SP  - 163
+EP  - 181
+SN  - 0453-4514
+DO  - 10.15807/jorsj.47.163
+UR  - https://doi.org/10.15807/jorsj.47.163
+AN  - P-b9cdd60c-ddaa-52ba-8e95-b3e2196b1f2e
+ER  - 
+
+TY  - CPAPER
 ID  - Chen2010Population
 AU  - Chen, Yi‐Chang
 AU  - Shen, Shin-Ren
@@ -10325,6 +10854,35 @@ SN  - 0302-9743
 DO  - 10.1007/978-3-540-24855-2_97
 UR  - https://doi.org/10.1007/978-3-540-24855-2_97
 AN  - P-d1a06480-5766-58a1-a343-13fb436ada7b
+ER  - 
+
+TY  - THES
+ID  - Chiang1992Technical
+AU  - Chiang, Ting-Fang
+TI  - Technical Trading Rules Based on Classifier Systems: A New Approach to Learn from Experience
+PY  - 1992
+M3  - PhD thesis
+PB  - University of California, Los Angeles
+UR  - https://www.proquest.com/docview/304010916
+AN  - P-9e7cb000-934d-5048-a616-4e8adbeb24d2
+ER  - 
+
+TY  - JOUR
+ID  - Chiarella2015Learning
+AU  - Chiarella, Carl
+AU  - He, Xue-Zhong
+AU  - Wei, Lijian
+TI  - Learning, information processing and order submission in limit order markets
+T2  - Journal of Economic Dynamics and Control
+PY  - 2015
+VL  - 61
+SP  - 245
+EP  - 268
+PB  - Elsevier BV
+SN  - 0165-1889
+DO  - 10.1016/j.jedc.2015.09.013
+UR  - https://doi.org/10.1016/j.jedc.2015.09.013
+AN  - P-4491bcd1-1cb9-57c2-aef4-33d631293452
 ER  - 
 
 TY  - CPAPER
@@ -10580,6 +11138,20 @@ AN  - P-6a01c875-1c79-52c9-9331-b3014229e414
 ER  - 
 
 TY  - CPAPER
+ID  - Clark1993Genetic
+AU  - Clark, T.
+AU  - Mason, J. S.
+TI  - Genetic-based Agents for Control of Distributed Systems
+T2  - IEE Colloquium on Genetic Algorithms for Control Systems Engineering
+PY  - 1993
+SP  - 10/1
+EP  - 10/4
+PB  - IET
+UR  - https://manuscript.isc.ac/Inventory/49/286692.htm
+AN  - P-139d6eb0-6542-5d3a-8432-49512bfda9c1
+ER  - 
+
+TY  - CPAPER
 ID  - Clementis2013Learning
 AU  - Clementis, Ladislav
 TI  - Learning classifier system improvement based on probability driven and neural network driven approaches
@@ -10664,6 +11236,20 @@ PB  - IEEE Computer Society
 DO  - 10.1109/simsym.2001.922138
 UR  - https://doi.org/10.1109/simsym.2001.922138
 AN  - P-6b6e0d2f-cbfe-5782-a335-658f364d4b0d
+ER  - 
+
+TY  - CPAPER
+ID  - Clymer2002Simulation
+AU  - Clymer, John R.
+TI  - Simulation of a vehicle traffic control network using a fuzzy classifier system
+T2  - Proceedings 35th Annual Simulation Symposium. SS 2002
+PY  - 2002
+SP  - 285
+EP  - 291
+PB  - IEEE Computer Society
+DO  - 10.1109/simsym.2002.1000165
+UR  - https://doi.org/10.1109/simsym.2002.1000165
+AN  - P-83cc2a54-6666-5971-b901-529244e5e883
 ER  - 
 
 TY  - CHAP
@@ -10857,6 +11443,23 @@ UR  - https://doi.org/10.1007/978-3-642-76153-9_12
 AN  - P-52c65ca7-5b7d-5c38-b9e2-87da3910db79
 ER  - 
 
+TY  - CPAPER
+ID  - Compiani1990Dynamics
+AU  - Compiani, Mario
+AU  - Montanari, Daniele
+AU  - Serra, Roberto
+AU  - Simonini, Paolo
+TI  - Dynamics of classifier systems
+T2  - Parallel Architectures and Neural Networks: Second Italian Workshop, Salerno, 26-28 April 1989
+PY  - 1990
+SP  - 107
+EP  - 122
+PB  - World Scientific
+SN  - 981-02-0146-X
+UR  - https://zbmath.org/790960
+AN  - P-8718c3cd-8853-5309-addf-85ba7e2183e9
+ER  - 
+
 TY  - JOUR
 ID  - Compiani1990Learning
 AU  - Compiani, Mario
@@ -10974,6 +11577,67 @@ PB  - Universidad de Granada, Departamento de Ciencias de la Computación e Inte
 AN  - P-5b60d114-8c4c-5307-bcec-9875d14a82ca
 ER  - 
 
+TY  - CHAP
+ID  - Cordon2001Genetic
+AU  - Cordón, Oscar
+AU  - Herrera, Francisco
+AU  - Hoffmann, Frank
+AU  - Magdalena, Luis
+TI  - Genetic Fuzzy Rule-Based Systems Based on the Michigan Approach
+T2  - Genetic Fuzzy Systems
+PY  - 2001
+SP  - 153
+EP  - 178
+PB  - WORLD SCIENTIFIC
+SN  - 9789810240165
+SN  - 9789812810731
+SN  - 2010-2771
+DO  - 10.1142/9789812810731_0006
+UR  - https://doi.org/10.1142/9789812810731_0006
+AN  - P-b7028f48-2e45-5a34-b340-d8381fdf12a5
+ER  - 
+
+TY  - CHAP
+ID  - Cordon2001Genetica
+AU  - Cordón, Oscar
+AU  - Herrera, Francisco
+AU  - Hoffmann, Frank
+AU  - Magdalena, Luis
+TI  - Genetic Fuzzy Rule-Based Systems Based on the Pittsburgh Approach
+T2  - Genetic Fuzzy Systems
+PY  - 2001
+SP  - 179
+EP  - 218
+PB  - WORLD SCIENTIFIC
+SN  - 9789810240165
+SN  - 9789812810731
+SN  - 2010-2771
+DO  - 10.1142/9789812810731_0007
+UR  - https://doi.org/10.1142/9789812810731_0007
+AN  - P-31fcf6f7-585f-564d-bca4-f35838ce1a91
+ER  - 
+
+TY  - JOUR
+ID  - Cordon2004Ten
+AU  - Cordón, Oscar
+AU  - Gomide, Fernando
+AU  - Herrera, Francisco
+AU  - Hoffmann, Frank
+AU  - Magdalena, Luis
+TI  - Ten years of genetic fuzzy systems: current framework and new trends
+T2  - Fuzzy Sets and Systems
+PY  - 2004
+VL  - 141
+IS  - 1
+SP  - 5
+EP  - 31
+PB  - Elsevier BV
+SN  - 0165-0114
+DO  - 10.1016/s0165-0114(03)00111-8
+UR  - https://doi.org/10.1016/s0165-0114(03)00111-8
+AN  - P-ed0184dc-e308-5a2a-9616-508ca1c63357
+ER  - 
+
 TY  - CPAPER
 ID  - Correa2001Improving
 AU  - Correa, Jan M.
@@ -11072,6 +11736,68 @@ EP  - 320
 AN  - P-0a5a2b48-3399-5101-8bf4-ea34b5bca47a
 ER  - 
 
+TY  - JOUR
+ID  - Crowley1996Evolving
+AU  - Crowley, Philip H.
+TI  - Evolving cooperation: strategies as hierarchies of rules
+T2  - Biosystems
+PY  - 1996
+VL  - 37
+IS  - 1-2
+SP  - 67
+EP  - 80
+SN  - 0303-2647
+DO  - 10.1016/0303-2647(95)01545-0
+UR  - https://doi.org/10.1016/0303-2647(95)01545-0
+AN  - P-739e48fc-fb4f-5754-88e6-853287d555e8
+ER  - 
+
+TY  - JOUR
+ID  - Crowley1996Whence
+AU  - Crowley, Philip H.
+AU  - Sargent, R. Craig
+TI  - Whence tit-for-tat?
+T2  - Evolutionary Ecology
+PY  - 1996
+VL  - 10
+IS  - 5
+SP  - 499
+EP  - 516
+SN  - 0269-7653
+DO  - 10.1007/bf01237881
+UR  - https://doi.org/10.1007/bf01237881
+AN  - P-1bc918ef-7d9b-5dbd-aba3-76d067d69d1c
+ER  - 
+
+TY  - JOUR
+ID  - Crowley2001Dangerous
+AU  - Crowley, Philip H.
+TI  - Dangerous games and the emergence of social structure: evolving memory-based strategies for the generalized hawk-dove game
+T2  - Behavioral Ecology
+PY  - 2001
+VL  - 12
+IS  - 6
+SP  - 753
+EP  - 760
+SN  - 1465-7279
+DO  - 10.1093/beheco/12.6.753
+UR  - https://doi.org/10.1093/beheco/12.6.753
+AN  - P-9cd6315b-85a4-502e-9a45-b99ab1b8cae7
+ER  - 
+
+TY  - CPAPER
+ID  - Cyre2002Evolving
+AU  - Cyre, Walling R.
+TI  - Evolving context-free grammars
+T2  - Proceedings of the 6th Joint Conference on Information Sciences
+PY  - 2002
+SP  - 643
+EP  - 646
+PB  - Association for Intelligent Machinery
+SN  - 0-9707890-1-7
+AN  - P-de65d4ee-f242-5753-ae42-1129600171be
+ER  - 
+
 TY  - CPAPER
 ID  - Cyre2002Learning
 AU  - Cyre, Walling R.
@@ -11086,6 +11812,21 @@ SN  - 0-7803-7282-4
 DO  - 10.1109/cec.2002.1004442
 UR  - https://doi.org/10.1109/cec.2002.1004442
 AN  - P-65c38d8a-577a-52f5-bedb-98dfb6777daa
+ER  - 
+
+TY  - CHAP
+ID  - Cyre2005Evolving
+AU  - Cyre, Walling R.
+TI  - Evolving Natural Language Grammars
+T2  - Information Processing with Evolutionary Algorithms
+PY  - 2005
+SP  - 129
+EP  - 142
+PB  - Springer-Verlag
+SN  - 1852338660
+DO  - 10.1007/1-84628-117-2_10
+UR  - https://doi.org/10.1007/1-84628-117-2_10
+AN  - P-bb52380d-51a7-5cee-b780-56c4e9cdb4f7
 ER  - 
 
 TY  - CHAP
@@ -11391,6 +12132,40 @@ UR  - https://doi.org/10.1109/cibcb.2012.6217242
 AN  - P-e50b79d3-5283-5fc2-aad1-91df355a24b6
 ER  - 
 
+TY  - CPAPER
+ID  - Dantas2005Genetic
+AU  - Dantas, Mário A. R.
+AU  - Pinto, Alex Sandro Roschildt
+TI  - A genetic machine learning algorithm for load balancing in cluster configurations
+T2  - Computational Science – ICCS 2005
+T3  - Lecture Notes in Computer Science
+PY  - 2005
+VL  - 3516
+SP  - 971
+EP  - 974
+PB  - Springer Berlin Heidelberg
+SN  - 3-540-26044-7
+DO  - 10.1007/11428862_150
+UR  - https://doi.org/10.1007/11428862_150
+AN  - P-77479bc4-e525-5820-a6f8-a87280c64c3b
+ER  - 
+
+TY  - CPAPER
+ID  - Dantas2005Load
+AU  - Dantas, Mário A. R.
+AU  - Pinto, Alex Sandro Roschildt
+TI  - A Load Balancing Approach Based on a Genetic Machine Learning Algorithm
+T2  - 19th International Symposium on High Performance Computing Systems and Applications (HPCS'05)
+PY  - 2005
+SP  - 124
+EP  - 130
+PB  - IEEE
+SN  - 0-7695-2343-9
+DO  - 10.1109/hpcs.2005.8
+UR  - https://doi.org/10.1109/hpcs.2005.8
+AN  - P-ac84c038-511e-555c-9b5d-6654383f7503
+ER  - 
+
 TY  - CHAP
 ID  - Davis1988Classifier
 AU  - Davis, Lawrence
@@ -11630,6 +12405,21 @@ PB  - Springer Science and Business Media LLC
 DO  - 10.1007/bf00113894
 UR  - https://doi.org/10.1007/bf00113894
 AN  - P-ae5d9bdb-a3d7-5e97-a1d9-19154bf92e73
+ER  - 
+
+TY  - CHAP
+ID  - DeJong1990Genetic
+AU  - De Jong, Kenneth Alan
+TI  - Genetic-algorithm-based learning
+T2  - Machine Learning: An Artificial Intelligence Approach, Volume III
+PY  - 1990
+SP  - 611
+EP  - 638
+PB  - Morgan Kaufmann
+SN  - 9780080510552
+DO  - 10.1016/b978-0-08-051055-2.50030-4
+UR  - https://doi.org/10.1016/b978-0-08-051055-2.50030-4
+AN  - P-601f8b4b-5ee3-548e-8399-ca58282acb4f
 ER  - 
 
 TY  - JOUR
@@ -11952,6 +12742,66 @@ AU  - McMullin, Barry
 TI  - Studying complex adaptive systems using molecular classifier systems
 PY  - 2007
 AN  - P-c7272e25-4eb7-5973-8e1b-a2f1d956e18b
+ER  - 
+
+TY  - CPAPER
+ID  - Decraene2008Exploring
+AU  - Decraene, James
+AU  - Mitchell, George G.
+AU  - McMullin, Barry
+TI  - Exploring evolutionary stability in a concurrent artificial chemistry
+T2  - ECCS 2008: 5th European Conference on Complex Systems
+PY  - 2008
+UR  - https://doras.dcu.ie/4597/
+AN  - P-afadc93c-74a1-5941-909c-b2f0795d1e72
+ER  - 
+
+TY  - CPAPER
+ID  - Decraene2008Unexpected
+AU  - Decraene, James
+AU  - Mitchell, George G.
+AU  - McMullin, Barry
+TI  - Unexpected Evolutionary Dynamics in a String Based Artificial Chemistry
+T2  - Artificial Life XI: Proceedings of the Eleventh International Conference on the Simulation and Synthesis of Living Systems
+PY  - 2008
+SP  - 158
+EP  - 165
+PB  - MIT Press
+SN  - 978-0-262-75017-2
+UR  - https://doras.dcu.ie/4589/
+AN  - P-db240143-0883-5867-b80d-a9081bd4ce20
+ER  - 
+
+TY  - CPAPER
+ID  - Decraene2009Closure
+AU  - Decraene, James
+TI  - Closure in Artificial Cell Signalling Networks: Investigating the Emergence of Cognition in Collectively Autocatalytic Reaction Networks
+T2  - Proceedings of the International Conference on Bio-inspired Systems and Signal Processing
+PY  - 2009
+SP  - 107
+EP  - 114
+PB  - SciTePress
+DO  - 10.5220/0001545301070114
+UR  - https://doi.org/10.5220/0001545301070114
+AN  - P-f1088ece-2710-5071-a831-4a9ce24057f5
+ER  - 
+
+TY  - JOUR
+ID  - Decraene2011Evolution
+AU  - Decraene, James
+AU  - McMullin, Barry
+TI  - The Evolution of Complexity in Self-Maintaining Cellular Information Processing Networks
+T2  - Advances in Complex Systems
+PY  - 2011
+VL  - 14
+IS  - 1
+SP  - 55
+EP  - 75
+PB  - World Scientific Pub Co Pte Ltd
+SN  - 0219-5259
+DO  - 10.1142/s0219525911002913
+UR  - https://doi.org/10.1142/s0219525911002913
+AN  - P-1c37889c-7a9e-518c-8859-e46066fb62c9
 ER  - 
 
 TY  - JOUR
@@ -12804,6 +13654,22 @@ UR  - https://doi.org/10.1109/iros.2012.6385674
 AN  - P-0007b0a0-91d9-5bd7-af97-fff84899048d
 ER  - 
 
+TY  - CPAPER
+ID  - Droniou2012Learning
+AU  - Droniou, Alain
+AU  - Ivaldi, Serena
+AU  - Stalph, Patrick O.
+AU  - Butz, Martin V.
+AU  - Sigaud, Olivier
+TI  - Learning Velocity Kinematics: Experimental Comparison of On-line Regression Algorithms
+T2  - Robotica 2012
+PY  - 2012
+SP  - 15
+EP  - 20
+UR  - https://hal.science/hal-00719975
+AN  - P-00d28ff7-d5d5-5386-8ec7-d39cd6f604d7
+ER  - 
+
 TY  - JOUR
 ID  - Drugan2019Reinforcement
 AU  - Drugan, Madalina M.
@@ -13364,15 +14230,35 @@ UR  - https://doi.org/10.1016/j.compchemeng.2013.07.014
 AN  - P-5175a225-3196-54bb-9a1a-c6be8f453f28
 ER  - 
 
-TY  - GEN
-ID  - Ehrentreich2002Santa
+TY  - JOUR
+ID  - Ehrentreich2006Technical
 AU  - Ehrentreich, Norman
-TI  - The Santa Fe Artificial Stock Market Re-Examined - Suggested Corrections
-PY  - 2002
-PB  - Elsevier BV
-DO  - 10.2139/ssrn.329780
-UR  - https://doi.org/10.2139/ssrn.329780
-AN  - P-4346fb51-bd5d-53ee-be70-9c417bbce63c
+TI  - Technical trading in the Santa Fe Institute Artificial Stock Market revisited
+T2  - Journal of Economic Behavior & Organization
+PY  - 2006
+VL  - 61
+IS  - 4
+SP  - 599
+EP  - 616
+PB  - Elsevier
+SN  - 0167-2681
+DO  - 10.1016/j.jebo.2004.07.022
+UR  - https://doi.org/10.1016/j.jebo.2004.07.022
+AN  - P-472af24a-3b5b-53a2-9649-dfe0df798c4d
+ER  - 
+
+TY  - BOOK
+ID  - Ehrentreich2008Agent
+AU  - Ehrentreich, Norman
+TI  - Agent-Based Modeling: The Santa Fe Institute Artificial Stock Market Model Revisited
+T3  - Lecture Notes in Economics and Mathematical Systems
+PY  - 2008
+VL  - 602
+PB  - Springer Berlin Heidelberg
+SN  - 9783540738787
+DO  - 10.1007/978-3-540-73879-4
+UR  - https://doi.org/10.1007/978-3-540-73879-4
+AN  - P-fb990ad9-96a6-5f22-bad7-74d001e0559a
 ER  - 
 
 TY  - BOOK
@@ -13499,6 +14385,22 @@ UR  - https://doi.org/10.1109/cec.1999.785484
 AN  - P-98aca6e6-301a-59de-8fc3-f1d82ca6a732
 ER  - 
 
+TY  - CPAPER
+ID  - Enee2001Minimal
+AU  - Énée, Gilles
+AU  - Escazut, Cathy
+TI  - A minimal model of communication for multi-agent systems
+T2  - ETFA 2001. 8th International Conference on Emerging Technologies and Factory Automation. Proceedings
+PY  - 2001
+VL  - 1
+SP  - 11
+EP  - 16
+PB  - IEEE
+DO  - 10.1109/etfa.2001.996348
+UR  - https://doi.org/10.1109/etfa.2001.996348
+AN  - P-efcfbc20-352d-5439-8a13-47a15a02da9f
+ER  - 
+
 TY  - CHAP
 ID  - Enee2002Minimal
 AU  - Énée, Gilles
@@ -13542,6 +14444,22 @@ SN  - 9783540400295
 DO  - 10.1007/978-3-540-40029-5_3
 UR  - https://doi.org/10.1007/978-3-540-40029-5_3
 AN  - P-71b832d5-09aa-570b-bbeb-5116f9ddc0c9
+ER  - 
+
+TY  - CPAPER
+ID  - Enee2004Evolutiona
+AU  - Énée, Gilles
+AU  - Escazut, Cathy
+AU  - Defoin-Platel, Michael
+TI  - Evolution of communication between genetic agents
+T2  - ECAI 2004: 16th European Conference on Artificial Intelligence, Proceedings
+T3  - Frontiers in Artificial Intelligence and Applications
+PY  - 2004
+SP  - 1005
+EP  - 1006
+PB  - IOS Press
+UR  - https://researchr.org/publication/EneeED04
+AN  - P-b694ee9d-3de6-5204-af9c-cb55b7ace776
 ER  - 
 
 TY  - CPAPER
@@ -13636,6 +14554,17 @@ SN  - 978-1-4503-0073-5
 DO  - 10.1145/1830761.1830820
 UR  - https://doi.org/10.1145/1830761.1830820
 AN  - P-4f9f7a68-37d1-5892-8a35-2763b65c80f4
+ER  - 
+
+TY  - THES
+ID  - Ergin2007Architecting
+AU  - Ergin, Nil Hande
+TI  - Architecting system of systems: artificial life analysis of financial market behavior
+PY  - 2007
+M3  - PhD thesis
+PB  - University of Missouri-Rolla
+UR  - https://scholarsmine.mst.edu/cgi/viewcontent.cgi?article=2990&context=doctoral_dissertations
+AN  - P-a94b951f-7d7e-5d26-b6a1-19b5138ff41b
 ER  - 
 
 TY  - CHAP
@@ -14186,6 +15115,17 @@ UR  - https://doi.org/10.2991/iske.2007.183
 AN  - P-59fd526e-9264-5b2d-afbe-8427bc56a729
 ER  - 
 
+TY  - RPRT
+ID  - Fent1999Adaptive
+AU  - Fent, Thomas
+TI  - Adaptive agents in the House of Quality
+PY  - 1999
+PB  - Vienna University of Economics and Business
+DO  - 10.57938/95fdee3f-22b4-4084-8ccb-8ab8e3e802b5
+UR  - https://doi.org/10.57938/95fdee3f-22b4-4084-8ccb-8ab8e3e802b5
+AN  - P-b21f457d-318b-52f3-a4a6-3ac6c972e4b5
+ER  - 
+
 TY  - GEN
 ID  - Fent1999Genetics
 AU  - Fent, Thomas
@@ -14551,6 +15491,17 @@ UR  - https://doi.org/10.1007/978-3-540-24855-2_91
 AN  - P-0f2cbd71-1ca3-5922-b582-8d3ee8942327
 ER  - 
 
+TY  - CPAPER
+ID  - Ferraris2006Classifier
+AU  - Ferraris, Gianluigi
+AU  - Fontana, Magda
+TI  - On Classifier Systems and Genetic Algorithms Playing Iterated Prisoner’s Dilemma
+T2  - Proceedings of the First World Congress on Social Simulation (WCSS 2006), Kyoto
+PY  - 2006
+UR  - https://hdl.handle.net/2318/129423
+AN  - P-5bf1d86a-e10d-5b3c-83fb-82e8f5789959
+ER  - 
+
 TY  - RPRT
 ID  - Ficek1990Independent
 AU  - Ficek, Rhonda
@@ -14559,6 +15510,33 @@ PY  - 1990
 M1  - NDSU-CS-TR-90-51
 PB  - North Dakota State University, Department of Computer Science and Operations Research
 AN  - P-adae4ca7-7dc1-5719-aa5e-8ac2b267c729
+ER  - 
+
+TY  - JOUR
+ID  - Filipiak2010Application
+AU  - Filipiak, Sylwester
+TI  - Application of Evolutionary Algorithm and Classifier System in Optimisation of Electric Power Distribution Networks Post-Fault Configuration
+T2  - International Review of Electrical Engineering
+PY  - 2010
+VL  - 5
+IS  - 3
+SP  - 1151
+EP  - 1158
+AN  - P-4347d3df-fd76-5220-8e32-ae28bfcbbdcc
+ER  - 
+
+TY  - JOUR
+ID  - Filipiak2012Application
+AU  - Filipiak, Sylwester
+TI  - Application of classifier systems to restoration service of electric power distribution networks
+T2  - International Journal of Power and Energy Systems
+PY  - 2012
+VL  - 32
+IS  - 4
+SN  - 1710-2243
+DO  - 10.2316/journal.203.2012.4.203-4830
+UR  - https://doi.org/10.2316/journal.203.2012.4.203-4830
+AN  - P-aa3c4d18-018d-59f8-a781-3c3d65335c00
 ER  - 
 
 TY  - JOUR
@@ -14576,6 +15554,33 @@ SN  - 1975-0102
 DO  - 10.5370/jeet.2012.7.3.288
 UR  - https://doi.org/10.5370/jeet.2012.7.3.288
 AN  - P-b70d70b0-f86e-5533-8769-b6c7041e493d
+ER  - 
+
+TY  - JOUR
+ID  - Filipiak2014Application
+AU  - Filipiak, Sylwester
+TI  - Application of evolutionary algorithms and classifier systems for optimisation of the operation of electric power distribution networks
+T2  - Logistyka
+PY  - 2014
+IS  - 4
+SN  - 1231-5478
+UR  - https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-c28ff9b8-b551-427b-aa83-4e9accfb8ed2
+AN  - P-8f70c321-6c95-5a60-8534-ed0483a883c2
+ER  - 
+
+TY  - JOUR
+ID  - Filipiak2014Applicationa
+AU  - Filipiak, Sylwester
+AU  - Stępień, J. C.
+TI  - Application of the Co-Evolutionary Algorithm with Memory at the Population Level for Optimisation of the Operation of Real Electric Power Distribution Networks
+T2  - International Review of Electrical Engineering
+PY  - 2014
+VL  - 9
+IS  - 2
+SP  - 373
+EP  - 381
+UR  - https://pbn.nauka.gov.pl/sedno-webapp/works/463089/
+AN  - P-3cfd238d-2871-584b-93cf-10d69474f918
 ER  - 
 
 TY  - JOUR
@@ -15272,6 +16277,22 @@ AN  - P-6431df30-8a52-5afa-acd7-5c6ce9a31ead
 ER  - 
 
 TY  - CPAPER
+ID  - Frick1996Genetic
+AU  - Frick, Andreas
+AU  - Herrmann, Ralf
+AU  - Kreidler, Martin
+AU  - Narr, Alexander
+AU  - Seese, Detlef
+TI  - Genetic-Based Trading Rules - A New Tool to Beat the Market With? - First Empirical Results
+T2  - 6th AFIR Colloquium, Nürnberg 1996
+PY  - 1996
+SP  - 997
+EP  - 1018
+UR  - https://actuaries.org/app/uploads/2025/07/Frick_Hermann_Kreidler_Narr_Seese_Nuernberg1996.pdf
+AN  - P-a04aedd8-8c7c-5111-83d3-f74a7066f7e5
+ER  - 
+
+TY  - CPAPER
 ID  - Fu2001Studies
 AU  - Fu, Chunsheng
 AU  - Wilson, Stewart W.
@@ -15342,6 +16363,23 @@ T2  - Late Breaking Papers at the Genetic Programming 1998 Conference
 PY  - 1998
 PB  - Stanford University Bookstore
 AN  - P-53913507-db07-5427-9193-8d837c14ad4b
+ER  - 
+
+TY  - JOUR
+ID  - Fujii2000Rule
+AU  - Fujii, Makoto
+AU  - Furuhashi, Takeshi
+TI  - A Rule Discovery by Fuzzy Classifier System Utilizing Symbolic Information
+T2  - Journal of Advanced Computational Intelligence and Intelligent Informatics
+PY  - 2000
+VL  - 4
+IS  - 1
+SP  - 24
+EP  - 30
+SN  - 1883-8014
+DO  - 10.20965/jaciii.2000.p0024
+UR  - https://doi.org/10.20965/jaciii.2000.p0024
+AN  - P-942e54fd-c6ca-5354-b733-51ed04c55871
 ER  - 
 
 TY  - CPAPER
@@ -15425,23 +16463,6 @@ UR  - https://doi.org/10.1109/fuzzy.1994.343751
 AN  - P-8103c536-224a-5273-b040-a88902b65107
 ER  - 
 
-TY  - CPAPER
-ID  - Furuhashi1995Efficient
-AU  - Furuhashi, Takeshi
-AU  - Nakaoka, Ken
-AU  - Uchikawa, Yoshiki
-TI  - An efficient finding of fuzzy rules using a new approach to genetic based machine learning
-T2  - Proceedings of 1995 IEEE International Conference on Fuzzy Systems. The International Joint Conference of the Fourth IEEE International Conference on Fuzzy Systems and The Second International Fuzzy Engineering Symposium
-PY  - 1995
-VL  - 2
-SP  - 715
-EP  - 722
-PB  - IEEE
-DO  - 10.1109/fuzzy.1995.409762
-UR  - https://doi.org/10.1109/fuzzy.1995.409762
-AN  - P-daebb36f-f9f8-571f-82c9-00deaa9d4bcc
-ER  - 
-
 TY  - CHAP
 ID  - Furuhashi1996Study
 AU  - Furuhashi, Takeshi
@@ -15485,6 +16506,23 @@ SN  - 0302-9743
 DO  - 10.1007/978-3-642-12148-7_8
 UR  - https://doi.org/10.1007/978-3-642-12148-7_8
 AN  - P-bb3abf28-fe73-59ef-8d90-55ba9b2d7533
+ER  - 
+
+TY  - CPAPER
+ID  - Furuta2020Decision
+AU  - Furuta, H.
+AU  - Dogaki, M.
+AU  - Frangopol, D.M.
+TI  - Decision support system for optimal maintenance scheduling of highway bridge RC decks applying on fuzzy reasoning and classifier system
+T2  - Reliability and Optimization of Structural Systems
+PY  - 2020
+SP  - 173
+EP  - 180
+PB  - CRC Press
+SN  - 9781003078876
+DO  - 10.1201/9781003078876-21
+UR  - https://doi.org/10.1201/9781003078876-21
+AN  - P-a221ebb8-c5de-5eaf-a780-07583cb2c472
 ER  - 
 
 TY  - JOUR
@@ -15822,6 +16860,20 @@ UR  - https://doi.org/10.1007/s00500-008-0392-y
 AN  - P-f5119d06-c7ee-5931-b845-8c93853b5b91
 ER  - 
 
+TY  - CHAP
+ID  - GarciaGalan2001Evolutionary
+AU  - García-Galán, Sebastián
+AU  - Velasco, Juan R.
+AU  - Magdalena, Luis
+TI  - Evolutionary Learning Through Growth of the Domain Coverage Using a Classifier System
+T2  - Advances in Scientific Computing, Computational Intelligence and Applications
+PY  - 2001
+SP  - 310
+EP  - 315
+UR  - https://www4.ujaen.es/~sgalan/publicaciones.html
+AN  - P-a073e009-2695-56a3-b4ec-291492331f8c
+ER  - 
+
 TY  - JOUR
 ID  - GarciaGalan2013Swarm
 AU  - García-Galán, Sebastián
@@ -15837,6 +16889,24 @@ PB  - Institute of Electrical and Electronics Engineers (IEEE)
 DO  - 10.1109/tkde.2013.118
 UR  - https://doi.org/10.1109/tkde.2013.118
 AN  - P-da1283b1-0676-5e88-ba32-ae166f22b072
+ER  - 
+
+TY  - JOUR
+ID  - GarciaGalan2015Rules
+AU  - García-Galán, Sebastián
+AU  - Prado, Rocío P.
+AU  - Muñoz Expósito, José Enrique
+TI  - Rules discovery in fuzzy classifier systems with PSO for scheduling in grid computational infrastructures
+T2  - Applied Soft Computing
+PY  - 2015
+VL  - 29
+SP  - 424
+EP  - 435
+PB  - Elsevier BV
+SN  - 1568-4946
+DO  - 10.1016/j.asoc.2014.11.064
+UR  - https://doi.org/10.1016/j.asoc.2014.11.064
+AN  - P-2f3f9e7c-2a61-5ee9-979b-ac9cda061452
 ER  - 
 
 TY  - CPAPER
@@ -15941,6 +17011,17 @@ SN  - 0-7803-8570-5
 DO  - 10.1109/roman.2004.1374845
 UR  - https://doi.org/10.1109/roman.2004.1374845
 AN  - P-5dcd7d89-e26a-50bb-a478-dffa36a5fdce
+ER  - 
+
+TY  - THES
+ID  - Gaviria2013Principled
+AU  - Gaviria, María Auxiliadora Franco
+TI  - Principled design of evolutionary learning systems for large scale data mining
+PY  - 2013
+M3  - PhD thesis
+PB  - University of Nottingham
+UR  - https://eprints.nottingham.ac.uk/14299/
+AN  - P-c3d25bad-bede-588f-aa0f-ac89c579844b
 ER  - 
 
 TY  - CPAPER
@@ -16145,6 +17226,21 @@ SN  - 978-1-59593-698-1
 DO  - 10.1145/1274000.1274064
 UR  - https://doi.org/10.1145/1274000.1274064
 AN  - P-426f25ec-4af7-55af-a772-3f5896a9bbdc
+ER  - 
+
+TY  - JOUR
+ID  - GeyerSchulz1992Learning
+AU  - Geyer-Schulz, Andreas
+TI  - On learning in a fuzzy rule-based expert system
+T2  - Kybernetika
+PY  - 1992
+VL  - 28
+IS  - Suppl.
+SP  - 33
+EP  - 36
+SN  - 0023-5954
+UR  - http://dml.cz/dmlcz/124197
+AN  - P-aea03e9a-1145-5509-b762-60134990a06a
 ER  - 
 
 TY  - CHAP
@@ -16629,6 +17725,22 @@ AN  - P-5cd42d39-574e-535b-af68-c168344abbb2
 ER  - 
 
 TY  - CPAPER
+ID  - Golobardes2000Genetic
+AU  - Golobardes, Elisabet
+AU  - Llorà, Xavier
+AU  - Garrell, Josep Maria
+AU  - Vernet, David
+AU  - Bacardit, Jaume
+TI  - Genetic Classifier System as a heuristic weighting method for a Case-Based Classifier System
+T2  - 3r Congrés Català d'Intel·ligència Artificial (CCIA 2000)
+PY  - 2000
+SP  - 132
+EP  - 141
+UR  - https://hdl.handle.net/20.500.14342/2995
+AN  - P-95e2941c-96fa-50f9-b0ef-5ce00e5d3bbc
+ER  - 
+
+TY  - CPAPER
 ID  - Federico2005Learning
 AU  - González, José Federico Vizcaíno
 AU  - Lyra, Christiano
@@ -16756,6 +17868,21 @@ AN  - P-df0f8e7c-55bc-509b-a4eb-21998dd787bf
 ER  - 
 
 TY  - CPAPER
+ID  - Graham2001Rule
+AU  - Graham, Robert I.
+AU  - Arslan, Tughrul
+TI  - Rule evolution in order based diagnostic systems
+T2  - Proceedings Third NASA/DoD Workshop on Evolvable Hardware. EH-2001
+PY  - 2001
+SP  - 280
+EP  - 286
+PB  - IEEE Comput. Soc
+DO  - 10.1109/eh.2001.937972
+UR  - https://doi.org/10.1109/eh.2001.937972
+AN  - P-a07e76b0-69ce-53c2-83cb-bd835da35e38
+ER  - 
+
+TY  - CPAPER
 ID  - Greene1987Genetic
 AU  - Greene, David Perry
 AU  - Smith, Stephen F.
@@ -16859,6 +17986,19 @@ SN  - 1470-6326
 DO  - 10.2495/data000111
 UR  - https://doi.org/10.2495/data000111
 AN  - P-c17acd1c-ad21-5005-9320-acd4d8238a25
+ER  - 
+
+TY  - CPAPER
+ID  - Grefenstette1986Approaches
+AU  - Grefenstette, John J.
+AU  - Pettey, Chrisila B.
+TI  - Approaches to machine learning with genetic algorithms
+T2  - Proceedings of the IEEE International Conference on Systems, Man and Cybernetics, Atlanta, GA
+PY  - 1986
+SP  - 55
+EP  - 60
+PB  - IEEE
+AN  - P-eff3b292-9f60-55e6-9325-0c56eedb3a34
 ER  - 
 
 TY  - CPAPER
@@ -16967,6 +18107,22 @@ PB  - Naval Research Laboratory
 AN  - P-62602e7b-e15c-5913-b591-239a944b16c3
 ER  - 
 
+TY  - CPAPER
+ID  - Grefenstette1992Approach
+AU  - Grefenstette, John J.
+AU  - Ramsey, Connie Loggia
+TI  - An Approach to Anytime Learning
+T2  - Machine Learning Proceedings 1992
+PY  - 1992
+SP  - 189
+EP  - 195
+PB  - Elsevier
+SN  - 9781558602472
+DO  - 10.1016/b978-1-55860-247-2.50029-2
+UR  - https://doi.org/10.1016/b978-1-55860-247-2.50029-2
+AN  - P-1b05a5b4-a358-5dff-abed-9aa54dd12c5c
+ER  - 
+
 TY  - CHAP
 ID  - Grefenstette1992Learning
 AU  - Grefenstette, John J.
@@ -17012,6 +18168,24 @@ M1  - AAAI Technical Report WS-93-06
 PB  - AAAI Press
 UR  - https://cdn.aaai.org/Workshops/1993/WS-93-06/WS93-06-013.pdf
 AN  - P-0240d57c-f721-58a0-9d76-08886f6fdd39
+ER  - 
+
+TY  - CHAP
+ID  - Grefenstette1993Competition
+AU  - Grefenstette, John J.
+AU  - Jong, Kenneth Alan De
+AU  - Spears, William M.
+TI  - Competition-Based Learning
+T2  - Foundations of Knowledge Acquisition: Machine Learning
+T3  - The Springer International Series in Engineering and Computer Science
+PY  - 1993
+SP  - 203
+EP  - 225
+PB  - Kluwer Academic Publishers
+SN  - 9780792392781
+DO  - 10.1007/978-0-585-27366-2_6
+UR  - https://doi.org/10.1007/978-0-585-27366-2_6
+AN  - P-e4e5c72b-9578-5011-984e-e275550eeced
 ER  - 
 
 TY  - CPAPER
@@ -17143,6 +18317,23 @@ UR  - https://doi.org/10.1109/fuzzy.2004.1375388
 AN  - P-5a027584-2078-5f8d-b221-d5179c77a70c
 ER  - 
 
+TY  - JOUR
+ID  - Guan2004Class
+AU  - Guan, Sheng-Uei
+AU  - Zhu, Fangming
+TI  - Class Decomposition for GA-Based Classifier Agents—A Pitt Approach
+T2  - IEEE Transactions on Systems, Man and Cybernetics, Part B (Cybernetics)
+PY  - 2004
+VL  - 34
+IS  - 1
+SP  - 381
+EP  - 392
+SN  - 1083-4419
+DO  - 10.1109/tsmcb.2003.817030
+UR  - https://doi.org/10.1109/tsmcb.2003.817030
+AN  - P-2ccfbf53-1e3d-5b1f-8ae1-759206f4c267
+ER  - 
+
 TY  - CPAPER
 ID  - Guessoum2004XCS
 AU  - Guessoum, Zahia
@@ -17263,6 +18454,22 @@ EP  - 174
 PB  - IOS Press
 UR  - https://www.academia.edu/download/84056895/2000_CIA00EmbeddedAgentArchitecture.pdf
 AN  - P-f3349ebc-fbec-5cd4-88d7-7d99afd551ff
+ER  - 
+
+TY  - CHAP
+ID  - Hajela2009Classifier
+AU  - Hajela, P.
+TI  - Classifier Systems, Cellular Automata and Computational Intelligence: Applications in Multidisciplinary Synthesis
+T2  - Computational Mechanics for the Twenty-First Century
+PY  - 2009
+SP  - 451
+EP  - 477
+PB  - Saxe-Coburg Publications
+SN  - 187467213X
+SN  - 1759-3158
+DO  - 10.4203/csets.3.22
+UR  - https://doi.org/10.4203/csets.3.22
+AN  - P-4f4fd8e0-d202-5749-acad-ddd9c0298eb0
 ER  - 
 
 TY  - JOUR
@@ -17570,6 +18777,21 @@ EP  - 216
 AN  - P-ef781817-e967-5140-8e1b-b5b0804ce838
 ER  - 
 
+TY  - JOUR
+ID  - Han2001Genetic
+AU  - Han, Myung-Mook
+AU  - Lee, Yill-byung
+TI  - Genetic Algorithm Application to Machine Learning
+T2  - Journal of Korean Institute of Intelligent Systems
+PY  - 2001
+VL  - 11
+IS  - 7
+SP  - 633
+EP  - 640
+UR  - https://www.koreascience.or.kr/article/ArticleFullRecord.jsp?cn=PJJNBT_2001_v11n7_633
+AN  - P-eb48a6c6-fd56-5ef5-9b47-ddf7c41fc720
+ER  - 
+
 TY  - CPAPER
 ID  - Handa2000Coevolutionary
 AU  - Handa, Hisashi
@@ -17623,6 +18845,17 @@ SN  - 9783642289002
 DO  - 10.1007/978-3-642-28900-2_14
 UR  - https://doi.org/10.1007/978-3-642-28900-2_14
 AN  - P-a371cbfb-b483-5d48-99a5-eb601f9f52c6
+ER  - 
+
+TY  - THES
+ID  - Hanley2017New
+AU  - Hanley, John
+TI  - A New Evolutionary Algorithm For Mining Noisy, Epistatic, Geospatial Survey Data Associated With Chagas Disease
+PY  - 2017
+M3  - PhD thesis
+PB  - University of Vermont
+UR  - https://scholarworks.uvm.edu/graddis/727
+AN  - P-171057af-aa5f-568b-9cc3-bcbae387bb8a
 ER  - 
 
 TY  - JOUR
@@ -18133,6 +19366,24 @@ UR  - https://doi.org/10.5220/0003750503620365
 AN  - P-5549aad7-d2ee-51f5-ad8b-52b29dfe003f
 ER  - 
 
+TY  - JOUR
+ID  - Hedjazi2013Multi
+AU  - Hedjazi, Badiâa
+AU  - Ahmed-Nacer, Mohamed
+AU  - Aknine, Samir
+AU  - Benatchba, Karima
+TI  - Multi-agent financial market simulation: evolutionist approach
+T2  - International Journal of Simulation and Process Modelling
+PY  - 2013
+VL  - 8
+IS  - 2/3
+SP  - 185
+SN  - 1740-2123
+DO  - 10.1504/ijspm.2013.057538
+UR  - https://doi.org/10.1504/ijspm.2013.057538
+AN  - P-2f021e61-e5f0-57b9-9bfc-7e4b8c1cd21c
+ER  - 
+
 TY  - CPAPER
 ID  - Heguy2004Generic
 AU  - Heguy, Olivier
@@ -18569,6 +19820,17 @@ UR  - https://doi.org/10.1007/3-540-48104-4_7
 AN  - P-70c713be-1c8e-5b0c-9ab0-e492e1fc6284
 ER  - 
 
+TY  - THES
+ID  - Hercog2003Evolutionary
+AU  - Hercog, Luis Miramontes
+TI  - Evolutionary and conventional reinforcement learning in multi-agent systems for social simulation
+PY  - 2003
+M3  - PhD thesis
+PB  - South Bank University
+UR  - https://www.proquest.com/docview/301599611
+AN  - P-1f8bf431-4814-5f68-bed5-c7bb9d30943e
+ER  - 
+
 TY  - CPAPER
 ID  - Hercog2004Multi
 AU  - Hercog, Luis Miramontes
@@ -18747,6 +20009,64 @@ UR  - https://doi.org/10.1007/s12065-007-0001-5
 AN  - P-f2b21835-7c90-5116-86aa-cf7fa442631b
 ER  - 
 
+TY  - CHAP
+ID  - Herrera2009Fuzzy
+AU  - Herrera, Francisco
+AU  - Lozano, Manuel
+TI  - Fuzzy Evolutionary Algorithms and Genetic Fuzzy Systems: A Positive Collaboration between Evolutionary Algorithms and Fuzzy Systems
+T2  - Computational Intelligence: Collaboration, Fusion and Emergence
+T3  - Intelligent Systems Reference Library
+PY  - 2009
+VL  - 1
+SP  - 83
+EP  - 130
+PB  - Springer Berlin Heidelberg
+SN  - 9783642017988
+SN  - 9783642017995
+SN  - 1868-4394
+DO  - 10.1007/978-3-642-01799-5_4
+UR  - https://doi.org/10.1007/978-3-642-01799-5_4
+AN  - P-5fe10a50-7834-5bc6-bdb0-f380e6b2d011
+ER  - 
+
+TY  - JOUR
+ID  - Hewahi1996Bucket
+AU  - Hewahi, Nabil M.
+AU  - Bharadwaj, Kamal K.
+TI  - Bucket brigade algorithm for hierarchical censored production rule-based system
+T2  - International Journal of Intelligent Systems
+PY  - 1996
+VL  - 11
+IS  - 4
+SP  - 197
+EP  - 225
+PB  - Wiley
+SN  - 0884-8173
+DO  - 10.1002/(sici)1098-111x(199604)11:4<197::aid-int2>3.0.co;2-k
+UR  - https://doi.org/10.1002/(sici)1098-111x(199604)11:4%3C197::aid-int2%3E3.0.co;2-k
+AN  - P-84a3c050-a74e-5d88-9171-3b3b4eac863c
+ER  - 
+
+TY  - CPAPER
+ID  - Hewahi2002Credit
+AU  - Hewahi, Nabil M.
+AU  - Ahmad, H.
+TI  - Credit Apportionment Scheme for Rule-Based Systems: Implementation and Comparative Study
+T2  - Developments in Applied Artificial Intelligence
+T3  - Lecture Notes in Computer Science
+PY  - 2002
+VL  - 2358
+SP  - 435
+EP  - 449
+PB  - Springer Berlin Heidelberg
+SN  - 9783540437819
+SN  - 9783540480358
+SN  - 0302-9743
+DO  - 10.1007/3-540-48035-8_43
+UR  - https://doi.org/10.1007/3-540-48035-8_43
+AN  - P-a11f9787-953a-59cb-b311-fd4e0b7c4d48
+ER  - 
+
 TY  - CPAPER
 ID  - Hexmoor1997Fair
 AU  - Hexmoor, Henry
@@ -18757,6 +20077,16 @@ T2  - Robolearn-97, Flairs
 PY  - 1997
 UR  - https://www.academia.edu/download/32749170/hexmoor.pdf
 AN  - P-3067c180-896e-5d5a-8a93-4567058c288e
+ER  - 
+
+TY  - CPAPER
+ID  - Higa2004Multi
+AU  - Higa, Darold
+TI  - Multi-Agent Virtual Histories: Disaggregating International Relations Phenomena into Networks of Microinteractions
+T2  - International Studies Association Annual Meeting 2004
+PY  - 2004
+UR  - https://research.ebsco.com/plink/a06ce99d-4e3a-31f5-9b7f-e5a8cd14e6ce
+AN  - P-34cbf18f-b476-59f8-bae9-cc958a497fc9
 ER  - 
 
 TY  - CHAP
@@ -18790,6 +20120,42 @@ EP  - 235
 PB  - Lawrence Erlbaum Associates
 SN  - 0-8058-0159-6
 AN  - P-133a0d60-d3d2-5493-8ce8-fcbfa95b1841
+ER  - 
+
+TY  - CPAPER
+ID  - Hilliard1989Learning
+AU  - Hilliard, Michael R.
+AU  - Liepins, Gunar E.
+AU  - Rangarajan, Gita
+AU  - Palmer, Mark
+TI  - Learning decision rules for scheduling problems: a classifier hybrid approach
+T2  - Proceedings of the Sixth International Workshop on Machine Learning
+PY  - 1989
+SP  - 188
+EP  - 190
+PB  - Elsevier
+SN  - 9781558600362
+DO  - 10.1016/b978-1-55860-036-2.50053-9
+UR  - https://doi.org/10.1016/b978-1-55860-036-2.50053-9
+AN  - P-51781fa1-a23f-53f4-9fcf-f35a45ec6a30
+ER  - 
+
+TY  - CHAP
+ID  - Hilliard1990Discovering
+AU  - Hilliard, Michael R.
+AU  - Liepins, Gunar E.
+AU  - Palmer, Mark
+TI  - Discovering and Refining Algorithms Through Machine Learning
+T2  - Operations Research and Artificial Intelligence: The Integration of Problem-Solving Strategies
+PY  - 1990
+SP  - 59
+EP  - 78
+PB  - Springer Netherlands
+SN  - 9789401074889
+SN  - 9789400922037
+DO  - 10.1007/978-94-009-2203-7_4
+UR  - https://doi.org/10.1007/978-94-009-2203-7_4
+AN  - P-4b44346c-a00c-5e8a-8394-c2ed4fd5c020
 ER  - 
 
 TY  - CPAPER
@@ -18935,6 +20301,22 @@ SN  - 1932-0167
 DO  - 10.1007/978-1-4939-0375-7_4
 UR  - https://doi.org/10.1007/978-1-4939-0375-7_4
 AN  - P-e3b4f9a5-3fa2-5969-9383-994a3133ae00
+ER  - 
+
+TY  - CPAPER
+ID  - Hofferer1993GIRS
+AU  - Höfferer, Max
+TI  - GIRS: A genetic approach to Information Retrieval
+T2  - Artificial Neural Nets and Genetic Algorithms
+PY  - 1993
+SP  - 613
+EP  - 619
+PB  - Springer Vienna
+SN  - 9783211824597
+SN  - 9783709175330
+DO  - 10.1007/978-3-7091-7533-0_89
+UR  - https://doi.org/10.1007/978-3-7091-7533-0_89
+AN  - P-c0cbd721-788a-5032-a1e4-2fe7fdc02ef6
 ER  - 
 
 TY  - CHAP
@@ -19231,6 +20613,18 @@ SN  - 9780429492846
 DO  - 10.1201/9780429492846-7
 UR  - https://doi.org/10.1201/9780429492846-7
 AN  - P-a3e80384-3676-5720-8867-6c50e6f947e1
+ER  - 
+
+TY  - CHAP
+ID  - Holland1989Classifier
+AU  - Holland, John H.
+TI  - Using classifier systems to study adaptive nonlinear networks
+T2  - Lectures in the Sciences of Complexity
+PY  - 1989
+SP  - 463
+EP  - 499
+UR  - https://research.ebsco.com/plink/e1fc725e-7d4f-32b7-b635-792e8ea2845c
+AN  - P-ca9c2707-4d1e-5d19-beb6-13e2a8069fc6
 ER  - 
 
 TY  - JOUR
@@ -20020,6 +21414,43 @@ UR  - https://doi.org/10.1109/ssci50451.2021.9660180
 AN  - P-8ac81fcc-8579-5be6-8c93-1420adad575f
 ER  - 
 
+TY  - CPAPER
+ID  - Horiuchi1996PSP
+AU  - Horiuchi, Tadashi
+AU  - Fujino, Akinori
+AU  - Katai, Osamu
+AU  - Sawaragi, Tetsuo
+TI  - Q-PSP learning: an exploitation-oriented Q-learning algorithm and its applications
+T2  - Proceedings of IEEE International Conference on Evolutionary Computation
+PY  - 1996
+SP  - 76
+EP  - 81
+PB  - IEEE
+SN  - 0-7803-2902-3
+DO  - 10.1109/icec.1996.542337
+UR  - https://doi.org/10.1109/icec.1996.542337
+AN  - P-002ef698-03b5-5f7e-864c-4cbbe5922bee
+ER  - 
+
+TY  - CPAPER
+ID  - Horiuchi1997Fuzzy
+AU  - Horiuchi, Tadashi
+AU  - Fujino, Akinori
+AU  - Katai, Osamu
+AU  - Sawaragi, Tetsuo
+TI  - Fuzzy interpolation-based Q-learning with profit sharing plan scheme
+T2  - Proceedings of 6th International Fuzzy Systems Conference
+PY  - 1997
+VL  - 3
+SP  - 1707
+EP  - 1712
+PB  - IEEE
+SN  - 0-7803-3796-4
+DO  - 10.1109/fuzzy.1997.619797
+UR  - https://doi.org/10.1109/fuzzy.1997.619797
+AN  - P-1452a331-2817-55be-b3fc-4f7e66783c96
+ER  - 
+
 TY  - CHAP
 ID  - Horn1996Natural
 AU  - Horn, Jeffrey
@@ -20122,6 +21553,21 @@ SN  - 978-1-4503-1964-5
 DO  - 10.1145/2464576.2480795
 UR  - https://doi.org/10.1145/2464576.2480795
 AN  - P-c85b564e-a4fd-506f-be7e-9b8c4b0138cd
+ER  - 
+
+TY  - CPAPER
+ID  - Hoseini2019Brief
+AU  - Hoseini, S.
+AU  - Aghaei, M. A. Mehdi
+TI  - A Brief Introduction to GBML Systems and its Divisions Implementations
+T2  - 4th Conference on Contemporary Issues in Computer Information and Sciences (CICIS 2019)
+PY  - 2019
+VL  - 4
+IS  - 1
+SP  - 1
+EP  - 6
+UR  - https://cicis.khu.ac.ir/article-1-64-en.html
+AN  - P-8c08a5f4-354d-5b93-a738-57705b509905
 ER  - 
 
 TY  - CPAPER
@@ -20476,6 +21922,21 @@ EP  - 394
 AN  - P-62bfd47c-7e7d-551c-9d31-b0c2a4ea695d
 ER  - 
 
+TY  - CPAPER
+ID  - Huang1988Model
+AU  - Huang, Dijia
+TI  - A Model For The Credit-Apportionment Process in Rule-Based Systems
+T2  - Proceedings of the 1988 IEEE International Conference on Systems, Man, and Cybernetics
+PY  - 1988
+VL  - 2
+SP  - 824
+EP  - 827
+PB  - IEEE
+DO  - 10.1109/icsmc.1988.712818
+UR  - https://doi.org/10.1109/icsmc.1988.712818
+AN  - P-c7e6365a-57af-567b-96c5-91deefa38954
+ER  - 
+
 TY  - JOUR
 ID  - Huang1989Framework
 AU  - Huang, Dijia
@@ -20773,6 +22234,17 @@ UR  - https://doi.org/10.1162/artl.2006.12.3.353
 AN  - P-d8a9310f-d44a-5976-9d5a-7adcbaedde92
 ER  - 
 
+TY  - THES
+ID  - Hurst2003Learning
+AU  - Hurst, Jacob Machar
+TI  - Learning classifier systems in robotic environments
+PY  - 2003
+M3  - PhD thesis
+PB  - University of the West of England, Bristol
+UR  - https://core.ac.uk/works/23477672
+AN  - P-cc421bc5-444b-5006-904a-38ebd956b8a7
+ER  - 
+
 TY  - CHAP
 ID  - Husbands2008Interview
 AU  - Husbands, Phil
@@ -20814,6 +22286,23 @@ SN  - 0094-243X
 DO  - 10.1063/1.3078140
 UR  - https://doi.org/10.1063/1.3078140
 AN  - P-932255a1-4a00-5c41-88a5-5ae7146f622d
+ER  - 
+
+TY  - JOUR
+ID  - Hwang2005Learning
+AU  - Hwang, Chel-Min
+AU  - Sim, Kwee-Bo
+TI  - Learning of Cooperative Behavior between Robots in Distributed Autonomous Robotic System
+T2  - International Journal of Fuzzy Logic and Intelligent Systems
+PY  - 2005
+VL  - 5
+IS  - 2
+SP  - 151
+EP  - 156
+SN  - 1598-2645
+DO  - 10.5391/ijfis.2005.5.2.151
+UR  - https://doi.org/10.5391/ijfis.2005.5.2.151
+AN  - P-36f31bb7-e326-5691-b5bd-af519fbe278e
 ER  - 
 
 TY  - CPAPER
@@ -20919,6 +22408,17 @@ SN  - 1062-922X
 DO  - 10.1109/icsmc.1999.825328
 UR  - https://doi.org/10.1109/icsmc.1999.825328
 AN  - P-02277815-f6b6-5d74-9ba7-52136762a825
+ER  - 
+
+TY  - CPAPER
+ID  - Inami2012Improvement
+AU  - Inami, Daisuke
+AU  - Sakaguchi, Yuuki
+AU  - Sato, Yuji
+TI  - Improvement of the Reinforcement Learning Efficiency Using Individually Reward Value Allotment of the Soccer Video Game Agent
+T2  - Proceedings of the Seventeenth International Symposium on Artificial Life and Robotics (AROB 17th 2012)
+PY  - 2012
+AN  - P-a9e69191-1736-52c7-b9c8-a4895e97857f
 ER  - 
 
 TY  - JOUR
@@ -21076,6 +22576,33 @@ PB  - IEEE
 DO  - 10.1109/icsmc.2002.1175598
 UR  - https://doi.org/10.1109/icsmc.2002.1175598
 AN  - P-5ef9a4ab-5139-517d-adc0-33a1b35c4ff4
+ER  - 
+
+TY  - CPAPER
+ID  - Inoue2003Rule
+AU  - Inoue, Hiroyuki
+AU  - Kamei, Katsuari
+TI  - A Rule Merging Method for Fuzzy Classifier Systems and Its Applications to Fuzzy Control Rules Acquisition
+T2  - Proceedings of the Korean Institute of Intelligent Systems Conference
+PY  - 2003
+SP  - 78
+EP  - 81
+PB  - Korean Institute of Intelligent Systems
+UR  - https://koreascience.kr/article/CFKO200311922202142.page
+AN  - P-d7525c71-f399-5a91-9074-bdd1227b1b1d
+ER  - 
+
+TY  - CPAPER
+ID  - Inoue2004Acquisition
+AU  - Inoue, Hiroyuki
+AU  - Kamei, Katsuari
+TI  - An Acquisition of Fuzzy Rules for Mobile Robot Using Fuzzy Classifier Systems
+T2  - Proceedings of the Joint 2nd International Conference on Soft Computing and Intelligent Systems and the 5th International Symposium on Advanced Intelligent Systems (SCIS & ISIS 2004)
+PY  - 2004
+SP  - THE-1-5
+PB  - Japan Society for Fuzzy Theory and Intelligent Informatics
+UR  - https://u-fukui.repo.nii.ac.jp/records/23475
+AN  - P-42e36be5-afce-54de-9105-63f7241b972c
 ER  - 
 
 TY  - CPAPER
@@ -21248,6 +22775,17 @@ SN  - 978-1-4503-0557-0
 DO  - 10.1145/2001576.2001749
 UR  - https://doi.org/10.1145/2001576.2001749
 AN  - P-038753e3-3abe-57c9-9ac2-61a9539065a1
+ER  - 
+
+TY  - THES
+ID  - Ioannides2013Investigating
+AU  - Ioannides, Charalambos
+TI  - Investigating the potential of machine learning techniques for feedback-based coverage-directed test generation in simulation-based digital design verification
+PY  - 2013
+M3  - PhD thesis
+PB  - University of Bristol
+UR  - https://research.ebsco.com/plink/6eef7cba-405d-385f-9838-fde606429250
+AN  - P-3b79dc09-ac70-5c8e-96ce-797b95479fb0
 ER  - 
 
 TY  - CPAPER
@@ -22020,6 +23558,23 @@ AN  - P-9327f562-f7e7-5abd-b8b2-8c08e80edf71
 ER  - 
 
 TY  - JOUR
+ID  - JahaniMoghaddam2025Survey
+AU  - Jahani Moghaddam, Mohammad
+TI  - A Survey on Genetic Fuzzy Systems
+T2  - Archives of Computational Methods in Engineering
+PY  - 2025
+VL  - 32
+IS  - 2
+SP  - 807
+EP  - 852
+PB  - Springer Science and Business Media LLC
+SN  - 1134-3060
+DO  - 10.1007/s11831-024-10157-9
+UR  - https://doi.org/10.1007/s11831-024-10157-9
+AN  - P-ab4dcdfd-4022-5b89-8491-3449a75c7469
+ER  - 
+
+TY  - JOUR
 ID  - Jaime2014Cognitive
 AU  - Jaime, Karina
 AU  - Torres, Gustavo
@@ -22054,6 +23609,17 @@ SN  - 978-1-5090-6018-4
 DO  - 10.1109/cec.2018.8477644
 UR  - https://doi.org/10.1109/cec.2018.8477644
 AN  - P-ddb99e5e-cec4-5972-aba3-1ef0bc2e780f
+ER  - 
+
+TY  - CPAPER
+ID  - Jakiela1994Evolutionary
+AU  - Jakiela, Mark
+TI  - Evolutionary and biological metaphors for engineering design
+T2  - Mathematical Programming: State of the Art 1994 (15th International Symposium on Mathematical Programming)
+PY  - 1994
+M1  - CONF-9408161-
+UR  - https://www.osti.gov/biblio/36160
+AN  - P-69c6c68b-a846-5e7a-b7f6-5801abae9b0d
 ER  - 
 
 TY  - THES
@@ -22152,6 +23718,40 @@ AN  - P-a3a04fd3-6c3c-581a-a83e-cbaefe54100a
 ER  - 
 
 TY  - CPAPER
+ID  - Johnson1991Genetics
+AU  - Johnson, C.M.
+AU  - Feyock, Stefan
+TI  - A genetics-based technique for the automated acquisition of expert system rule bases
+T2  - [1991] Proceedings of the IEEE/ACM International Conference on Developing and Managing Expert System Programs
+PY  - 1991
+SP  - 78
+EP  - 82
+PB  - IEEE Comput. Soc. Press
+DO  - 10.1109/dmesp.1991.171705
+UR  - https://doi.org/10.1109/dmesp.1991.171705
+AN  - P-b6562a0e-e9a2-55d7-a0b9-9c13cca7bf82
+ER  - 
+
+TY  - CPAPER
+ID  - Jong1996Evolving
+AU  - Jong, Kenneth Alan De
+TI  - On evolving intelligence
+T2  - Foundations of Intelligent Systems
+T3  - Lecture Notes in Computer Science
+PY  - 1996
+VL  - 1079
+SP  - 149
+EP  - 157
+PB  - Springer Berlin Heidelberg
+SN  - 9783540612865
+SN  - 9783540684404
+SN  - 0302-9743
+DO  - 10.1007/3-540-61286-6_140
+UR  - https://doi.org/10.1007/3-540-61286-6_140
+AN  - P-97617b9a-cf82-559c-9516-8ab5205a1092
+ER  - 
+
+TY  - CPAPER
 ID  - Jordan2020Decision
 AU  - Jordan, Tobias
 AU  - De Wilde, Philippe
@@ -22191,6 +23791,24 @@ PB  - University of Kent
 DO  - 10.22024/unikent/01.02.97080
 UR  - https://doi.org/10.22024/unikent/01.02.97080
 AN  - P-030acb9b-20f6-50d0-85c4-281d2a064cf6
+ER  - 
+
+TY  - CPAPER
+ID  - Joshi2019Optimizing
+AU  - Joshi, Ravindra V
+AU  - Chandrashekhar, N.
+TI  - Optimizing Probability of Intercept Using XCS Algorithm
+T2  - Innovations in Bio-Inspired Computing and Applications
+PY  - 2019
+SP  - 330
+EP  - 338
+PB  - Springer International Publishing
+SN  - 9783030166809
+SN  - 9783030166816
+SN  - 2194-5357
+DO  - 10.1007/978-3-030-16681-6_33
+UR  - https://doi.org/10.1007/978-3-030-16681-6_33
+AN  - P-72aa64d6-15b9-5061-adab-e8837793462e
 ER  - 
 
 TY  - JOUR
@@ -22282,6 +23900,26 @@ UR  - https://doi.org/10.1145/2001576.2001817
 AN  - P-858b2caa-98e6-5808-b670-2971fe1c1864
 ER  - 
 
+TY  - CPAPER
+ID  - Junges2010Evaluation
+AU  - Junges, Robert
+AU  - Klügl, Franziska
+TI  - Evaluation of Techniques for a Learning-Driven Modeling Methodology in Multiagent Simulation
+T2  - Multiagent System Technologies
+T3  - Lecture Notes in Computer Science
+PY  - 2010
+VL  - 6251
+SP  - 185
+EP  - 196
+PB  - Springer Berlin Heidelberg
+SN  - 9783642161773
+SN  - 9783642161780
+SN  - 0302-9743
+DO  - 10.1007/978-3-642-16178-0_18
+UR  - https://doi.org/10.1007/978-3-642-16178-0_18
+AN  - P-d761c631-ee10-505e-bb1e-d33562000303
+ER  - 
+
 TY  - JOUR
 ID  - Junges2012Generating
 AU  - Junges, Robert
@@ -22298,6 +23936,44 @@ SN  - 0950-5849
 DO  - 10.1016/j.infsof.2011.12.002
 UR  - https://doi.org/10.1016/j.infsof.2011.12.002
 AN  - P-7758be5e-dafc-5c70-b640-066a6235c0da
+ER  - 
+
+TY  - CPAPER
+ID  - Kanoh2001Learning
+AU  - Kanoh, Hideaki
+AU  - Hosokawa, Akihiro
+TI  - Learning of biological behaviour by classifier
+T2  - Proceedings of the International Workshop on Intelligent Data Acquisition and Advanced Computing Systems: Technology and Applications. IDAACS'2001
+PY  - 2001
+SP  - 228
+EP  - 233
+PB  - IEEE
+SN  - 0-7803-7164-X
+DO  - 10.1109/idaacs.2001.942019
+UR  - https://doi.org/10.1109/idaacs.2001.942019
+AN  - P-372795a2-78ac-5396-b17b-702438926d71
+ER  - 
+
+TY  - CPAPER
+ID  - Kapanoglu2004Genetics
+AU  - Kapanoğlu, Muzaffer
+AU  - Alikalfa, Mete
+TI  - Genetics-based machine learning in job shop scheduling
+T2  - 4th International Symposium on Intelligent Manufacturing Systems (IMS 2004)
+PY  - 2004
+UR  - https://avesis.ogu.edu.tr/publication/details/0ec0fa70-4485-49a4-8fc5-b5e0349650a7/oai
+AN  - P-97672a8a-2e8a-5d61-9092-0d7a445abddb
+ER  - 
+
+TY  - CPAPER
+ID  - Kapanoglu2005Interval
+AU  - Kapanoğlu, Muzaffer
+AU  - Alikalfa, Mete
+TI  - Interval-based Scheduling Policies in Dynamic Job Shops using Genetics-based Machine Learning
+T2  - Proceedings of the 10th Annual International Conference on Industrial Engineering
+PY  - 2005
+UR  - https://avesis.ogu.edu.tr/publication/details/3cbc826d-0e93-44b9-a73a-01d23e349cd1/oai
+AN  - P-ea7f944f-347e-5dcb-b5f4-b6a8fe05e775
 ER  - 
 
 TY  - CPAPER
@@ -22752,6 +24428,37 @@ UR  - https://doi.org/10.1049/cp:19951067
 AN  - P-607ab026-3abf-553d-b5ce-5128f6861174
 ER  - 
 
+TY  - CPAPER
+ID  - Kelly2006Cellular
+AU  - Kelly, Ciarán
+AU  - Decraene, James
+AU  - Mitchell, George G.
+AU  - McMullin, Barry
+AU  - O’Brien, Darragh
+TI  - Cellular computation using classifier systems
+T2  - Proceedings of the First International Workshop on Systems Biology
+PY  - 2006
+SP  - 47
+UR  - https://doras.dcu.ie/4606/
+AN  - P-1c5cd901-5efd-54b7-b07c-342762973d04
+ER  - 
+
+TY  - CPAPER
+ID  - Kelly2008Enrichment
+AU  - Kelly, Ciarán
+AU  - McMullin, Barry
+AU  - O’Brien, Darragh
+TI  - Enrichment of Interaction Rules in a String-Based Artificial Chemistry
+T2  - Artificial Life XI: Proceedings of the Eleventh International Conference on the Simulation and Synthesis of Living Systems
+PY  - 2008
+SP  - 313
+EP  - 320
+PB  - MIT Press
+SN  - 978-0-262-75017-2
+UR  - https://mitp-web2.mit.edu/sites/default/files/titles/alife/0262287196chap41.pdf
+AN  - P-5fc9259a-1076-5d05-a191-69e3d7cee7fb
+ER  - 
+
 TY  - CHAP
 ID  - Kharbat2008Knowledge
 AU  - Kharbat, Faten
@@ -22912,6 +24619,34 @@ SN  - 1683-3198
 AN  - P-5084ce71-8a57-5b0c-b3c4-2ce01b092e14
 ER  - 
 
+TY  - JOUR
+ID  - Khoo1997Prototype
+AU  - Khoo, L.P.
+AU  - Teo, M.Y.
+TI  - A prototype fuzzy-based classifier system for trajectory planning
+T2  - Journal of Network and Computer Applications
+PY  - 1997
+VL  - 20
+IS  - 2
+SP  - 191
+EP  - 202
+SN  - 1084-8045
+DO  - 10.1006/jnca.1997.0046
+UR  - https://doi.org/10.1006/jnca.1997.0046
+AN  - P-a95875bb-2dcf-50bf-a47a-7628cab871d8
+ER  - 
+
+TY  - THES
+ID  - Khoui1995Investigations
+AU  - Khoui, Hooman
+TI  - Investigations into distributed artificial intelligence techniques for design with applications to instruments
+PY  - 1995
+M3  - PhD thesis
+PB  - City University London
+UR  - https://openaccess.city.ac.uk/id/eprint/29472/
+AN  - P-c3815dd5-dd06-54c5-85aa-003d60041294
+ER  - 
+
 TY  - CPAPER
 ID  - Kiernan1991Developing
 AU  - Kiernan, L
@@ -23009,6 +24744,17 @@ UR  - https://doi.org/10.3233/kes-2011-0235
 AN  - P-9f2d30db-293d-5b9f-aa34-58f21176c776
 ER  - 
 
+TY  - THES
+ID  - Kim2001Decentralized
+AU  - Kim, Byong Sun
+TI  - Decentralized computing and machine learning applications in multidisciplinary analysis
+PY  - 2001
+M3  - PhD thesis
+PB  - Rensselaer Polytechnic Institute
+UR  - https://www.proquest.com/docview/304725585
+AN  - P-6194c275-b02b-56d0-91b5-a026ef8b6309
+ER  - 
+
 TY  - CPAPER
 ID  - Kim1994Handwritten
 AU  - Kim, Dai‐Jin
@@ -23053,6 +24799,27 @@ SN  - 0925-2312
 DO  - 10.1016/j.neucom.2018.05.137
 UR  - https://doi.org/10.1016/j.neucom.2018.05.137
 AN  - P-d6bb5a68-6fb3-5c0a-bc5b-84eee510caca
+ER  - 
+
+TY  - JOUR
+ID  - Kim2013Learning
+AU  - Kim, Jung-Hyun
+AU  - Baik, Sung Wook
+AU  - Hong, Chuleui
+AU  - Lee, Hanku
+AU  - Han, Changhee
+AU  - Kim, Won-Il
+TI  - e-Learning System That Provides Personalized Adaptive Contents in Real-Time
+T2  - Advanced Science Letters
+PY  - 2013
+VL  - 19
+IS  - 9
+SP  - 2581
+EP  - 2584
+SN  - 1936-6612
+DO  - 10.1166/asl.2013.5009
+UR  - https://doi.org/10.1166/asl.2013.5009
+AN  - P-a3c7fada-3292-58c7-8d50-9cf5a86d8c9e
 ER  - 
 
 TY  - JOUR
@@ -23107,25 +24874,6 @@ UR  - https://doi.org/10.1007/978-94-011-1016-7_1
 AN  - P-5db743e6-a2ba-596c-a5f5-74e798181821
 ER  - 
 
-TY  - CHAP
-ID  - Kim1995Multi
-AU  - Kim, Yeong-Joon
-AU  - Eick, Christoph F.
-A2  - McDonnell, John R.
-A2  - Reynolds, Robert G.
-A2  - Fogel, David B.
-TI  - Multi-rule-set Decision-making Schemes for a Genetic Algorithm Learning Environment for Classification Tasks
-T2  - Evolutionary Programming IV. Proceedings of the Fourth Annual Conference on Evolutionary Programming (EP 1995)
-PY  - 1995
-SP  - 773
-EP  - 788
-PB  - MIT Press
-SN  - 9780262290920
-DO  - 10.7551/mitpress/2887.003.0064
-UR  - https://doi.org/10.7551/mitpress/2887.003.0064
-AN  - P-19b18b2b-1382-5ec5-84d7-f1c25ecb4c2a
-ER  - 
-
 TY  - CPAPER
 ID  - Kimiaghalam2003Statechart
 AU  - Kimiaghalam, Bahram
@@ -23168,6 +24916,23 @@ SN  - 9780387342948
 DO  - 10.1007/0-387-34296-6_13
 UR  - https://doi.org/10.1007/0-387-34296-6_13
 AN  - P-1d038a19-7e65-530c-96c9-1fde7f1ed5d5
+ER  - 
+
+TY  - JOUR
+ID  - Kirman2001Evolving
+AU  - Kirman, Alan P
+AU  - Vriend, Nicolaas J.
+TI  - Evolving market structure: An ACE model of price dispersion and loyalty
+T2  - Journal of Economic Dynamics and Control
+PY  - 2001
+VL  - 25
+IS  - 3-4
+SP  - 459
+EP  - 502
+SN  - 0165-1889
+DO  - 10.1016/s0165-1889(00)00033-6
+UR  - https://doi.org/10.1016/s0165-1889(00)00033-6
+AN  - P-7fe4b874-2f6e-5a3a-8e7a-92e32211bfc1
 ER  - 
 
 TY  - CPAPER
@@ -23413,6 +25178,18 @@ SN  - 978-1-4673-1508-1
 DO  - 10.1109/cec.2012.6256569
 UR  - https://doi.org/10.1109/cec.2012.6256569
 AN  - P-6fa41817-64ae-5f8b-a48c-eb12b61c3cda
+ER  - 
+
+TY  - THES
+ID  - Knittel2013Abstract
+AU  - Knittel, Anthony
+TI  - Abstract representations in deep networks, capturing rapid and top-down cognitive processes in artificial learning
+PY  - 2013
+M3  - PhD thesis
+PB  - UNSW Sydney
+DO  - 10.26190/unsworks/16871
+UR  - https://doi.org/10.26190/unsworks/16871
+AN  - P-0fd37757-6205-5b6d-96d3-791e0cd199b7
 ER  - 
 
 TY  - CPAPER
@@ -24508,6 +26285,22 @@ AN  - P-2da90b85-2f8f-5db7-8719-efda3d86bf2e
 ER  - 
 
 TY  - CPAPER
+ID  - Kubota2005Coevolutionary
+AU  - Kubota, Naoyuki
+AU  - Umeda, Tomoaki
+TI  - Coevolutionary Algorithm for Behavior Acquisition of Soccer Robots
+T2  - Proceedings of the 3rd International Symposium on Autonomous Minirobots for Research and Edutainment (AMiRE 2005)
+PY  - 2005
+SP  - 154
+EP  - 159
+PB  - Springer-Verlag
+SN  - 3540284966
+DO  - 10.1007/3-540-29344-2_23
+UR  - https://doi.org/10.1007/3-540-29344-2_23
+AN  - P-2aa3bd40-ba18-56e3-ba84-fd0ca9c2843e
+ER  - 
+
+TY  - CPAPER
 ID  - Kukenys2011Confusion
 AU  - Kukenys, Ignas
 AU  - Browne, William Neil Longbourne
@@ -24619,6 +26412,23 @@ UR  - https://www.researchgate.net/profile/Yanmin-Yuan/publication/322243688_Pro
 AN  - P-6feec7e1-0580-53be-86b4-b246a8f9e0c4
 ER  - 
 
+TY  - CPAPER
+ID  - Kumar2012Selection
+AU  - Kumar, Pardeep
+AU  - Nitin, Nitin
+AU  - Chauhan, Durg Singh
+AU  - Sehgal, Vivek Kumar
+TI  - Selection of evolutionary approach based hybrid data mining algorithms for decision support systems and business intelligence
+T2  - Proceedings of the International Conference on Advances in Computing, Communications and Informatics
+PY  - 2012
+SP  - 1041
+EP  - 1046
+PB  - ACM
+DO  - 10.1145/2345396.2345563
+UR  - https://doi.org/10.1145/2345396.2345563
+AN  - P-766708eb-23cc-5704-b8ed-2368b0130183
+ER  - 
+
 TY  - JOUR
 ID  - Kumar2026Rule
 AU  - Kumar, T. S. Sanal
@@ -24725,6 +26535,19 @@ AN  - P-35b597ee-5e8a-5ced-ab1c-d20ead8c92f6
 ER  - 
 
 TY  - CPAPER
+ID  - Kuroyama1998Classifier
+AU  - Kuroyama, Kazuhiro
+AU  - Svinin, Mikhail M.
+AU  - Ueda, Kanji
+TI  - A classifier system for reinforcement learning control of autonomous robots
+T2  - Intelligent Autonomous Systems 5 (IAS-5)
+PY  - 1998
+PB  - IOS Press
+UR  - https://books.google.com/books?hl=en&id=v0MzaDRFnzUC&pg=PA304
+AN  - P-bc06ebe8-4eee-5cf1-85fb-e2952fc3d912
+ER  - 
+
+TY  - CPAPER
 ID  - Kushchu2003Learning
 AU  - Kushchu, Ibrahim
 TI  - Learning, evolution and generalisation
@@ -24753,6 +26576,39 @@ PB  - IEEE
 DO  - 10.1109/icicic.2007.6
 UR  - https://doi.org/10.1109/icicic.2007.6
 AN  - P-11a93e64-8a0c-50db-ac91-2aa82777c854
+ER  - 
+
+TY  - JOUR
+ID  - Kushida2008Coevolutionary
+AU  - Kushida, Jun-ichi
+AU  - Nakaoka, Iori
+AU  - Kamei, Katsuari
+AU  - Taniguchi, Noriyuki
+AU  - Hoshino, Yukinobu
+TI  - A coevolutionary system for strategy development in poker games
+T2  - International Journal of Innovative Computing, Information and Control
+PY  - 2008
+VL  - 4
+IS  - 12
+SP  - 3259
+EP  - 3272
+AN  - P-8c4bfdb3-52c3-5648-b1ed-181f77dcb222
+ER  - 
+
+TY  - JOUR
+ID  - Kushida2009Application
+AU  - Kushida, Jun-ichi
+AU  - Nakaoka, Iori
+AU  - Kamei, Katsuari
+AU  - Hoshino, Yukinobu
+TI  - Application of co-evolutionary system for strategy developments of teams in the same generation to team match-up games
+T2  - International Journal of Innovative Computing, Information and Control
+PY  - 2009
+VL  - 5
+IS  - 11A
+SP  - 3667
+EP  - 3676
+AN  - P-23d2f783-0467-5dcf-bb50-7ee546ec87b7
 ER  - 
 
 TY  - CPAPER
@@ -24930,6 +26786,17 @@ AN  - P-0d8ca67b-5188-519f-819d-bb6d0b25dca8
 ER  - 
 
 TY  - CPAPER
+ID  - Landau2004Michigan
+AU  - Landau, Samuel
+AU  - Sigaud, Olivier
+TI  - A Michigan style architecture for learning finite state controllers: a first step
+T2  - 7th International Workshop on Learning Classifier Systems (IWLCS 2004)
+PY  - 2004
+UR  - https://hal.science/hal-01498518
+AN  - P-8057310c-80a7-5315-bd33-47e6dff3ccea
+ER  - 
+
+TY  - CPAPER
 ID  - Landau2005ATNoSFERES
 AU  - Landau, Samuel
 AU  - Sigaud, Olivier
@@ -25062,6 +26929,20 @@ SN  - 2161-4393
 DO  - 10.1109/ijcnn.2013.6706990
 UR  - https://doi.org/10.1109/ijcnn.2013.6706990
 AN  - P-f38c0beb-0f87-5034-be23-1802c59893b4
+ER  - 
+
+TY  - CPAPER
+ID  - Langham2005Fuzzy
+AU  - Langham, Elise
+TI  - A Fuzzy Evolutionary System for Concept Formation and Adaptive Behaviour in Software Agents
+T2  - The 14th IEEE International Conference on Fuzzy Systems, 2005. FUZZ '05
+PY  - 2005
+SP  - 631
+EP  - 635
+PB  - IEEE
+DO  - 10.1109/fuzzy.2005.1452467
+UR  - https://doi.org/10.1109/fuzzy.2005.1452467
+AN  - P-be120de1-bd11-556f-a875-1b236f94b61c
 ER  - 
 
 TY  - CPAPER
@@ -25619,6 +27500,25 @@ AN  - P-0168e15e-bbd9-5534-9ecd-a9a12db1d5b8
 ER  - 
 
 TY  - CPAPER
+ID  - Lanzi2005XCSc
+AU  - Lanzi, Pier Luca
+AU  - Loiacono, Daniele
+AU  - Wilson, Stewart W.
+AU  - Goldberg, David E.
+TI  - XCS with Computed Prediction in Continuous Multistep Environments
+T2  - 2005 IEEE Congress on Evolutionary Computation
+PY  - 2005
+VL  - 3
+SP  - 2032
+EP  - 2039
+PB  - IEEE
+SN  - 0-7803-9363-5
+DO  - 10.1109/cec.2005.1554945
+UR  - https://doi.org/10.1109/cec.2005.1554945
+AN  - P-a7650493-aec3-5421-809f-c6e597834afb
+ER  - 
+
+TY  - CPAPER
 ID  - Lanzi2005XCSb
 AU  - Lanzi, Pier Luca
 AU  - Loiacono, Daniele
@@ -26166,6 +28066,25 @@ AN  - P-e18cc831-338d-51db-bcb5-689912d0ac08
 ER  - 
 
 TY  - JOUR
+ID  - Lazzarini2016Functional
+AU  - Lazzarini, Nicola
+AU  - Widera, Paweł
+AU  - Williamson, Stuart Charles
+AU  - Heer, Rakesh
+AU  - Krasnogor, Natalio
+AU  - Bacardit, Jaume
+TI  - Functional networks inference from rule-based machine learning models
+T2  - BioData Mining
+PY  - 2016
+VL  - 9
+IS  - 1
+SN  - 1756-0381
+DO  - 10.1186/s13040-016-0106-4
+UR  - https://doi.org/10.1186/s13040-016-0106-4
+AN  - P-84ae30a9-8e65-53ad-8bd8-d50fb359652f
+ER  - 
+
+TY  - JOUR
 ID  - LeBaron1999Time
 AU  - LeBaron, Blake D.
 AU  - Arthur, W. Brian
@@ -26207,6 +28126,26 @@ SN  - 2194-5357
 DO  - 10.1007/978-3-319-67180-2_54
 UR  - https://doi.org/10.1007/978-3-319-67180-2_54
 AN  - P-e66117ba-42af-5ec0-8a00-f51f5ed707c3
+ER  - 
+
+TY  - CPAPER
+ID  - Lee2001Technological
+AU  - Lee, Hao
+AU  - Deguchi, Hiroshi
+TI  - Technological Innovation of High-tech Industry and patent policy -Agent based Simulation with Double Loop Learning-
+T2  - Intelligent Agents: Specification, Modeling, and Applications
+T3  - Lecture Notes in Computer Science
+PY  - 2001
+VL  - 2132
+SP  - 168
+EP  - 182
+PB  - Springer Berlin Heidelberg
+SN  - 9783540424345
+SN  - 9783540446378
+SN  - 0302-9743
+DO  - 10.1007/3-540-44637-0_12
+UR  - https://doi.org/10.1007/3-540-44637-0_12
+AN  - P-5cd32770-1d3b-59c0-959f-f2e5c9143e5b
 ER  - 
 
 TY  - JOUR
@@ -26297,6 +28236,25 @@ AN  - P-a6656d6f-3bdf-5a71-a902-dc8a0638a9c9
 ER  - 
 
 TY  - CPAPER
+ID  - Leitner2009Robot
+AU  - Leitner, Jürgen
+TI  - Robot Formations for Area Coverage
+T2  - Intelligent Robotics and Applications
+T3  - Lecture Notes in Computer Science
+PY  - 2009
+VL  - 5928
+SP  - 100
+EP  - 111
+PB  - Springer Berlin Heidelberg
+SN  - 9783642108167
+SN  - 9783642108174
+SN  - 0302-9743
+DO  - 10.1007/978-3-642-10817-4_10
+UR  - https://doi.org/10.1007/978-3-642-10817-4_10
+AN  - P-46c0f7cd-9b14-55da-ad4d-ad59bf9381a4
+ER  - 
+
+TY  - CPAPER
 ID  - Lemouzy2008Self
 AU  - Lemouzy, Sylvain
 AU  - Camps, Valérie
@@ -26310,6 +28268,17 @@ PB  - IEEE
 DO  - 10.1109/wiiat.2008.356
 UR  - https://doi.org/10.1109/wiiat.2008.356
 AN  - P-d9bba6ce-8dcb-5907-bad7-d3fbca9e4d2b
+ER  - 
+
+TY  - THES
+ID  - Lettau1994Essays
+AU  - Lettau, Martin
+TI  - Essays on adaptive learning in macroeconomics and finance
+PY  - 1994
+M3  - PhD thesis
+PB  - Princeton University
+UR  - https://www.proquest.com/docview/304117599
+AN  - P-1133257d-ef59-5892-8c6d-666235a092ac
 ER  - 
 
 TY  - RPRT
@@ -26828,6 +28797,32 @@ SN  - 978-1-60558-130-9
 DO  - 10.1145/1389095.1389162
 UR  - https://doi.org/10.1145/1389095.1389162
 AN  - P-4ecd7b35-d75b-5b84-8304-e042a8ac300f
+ER  - 
+
+TY  - CPAPER
+ID  - Liepins1986Representational
+AU  - Liepins, Gunar E.
+AU  - Hilliard, Michael R.
+TI  - Representational issues in machine learning
+T2  - International Symposium on Methodologies for Intelligent Systems, Knoxville, TN, 22 October 1986
+PY  - 1986
+M1  - CONF-861096-3
+UR  - https://www.osti.gov/biblio/7190157
+AN  - P-abd608ec-c3de-5baf-b58d-3c1726c29584
+ER  - 
+
+TY  - JOUR
+ID  - Liepins1988Comparison
+AU  - Liepins, Gunar E.
+TI  - A comparison of neural classifier system approaches to the multiplexer problem
+T2  - Neural Networks
+PY  - 1988
+VL  - 1
+SP  - 196
+SN  - 0893-6080
+DO  - 10.1016/0893-6080(88)90233-x
+UR  - https://doi.org/10.1016/0893-6080(88)90233-x
+AN  - P-d3dd4334-72bc-5ae6-9bcd-5d63b6c322f2
 ER  - 
 
 TY  - CPAPER
@@ -27900,6 +29895,19 @@ UR  - https://www.academia.edu/download/43114156/Evolving_neural_networks_for_cl
 AN  - P-9f2cfc9b-cdc9-50d4-a119-8f8d953bc72c
 ER  - 
 
+TY  - CPAPER
+ID  - Loiacono2006Improving
+AU  - Loiacono, Daniele
+AU  - Drugowitsch, Jan
+AU  - Barry, Alwyn M.
+AU  - Lanzi, Pier Luca
+TI  - Improving Classifier Error Estimate in XCSF
+T2  - International Workshop on Learning Classifier Systems (IWLCS)
+PY  - 2006
+UR  - https://www.drugowitschlab.org/assets/pdf/papers/iwlcs2006.pdf
+AN  - P-c423f742-98bd-5f56-b883-70d68961b540
+ER  - 
+
 TY  - RPRT
 ID  - Loiacono2007Playing
 AU  - Loiacono, Daniele
@@ -28114,6 +30122,23 @@ SN  - 0165-0114
 DO  - 10.1016/j.fss.2009.04.001
 UR  - https://doi.org/10.1016/j.fss.2009.04.001
 AN  - P-88e6b88f-c659-52b3-945f-81bd0fe289cd
+ER  - 
+
+TY  - CPAPER
+ID  - Luga1996Adaptive
+AU  - Luga, Hervé
+AU  - Destruel, Christophe
+AU  - Duthen, Yves
+AU  - Caubet, René
+TI  - Adaptive interaction in virtual worlds using evolutionary algorithms
+T2  - Proceedings 5th IEEE International Workshop on Robot and Human Communication. RO-MAN'96 TSUKUBA
+PY  - 1996
+SP  - 102
+EP  - 106
+PB  - IEEE
+DO  - 10.1109/roman.1996.568775
+UR  - https://doi.org/10.1109/roman.1996.568775
+AN  - P-00aca2f8-53cd-50e3-910e-95c03703d945
 ER  - 
 
 TY  - CPAPER
@@ -28444,6 +30469,23 @@ AN  - P-395725c0-69fc-58d5-acf8-8138f04f19e2
 ER  - 
 
 TY  - JOUR
+ID  - Marengo1996Speculation
+AU  - Marengo, Luigi
+AU  - Tordjman, Hélène
+TI  - Speculation, Heterogeneity and Learning: A Simulation Model of Exchange Rates Dynamics
+T2  - Kyklos
+PY  - 1996
+VL  - 49
+IS  - 3
+SP  - 407
+EP  - 438
+SN  - 0023-5962
+DO  - 10.1111/j.1467-6435.1996.tb01403.x
+UR  - https://doi.org/10.1111/j.1467-6435.1996.tb01403.x
+AN  - P-fb556b8b-70cf-5f9d-b05b-fde0a23279d4
+ER  - 
+
+TY  - JOUR
 ID  - Marimon1990Money
 AU  - Marimon, Ramon
 AU  - McGrattan, Ellen
@@ -28495,6 +30537,19 @@ PB  - IEEE
 DO  - 10.1109/biorob.2012.6290743
 UR  - https://doi.org/10.1109/biorob.2012.6290743
 AN  - P-a93a70a8-24d3-59a1-bb20-63670768b91e
+ER  - 
+
+TY  - CPAPER
+ID  - Marin2012Fast
+AU  - Marin, Didier
+AU  - Sigaud, Olivier
+TI  - Towards fast and adaptive optimal control policies for robots: A direct policy search approach
+T2  - Robotica 2012
+PY  - 2012
+SP  - 21
+EP  - 26
+UR  - https://hal.science/hal-00703755
+AN  - P-cb7921f9-3b9d-5668-bc80-8dca778d1fb6
 ER  - 
 
 TY  - CPAPER
@@ -28662,6 +30717,29 @@ EP  - 839
 PB  - European Space Agency (ESA)
 UR  - https://eprints.qut.edu.au/105827/
 AN  - P-e7023fac-01dc-5fa9-a5a4-99ca28fd4f24
+ER  - 
+
+TY  - CPAPER
+ID  - Martinez2003Improving
+AU  - Martínez, Ivette C.
+AU  - Castro, Miguel A.
+AU  - Castillo, Carlos D.
+A2  - Pires, Fernando Moura
+A2  - Abreu, Salvador
+TI  - Improving Self-Confidence: An Advise-Based Evolutionary Model
+T2  - Progress in Artificial Intelligence
+T3  - Lecture Notes in Computer Science
+PY  - 2003
+VL  - 2902
+SP  - 89
+EP  - 100
+PB  - Springer Berlin Heidelberg
+CY  - Berlin, Heidelberg
+SN  - 9783540205890
+SN  - 9783540245803
+DO  - 10.1007/978-3-540-24580-3_17
+UR  - https://doi.org/10.1007/978-3-540-24580-3_17
+AN  - P-21542a27-2905-59c7-ba0c-a45b9dd083e7
 ER  - 
 
 TY  - CHAP
@@ -28897,6 +30975,22 @@ M1  - AIM-1322
 PB  - Massachusetts Institute of Technology
 UR  - http://hdl.handle.net/1721.1/5978
 AN  - P-ded18a2b-3db1-5a33-995e-2570afb16dc9
+ER  - 
+
+TY  - CHAP
+ID  - Mathews1997Abstractness
+AU  - Mathews, Robert C.
+AU  - Roussel, Lewis G.
+TI  - Abstractness of implicit knowledge: A cognitive evolutionary perspective
+T2  - How Implicit Is Implicit Learning?
+PY  - 1997
+SP  - 13
+EP  - 47
+PB  - Oxford University Press
+SN  - 9780198523512
+DO  - 10.1093/acprof:oso/9780198523512.003.0002
+UR  - https://doi.org/10.1093/acprof:oso/9780198523512.003.0002
+AN  - P-9f9a404f-d181-5ab0-9382-550cac727883
 ER  - 
 
 TY  - CHAP
@@ -29139,6 +31233,21 @@ AN  - P-ae9324ad-c760-59b8-9a86-6fbdb5e253a5
 ER  - 
 
 TY  - CPAPER
+ID  - McAulay1991Improved
+AU  - McAulay, Alastair D.
+AU  - Oh, Jae C.
+TI  - Improved learning in genetic rule-based classifier systems
+T2  - Conference Proceedings 1991 IEEE International Conference on Systems, Man, and Cybernetics
+PY  - 1991
+SP  - 1393
+EP  - 1398
+PB  - IEEE
+DO  - 10.1109/icsmc.1991.169883
+UR  - https://doi.org/10.1109/icsmc.1991.169883
+AN  - P-d22ae9cd-9a95-5869-9374-4672d8fab8e8
+ER  - 
+
+TY  - CPAPER
 ID  - McAulay1991Inductive
 AU  - McAulay, Alastair D.
 AU  - Oh, Jae Chan
@@ -29358,6 +31467,19 @@ AN  - P-3ff5feb6-fa84-50ae-ab72-474948187826
 ER  - 
 
 TY  - CPAPER
+ID  - Mendes1994Genetic
+AU  - Mendes, Rui
+AU  - Neves, José
+TI  - Genetic Algorithms, Classifiers and Parallelism: An Object-Oriented Approach
+T2  - The Second World Congress on Expert Systems
+PY  - 1994
+SP  - 1199
+EP  - 1206
+UR  - https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=200902177662211841
+AN  - P-c41079bc-dd73-569e-9e5e-9d40b5575b83
+ER  - 
+
+TY  - CPAPER
 ID  - Menezes2014RCMDE
 AU  - Menezes, Rafael Abud
 AU  - Nievola, Julio Cesar
@@ -29424,6 +31546,20 @@ UR  - https://doi.org/10.2991/iske.2007.175
 AN  - P-910b602c-3bea-53c9-8b5b-3a6b94f6dd20
 ER  - 
 
+TY  - CPAPER
+ID  - Menolascina2005Compiler
+AU  - Menolascina, Jenny
+AU  - Aguilar, José
+AU  - Rivas, Francklin
+TI  - Compiler design for fuzzy classifier systems
+T2  - Proceedings of the 6th WSEAS International Conference on Fuzzy Systems
+PY  - 2005
+SP  - 23
+EP  - 28
+UR  - https://www.wseas.us/e-library/conferences/2005lisbon/papers/496-182.pdf
+AN  - P-3d5e6729-3c6d-5acb-9c9f-90b3d9a86483
+ER  - 
+
 TY  - CHAP
 ID  - Metivier2003Anticipatory
 AU  - Métivier, Marc
@@ -29476,6 +31612,23 @@ IS  - 3
 SP  - 9
 SN  - 1460-7425
 AN  - P-17c0bc08-f149-5689-bb9a-fe5b38df15c9
+ER  - 
+
+TY  - CPAPER
+ID  - Mikami1995Learning
+AU  - Mikami, Sadayoshi
+AU  - Wada, Mitsuo
+AU  - Fogarty, Terence C.
+TI  - Learning to achieve co-operation by temporal-spatial fitness sharing
+T2  - Proceedings of 1995 IEEE International Conference on Evolutionary Computation
+PY  - 1995
+VL  - 2
+SP  - 803
+EP  - 807
+PB  - IEEE
+DO  - 10.1109/icec.1995.487489
+UR  - https://doi.org/10.1109/icec.1995.487489
+AN  - P-7eb56d61-8104-5938-91c6-e9613b71a60c
 ER  - 
 
 TY  - JOUR
@@ -30016,6 +32169,26 @@ PB  - IEEE SMC Hiroshima Chapter
 AN  - P-ce9df276-0c35-5013-8eda-da179d627e6b
 ER  - 
 
+TY  - CHAP
+ID  - Moriwaki1998Genetic
+AU  - Moriwaki, Kousuke
+AU  - Inuzuka, Nobuhiro
+AU  - Yamada, Masashi
+AU  - Seki, Hirohisa
+AU  - Itoh, Hidenori
+TI  - A Genetic Method for Evolutionary Agents in a Competitive Environment
+T2  - Soft Computing in Engineering Design and Manufacturing
+PY  - 1998
+SP  - 153
+EP  - 162
+PB  - Springer London
+SN  - 9783540762140
+SN  - 9781447104278
+DO  - 10.1007/978-1-4471-0427-8_17
+UR  - https://doi.org/10.1007/978-1-4471-0427-8_17
+AN  - P-6a81e054-94b9-5c44-b718-3631720cd413
+ER  - 
+
 TY  - THES
 ID  - Morris2004Machine
 AU  - Morris, Elizabeth P.
@@ -30208,6 +32381,21 @@ SN  - 0302-9743
 DO  - 10.1007/3-540-44637-0_13
 UR  - https://doi.org/10.1007/3-540-44637-0_13
 AN  - P-4916c93d-6b19-55a8-8f09-27231c4b9c6f
+ER  - 
+
+TY  - CPAPER
+ID  - Murthy1994Probabilistic
+AU  - Murthy, Venu K.
+AU  - Krishnamurthy, E. V.
+TI  - Probabilistic concurrent programming using multiset transactions
+T2  - Proceedings of TENCON'94 - 1994 IEEE Region 10's 9th Annual International Conference on: 'Frontiers of Computer Technology'
+PY  - 1994
+SP  - 713
+EP  - 717
+PB  - IEEE
+DO  - 10.1109/tencon.1994.369141
+UR  - https://doi.org/10.1109/tencon.1994.369141
+AN  - P-86807f4c-fbf9-56b3-847b-4edd1098d4e1
 ER  - 
 
 TY  - GEN
@@ -30448,6 +32636,19 @@ AN  - P-222f4b48-d8fc-5687-bba1-e3089d71dc60
 ER  - 
 
 TY  - CPAPER
+ID  - Nagasaka2003Formal
+AU  - Nagasaka, Ichiro
+AU  - Kikuchi, Makoto
+AU  - Kitamura, Shinzo
+TI  - A Formal Analysis of Classifier System and Interface between Learning System and Environment
+T2  - IASTED International Multi-Conference on Applied Informatics (AI 2003)
+PY  - 2003
+SP  - 20
+EP  - 25
+AN  - P-8d8a27c9-70e1-5e5c-bbc2-6d469e6a6d4e
+ER  - 
+
+TY  - CPAPER
 ID  - Nagino2003Future
 AU  - Nagino, Norikatsu
 AU  - Yamada, Seiji
@@ -30644,6 +32845,23 @@ AN  - P-b835c993-5703-5600-85a0-ab0e45a6d5b1
 ER  - 
 
 TY  - CPAPER
+ID  - Nakano2009Application
+AU  - Nakano, Koichi
+AU  - Konishi, Masami
+AU  - Abe, Yoshihiro
+AU  - Ohe, Keita
+TI  - Application of classifier system to human support of hot strip mill operation
+T2  - 7th Asian Control Conference (ASCC 2009)
+PY  - 2009
+SP  - 561
+EP  - 566
+PB  - IEEE
+SN  - 978-1-4244-5440-2
+UR  - https://ieeexplore.ieee.org/document/5276299
+AN  - P-b43e22d1-ecc3-5dbb-a0c5-5749eb82156b
+ER  - 
+
+TY  - CPAPER
 ID  - Nakaoka1994Study
 AU  - Nakaoka, Ken
 AU  - Furuhashi, Takeshi
@@ -30658,6 +32876,24 @@ PB  - IEEE
 DO  - 10.1109/fuzzy.1994.343587
 UR  - https://doi.org/10.1109/fuzzy.1994.343587
 AN  - P-fcca4a86-ace1-5318-9aa1-0b255b75eeda
+ER  - 
+
+TY  - JOUR
+ID  - Nakaoka1996Finding
+AU  - Nakaoka, Ken
+AU  - Furuhashi, Takeshi
+AU  - Maeda, Hiroshi
+AU  - Uchikawa, Yoshiki
+TI  - Finding control knowledge for multiple mobile robots using fuzzy classifier systems
+T2  - Control and Cybernetics
+PY  - 1996
+VL  - 25
+IS  - 2
+SP  - 315
+EP  - 333
+SN  - 0324-8569
+UR  - https://zbmath.org/935143
+AN  - P-b2dbebd4-7dd2-5c09-93da-be382b9f06cf
 ER  - 
 
 TY  - CPAPER
@@ -31049,6 +33285,19 @@ UR  - https://doi.org/10.1145/3319619.3321942
 AN  - P-8b36d94a-1915-5294-b033-a00e289369ea
 ER  - 
 
+TY  - GEN
+ID  - Nakata2020Tutorial
+AU  - Nakata, Masaya
+AU  - Shirakawa, Shinichi
+AU  - Browne, Will N.
+TI  - Tutorial; Evolutionary Machine Learning
+T2  - IEEE
+PY  - 2020
+DO  - 10.17023/2n9q-5377
+UR  - https://doi.org/10.17023/2n9q-5377
+AN  - P-f8f10862-5072-5304-aba2-7ef33639ebbe
+ER  - 
+
 TY  - JOUR
 ID  - Nakata2021Learning
 AU  - Nakata, Masaya
@@ -31199,6 +33448,20 @@ SN  - 2313-626X
 DO  - 10.21833/ijaas.2025.08.001
 UR  - https://doi.org/10.21833/ijaas.2025.08.001
 AN  - P-cd2329b2-85a7-5545-b05f-33cf9bad8059
+ER  - 
+
+TY  - CPAPER
+ID  - Natowicz1991Learning
+AU  - Natowicz, René
+AU  - Venturini, Gilles
+TI  - Learning the behavior of a simulated moving robot using genetic algorithms
+T2  - Cognitiva 90: At the Crossroads of Artificial Intelligence, Cognitive Science, and Neuroscience
+PY  - 1991
+SP  - 645
+EP  - 654
+PB  - Elsevier
+SN  - 0-444-89049-1
+AN  - P-b5ad3417-d55c-55b7-8251-6d70bea83451
 ER  - 
 
 TY  - CPAPER
@@ -31486,6 +33749,38 @@ AN  - P-91ea9a21-1bb3-5f4a-86ca-0a8c5d1dbd48
 ER  - 
 
 TY  - CPAPER
+ID  - Neves2002Learning
+AU  - Neves, Atila
+AU  - Brasão, Osvaldo
+AU  - Rosa, Agostinho C.
+TI  - Learning the risk board game with classifier systems
+T2  - Proceedings of the 2002 ACM Symposium on Applied Computing (SAC '02)
+PY  - 2002
+PB  - ACM Press
+DO  - 10.1145/508895.508904
+UR  - https://doi.org/10.1145/508895.508904
+AN  - P-401088a4-d044-59e0-9395-f3fad6b7c00d
+ER  - 
+
+TY  - JOUR
+ID  - Ng2009Machine
+AU  - Ng, S.C.
+AU  - Sulaiman, M. N.
+AU  - Selamat, Mohamad Hisyam
+TI  - Machine Learning Approach in Optimizing Negotiation Agents for E-Commerce
+T2  - Information Technology Journal
+PY  - 2009
+VL  - 8
+IS  - 6
+SP  - 801
+EP  - 810
+SN  - 1812-5638
+DO  - 10.3923/itj.2009.801.810
+UR  - https://doi.org/10.3923/itj.2009.801.810
+AN  - P-9f39d7c0-5206-5430-a250-c2f80f8984af
+ER  - 
+
+TY  - CPAPER
 ID  - Nguyen2008Effects
 AU  - Nguyen, Thach Huy
 AU  - Foitong, Sombut
@@ -31687,6 +33982,24 @@ AN  - P-4d885f99-70d2-5545-a032-bc762f1d91f6
 ER  - 
 
 TY  - CPAPER
+ID  - Niemiec2002Agent
+AU  - Niemiec, Arkadiusz
+AU  - Pająk, Robert
+AU  - Kisiel-Dorohinicki, Marek
+TI  - Agent-based Fuzzy Classifier System
+T2  - Intelligent Information Systems 2002
+PY  - 2002
+SP  - 67
+EP  - 76
+PB  - Physica-Verlag
+SN  - 9783790815092
+SN  - 9783790817775
+DO  - 10.1007/978-3-7908-1777-5_7
+UR  - https://doi.org/10.1007/978-3-7908-1777-5_7
+AN  - P-16ea4fee-5344-5d71-ab60-1e154828959e
+ER  - 
+
+TY  - CPAPER
 ID  - Nikanjam2006Anticipatory
 AU  - Nikanjam, Amin
 AU  - Rahmani, Adel T.
@@ -31716,6 +34029,17 @@ PB  - IEEE Computer Society Press
 DO  - 10.1109/tai.1994.346395
 UR  - https://doi.org/10.1109/tai.1994.346395
 AN  - P-7c44d23c-f098-5974-af55-f1a8bcb1e3d1
+ER  - 
+
+TY  - CPAPER
+ID  - Nishizaki2010Learning
+AU  - Nishizaki, Ichiro
+AU  - Hayashida, Tomohiro
+TI  - Learning and Behavioral Rule Extraction in Experimental Data of Market Entry Games
+T2  - SCIS & ISIS 2010
+PY  - 2010
+UR  - https://www.jstage.jst.go.jp/article/softscis/2010/0/2010_0_1044/_article/-char/ja/
+AN  - P-22586030-c9e4-5e37-8687-2e61a338a566
 ER  - 
 
 TY  - JOUR
@@ -31977,6 +34301,21 @@ AN  - P-043a98a4-4e31-5b78-ac97-3a4470883c23
 ER  - 
 
 TY  - CPAPER
+ID  - Oh2005Text
+AU  - Oh, Jae C.
+AU  - Blowers, Misty K.
+TI  - Text-independent open-set speaker identification for military missions using genetic rule-based system
+T2  - Proceedings of the 7th annual workshop on Genetic and evolutionary computation
+PY  - 2005
+SP  - 172
+EP  - 174
+PB  - ACM
+DO  - 10.1145/1102256.1102296
+UR  - https://doi.org/10.1145/1102256.1102296
+AN  - P-533188b7-dfa1-5af7-8983-0c4cdb60e808
+ER  - 
+
+TY  - CPAPER
 ID  - Oh2006Open
 AU  - Oh, Jae Chan
 AU  - Blowers, Misty K.
@@ -32025,6 +34364,29 @@ SN  - 978-1-4799-0452-5
 DO  - 10.1109/cec.2013.6557838
 UR  - https://doi.org/10.1109/cec.2013.6557838
 AN  - P-72c95089-63b6-57ca-b71d-a28532bc9cc7
+ER  - 
+
+TY  - CPAPER
+ID  - Oliveira2016Optimization
+AU  - Oliveira, Pedro
+AU  - Portela, Filipe
+AU  - Santos, Manuel F.
+AU  - Machado, Jose
+AU  - Abelha, Antonio
+AU  - Silva, Alvaro
+AU  - Rua, Fernando
+TI  - Optimization Techniques to Detect Early Ventilation Extubation in Intensive Care Units
+T2  - New Advances in Information Systems and Technologies
+PY  - 2016
+SP  - 599
+EP  - 608
+PB  - Springer International Publishing
+SN  - 9783319313061
+SN  - 9783319313078
+SN  - 2194-5357
+DO  - 10.1007/978-3-319-31307-8_62
+UR  - https://doi.org/10.1007/978-3-319-31307-8_62
+AN  - P-7a31a5b7-ac47-57be-a315-a2948ccc9bb6
 ER  - 
 
 TY  - JOUR
@@ -32854,6 +35216,25 @@ UR  - https://doi.org/10.1145/2908812.2908910
 AN  - P-48dc84d8-51de-5ceb-9f49-4219102aacf7
 ER  - 
 
+TY  - CHAP
+ID  - Ouchiyama2007Evolutionary
+AU  - Ouchiyama, Hiroshi
+AU  - Huang, Runhe
+AU  - Ma, Jianhua
+TI  - An Evolutionary Rulebase Based Multi-agents System
+T2  - Emergent Intelligence of Networked Agents
+PY  - 2007
+SP  - 203
+EP  - 215
+PB  - Springer Berlin Heidelberg
+SN  - 9783540710738
+SN  - 9783540710752
+SN  - 1860-949X
+DO  - 10.1007/978-3-540-71075-2_16
+UR  - https://doi.org/10.1007/978-3-540-71075-2_16
+AN  - P-c60798ca-1eb5-58be-ba69-76c9f0979c4f
+ER  - 
+
 TY  - CPAPER
 ID  - Owens2022Interpretable
 AU  - Owens, Jelani
@@ -33181,6 +35562,26 @@ SN  - 2158-2246
 DO  - 10.1109/hsi.2010.5514542
 UR  - https://doi.org/10.1109/hsi.2010.5514542
 AN  - P-80443388-b720-5cf3-958d-7bdce313ca2a
+ER  - 
+
+TY  - JOUR
+ID  - Palmer1994Artificial
+AU  - Palmer, Richard G.
+AU  - Brian Arthur, W.
+AU  - Holland, John H.
+AU  - LeBaron, Blake D.
+AU  - Tayler, Paul
+TI  - Artificial economic life: a simple model of a stockmarket
+T2  - Physica D: Nonlinear Phenomena
+PY  - 1994
+VL  - 75
+IS  - 1-3
+SP  - 264
+EP  - 274
+SN  - 0167-2789
+DO  - 10.1016/0167-2789(94)90287-9
+UR  - https://doi.org/10.1016/0167-2789(94)90287-9
+AN  - P-7110a720-92fa-5398-bcff-720e5f1f6043
 ER  - 
 
 TY  - CHAP
@@ -33632,6 +36033,20 @@ UR  - https://doi.org/10.1007/978-3-319-92639-1_60
 AN  - P-1579d6e2-8a80-51d4-9192-b8e19af13000
 ER  - 
 
+TY  - CPAPER
+ID  - Peggs1995Genetic
+AU  - Peggs, T.
+TI  - Genetic based learning of a civil engineering problem
+T2  - 1st International Conference on Genetic Algorithms in Engineering Systems: Innovations and Applications (GALESIA)
+PY  - 1995
+SP  - 394
+EP  - 399
+PB  - IEE
+DO  - 10.1049/cp:19951081
+UR  - https://doi.org/10.1049/cp:19951081
+AN  - P-df440141-2a9e-5a52-8c8b-405db32fb018
+ER  - 
+
 TY  - CHAP
 ID  - Pelikan2006Introduction
 AU  - Pelikán, Martin
@@ -33750,6 +36165,23 @@ UR  - https://doi.org/10.1145/1830761.1830823
 AN  - P-e63bc36b-ca51-5be6-8504-6d1f31629bce
 ER  - 
 
+TY  - JOUR
+ID  - Perrone2004Intelligent
+AU  - Perrone, Alessandro
+AU  - Ferraris, Gianluigi
+TI  - Intelligent Versus Random Beavers—an Agent-Based Approach in Facing the Busy Beaver Problem
+T2  - Metroeconomica
+PY  - 2004
+VL  - 55
+IS  - 2-3
+SP  - 332
+EP  - 344
+SN  - 0026-1386
+DO  - 10.1111/j.0026-1386.2004.00196.x
+UR  - https://doi.org/10.1111/j.0026-1386.2004.00196.x
+AN  - P-ff2099c5-1e57-5797-8eaa-30d6124e9bf4
+ER  - 
+
 TY  - CHAP
 ID  - Pezzulo2007Actions
 AU  - Pezzulo, Giovanni
@@ -33817,6 +36249,18 @@ SN  - 0952-1976
 DO  - 10.1016/j.engappai.2006.01.007
 UR  - https://doi.org/10.1016/j.engappai.2006.01.007
 AN  - P-a616e11e-c0ee-59af-9239-4bc5c1c5ca68
+ER  - 
+
+TY  - THES
+ID  - Pham2012Optimisation
+AU  - Pham, Van Viet
+TI  - Optimisation Algorithms and Heuristics for Aircraft User-Preferred Routes and their Environmental Impact
+PY  - 2012
+M3  - PhD thesis
+PB  - UNSW Sydney
+DO  - 10.26190/unsworks/15671
+UR  - https://doi.org/10.26190/unsworks/15671
+AN  - P-26ab14b7-61d3-5b49-8379-3e33567ec445
 ER  - 
 
 TY  - CPAPER
@@ -33915,6 +36359,25 @@ SN  - 0302-9743
 DO  - 10.1007/978-3-540-89674-6_38
 UR  - https://doi.org/10.1007/978-3-540-89674-6_38
 AN  - P-a7a18ee4-0ca4-57b4-8fb3-3d892dd99251
+ER  - 
+
+TY  - JOUR
+ID  - Pinto2014Approach
+AU  - Pinto, Alex Sandro Roschildt
+AU  - Montez, Carlos
+AU  - Araújo, Gustavo Medeiros de
+AU  - Vasques, Francisco
+AU  - Portugal, Paulo
+TI  - An approach to implement data fusion techniques in wireless sensor networks using genetic machine learning algorithms
+T2  - Information Fusion
+PY  - 2014
+VL  - 15
+SP  - 90
+EP  - 101
+SN  - 1566-2535
+DO  - 10.1016/j.inffus.2013.05.003
+UR  - https://doi.org/10.1016/j.inffus.2013.05.003
+AN  - P-f3fd469c-56c6-51f6-917c-1af8fa107d3d
 ER  - 
 
 TY  - CHAP
@@ -34079,6 +36542,19 @@ AN  - P-5e75c90d-18c1-5d96-a4de-a18b1a92b9cd
 ER  - 
 
 TY  - CPAPER
+ID  - Pipe2003Fuzzy
+AU  - Pipe, Tony
+AU  - Carse, Brian
+TI  - Fuzzy logic and the Pittsburgh classifier system for mobile robot control
+T2  - Proceedings of the 3rd Conference of the European Society for Fuzzy Logic and Technology (EUSFLAT 2003)
+PY  - 2003
+SP  - 120
+EP  - 125
+UR  - https://dblp.uni-trier.de/db/conf/eusflat/eusflat2003.html#PipeC03
+AN  - P-7468acc4-864e-5eb8-9649-af0892366b2e
+ER  - 
+
+TY  - CPAPER
 ID  - Pitangui2006Genetic
 AU  - Pitangui, Cristiano Grijó
 AU  - Zaverucha, Gerson
@@ -34224,6 +36700,44 @@ SN  - 0-89791-348-5
 DO  - 10.1145/100348.100406
 UR  - https://doi.org/10.1145/100348.100406
 AN  - P-a84b80a1-a7f6-533e-88e3-114ffa736ab8
+ER  - 
+
+TY  - JOUR
+ID  - Prado2010Fuzzy
+AU  - Prado, Rocío Pérez de
+AU  - García Galán, Sebastián
+AU  - Yuste, A. J.
+AU  - Muñoz Expósito, J. E.
+TI  - A fuzzy rule-based meta-scheduler with evolutionary learning for grid computing
+T2  - Engineering Applications of Artificial Intelligence
+PY  - 2010
+VL  - 23
+IS  - 7
+SP  - 1072
+EP  - 1082
+SN  - 0952-1976
+DO  - 10.1016/j.engappai.2010.07.002
+UR  - https://doi.org/10.1016/j.engappai.2010.07.002
+AN  - P-045fa004-a310-564f-8cb5-4a9910c33b55
+ER  - 
+
+TY  - JOUR
+ID  - Prado2011Genetic
+AU  - Prado, Rocío Pérez de
+AU  - García Galán, Sebastián
+AU  - Yuste, A. J.
+AU  - Expósito, J. E. Muñoz
+TI  - Genetic fuzzy rule-based scheduling system for grid computing in virtual organizations
+T2  - Soft Computing
+PY  - 2011
+VL  - 15
+IS  - 7
+SP  - 1255
+EP  - 1271
+SN  - 1432-7643
+DO  - 10.1007/s00500-010-0660-5
+UR  - https://doi.org/10.1007/s00500-010-0660-5
+AN  - P-429a319d-f593-5a0a-9980-847557618460
 ER  - 
 
 TY  - CHAP
@@ -34408,6 +36922,30 @@ UR  - https://doi.org/10.48550/arxiv.2103.01118
 AN  - P-136e7f50-0eb9-5927-a3bf-77cc79735de8
 ER  - 
 
+TY  - CPAPER
+ID  - Prothmann2008Organic
+AU  - Prothmann, Holger
+AU  - Rochner, Fabian
+AU  - Tomforde, Sven
+AU  - Branke, Jürgen
+AU  - Müller-Schloer, Christian
+AU  - Schmeck, Hartmut
+TI  - Organic Control of Traffic Lights
+T2  - Autonomic and Trusted Computing
+T3  - Lecture Notes in Computer Science
+PY  - 2008
+VL  - 5060
+SP  - 219
+EP  - 233
+PB  - Springer Berlin Heidelberg
+SN  - 9783540692942
+SN  - 9783540692959
+SN  - 0302-9743
+DO  - 10.1007/978-3-540-69295-9_19
+UR  - https://doi.org/10.1007/978-3-540-69295-9_19
+AN  - P-e1ed73c3-b8c3-5000-84af-59a4292fe64a
+ER  - 
+
 TY  - CHAP
 ID  - Prothmann2011Organic
 AU  - Prothmann, Holger
@@ -34504,6 +37042,29 @@ SN  - 0302-9743
 DO  - 10.1007/978-3-642-41278-3_73
 UR  - https://doi.org/10.1007/978-3-642-41278-3_73
 AN  - P-670c6456-7cf1-54dd-a5ab-dfc6ca654698
+ER  - 
+
+TY  - CPAPER
+ID  - Qu2011Development
+AU  - Qu, Y.
+AU  - Pandhiti, S.
+AU  - Bullard, K. S.
+AU  - Potter, W. D.
+AU  - Fezer, K. F.
+TI  - Development of a Genetic Fuzzy Controller for an Unmanned Aerial Vehicle
+T2  - Modern Approaches in Applied Intelligence
+T3  - Lecture Notes in Computer Science
+PY  - 2011
+VL  - 6704
+SP  - 328
+EP  - 335
+PB  - Springer Berlin Heidelberg
+SN  - 9783642218262
+SN  - 9783642218279
+SN  - 0302-9743
+DO  - 10.1007/978-3-642-21827-9_34
+UR  - https://doi.org/10.1007/978-3-642-21827-9_34
+AN  - P-319abff6-7f57-5fba-9be2-085caa6edf4a
 ER  - 
 
 TY  - RPRT
@@ -34800,6 +37361,21 @@ AN  - P-8b000f95-199f-50c9-b0b5-0d22327be489
 ER  - 
 
 TY  - CPAPER
+ID  - Ramos2005Autonomous
+AU  - Ramos, Mario A.
+AU  - Ramos, Félix
+TI  - Autonomous Agents and Anticipative Systems
+T2  - 10th IEEE International Workshop on Object-Oriented Real-Time Dependable Systems
+PY  - 2005
+SP  - 371
+EP  - 377
+PB  - IEEE
+DO  - 10.1109/words.2005.20
+UR  - https://doi.org/10.1109/words.2005.20
+AN  - P-81d4120b-74b8-5163-8468-859bfce27465
+ER  - 
+
+TY  - CPAPER
 ID  - Ramsey1990Simulation
 AU  - Ramsey, Connie Loggia
 AU  - Schultz, Alan C.
@@ -34883,6 +37459,17 @@ SN  - 1568-4946
 DO  - 10.1016/j.asoc.2015.04.041
 UR  - https://doi.org/10.1016/j.asoc.2015.04.041
 AN  - P-83239edb-d48b-5ce0-9406-6b4d9362dc4f
+ER  - 
+
+TY  - THES
+ID  - Rastegari2015Intelligent
+AU  - Rastegari, Samaneh
+TI  - Intelligent network intrusion detection using an evolutionary computation approach
+PY  - 2015
+M3  - PhD thesis
+PB  - Edith Cowan University
+UR  - https://ro.ecu.edu.au/theses/1760
+AN  - P-132cfd51-473d-5a65-89fe-3cd6561e3fd5
 ER  - 
 
 TY  - JOUR
@@ -35188,6 +37775,35 @@ SN  - 0075-8442
 DO  - 10.1007/3-540-28547-4_5
 UR  - https://doi.org/10.1007/3-540-28547-4_5
 AN  - P-b53713c3-7bc8-5423-b167-64713a1f51a2
+ER  - 
+
+TY  - CPAPER
+ID  - Remondino2003Emergence
+AU  - Remondino, Marco
+TI  - Emergence of self organization and search for optimal enterprise structure: AI evolutionary methods applied to agent based process simulation
+T2  - Simulation in Industry: 15th European Simulation Symposium (ESS 2003)
+PY  - 2003
+SP  - 229
+EP  - 236
+PB  - SCS Europe
+SN  - 3-936150-28-1
+UR  - https://www.scs-europe.net/services/ess2003/PDF/BUS02.pdf
+AN  - P-9edb8863-b26f-53c5-85e8-01eaaddd5f2a
+ER  - 
+
+TY  - CPAPER
+ID  - Reynolds1988Application
+AU  - Reynolds, Robert G.
+TI  - The application of classifier systems to the acquisition of software engineering knowledge
+T2  - Proceedings of the first international conference on Industrial and engineering applications of artificial intelligence and expert systems - IEA/AIE '88
+PY  - 1988
+VL  - 1
+SP  - 201
+EP  - 211
+PB  - ACM Press
+DO  - 10.1145/51909.51934
+UR  - https://doi.org/10.1145/51909.51934
+AN  - P-d280ce27-db01-5d45-a439-3f1515287fca
 ER  - 
 
 TY  - JOUR
@@ -35751,6 +38367,42 @@ UR  - https://doi.org/10.1016/b978-0-934613-64-4.50020-7
 AN  - P-c7a2a836-11eb-538c-a3fd-b04f64a06aeb
 ER  - 
 
+TY  - CPAPER
+ID  - Rochner2004Adaptive
+AU  - Rochner, Fabian
+AU  - Müller-Schloer, Christian
+TI  - Adaptive decentralized and collaborative control of traffic lights
+T2  - INFORMATIK 2004: Informatik verbindet, Band 2
+T3  - Lecture Notes in Informatics
+PY  - 2004
+VL  - P-51
+SP  - 595
+EP  - 599
+PB  - Gesellschaft für Informatik
+SN  - 3-88579-380-6
+UR  - https://dl.gi.de/items/2c875d33-0023-4515-8d7b-a0d2a69f6896
+AN  - P-b6b32ee7-2b48-5b7e-a767-870600409f71
+ER  - 
+
+TY  - CPAPER
+ID  - Rochner2006Organic
+AU  - Rochner, Fabian
+AU  - Prothmann, Holger
+AU  - Branke, Jürgen
+AU  - Müller-Schloer, Christian
+AU  - Schmeck, Hartmut
+TI  - An Organic Architecture for Traffic Light Controllers
+T2  - INFORMATIK 2006: Informatik für Menschen, Band 1
+T3  - Lecture Notes in Informatics
+PY  - 2006
+VL  - P-93
+SP  - 120
+EP  - 127
+PB  - Gesellschaft für Informatik
+UR  - https://subs.emis.de/LNI/Proceedings/Proceedings93/GI-Proceedings-93-19.pdf
+AN  - P-0fb693dd-892a-5511-bd4e-0c327d6e3366
+ER  - 
+
 TY  - JOUR
 ID  - Rodin2001Book
 AU  - Rodin, Ervin Y.
@@ -35790,6 +38442,21 @@ SN  - 0891-7736
 DO  - 10.1109/wsc48552.2020.9383858
 UR  - https://doi.org/10.1109/wsc48552.2020.9383858
 AN  - P-484e3af3-e6af-5259-9b56-b14f20e882ab
+ER  - 
+
+TY  - CPAPER
+ID  - Rodriguez2005Evolutionary
+AU  - Rodríguez, Eric Vallejo
+AU  - Gilabert, Ginés Benet
+TI  - Evolutionary learning of fuzzy rules in a modified classifier system for mobile agents control
+T2  - Proceedings of the Second International Conference on Informatics in Control, Automation and Robotics
+PY  - 2005
+SP  - 62
+EP  - 69
+PB  - SciTePress - Science and and Technology Publications
+DO  - 10.5220/0001189000620069
+UR  - https://doi.org/10.5220/0001189000620069
+AN  - P-fdf7b7b1-2ccb-5063-bae1-eb0b157e7fd2
 ER  - 
 
 TY  - JOUR
@@ -36247,6 +38914,17 @@ SN  - 1558608788
 AN  - P-77230f95-a4e8-5877-94e4-f0ffd39e138f
 ER  - 
 
+TY  - THES
+ID  - Rowe1991Emergent
+AU  - Rowe, Jonathan Edward
+TI  - Emergent creativity: a computational study
+PY  - 1991
+M3  - PhD thesis
+PB  - University of Exeter
+UR  - https://www.proquest.com/docview/304004448
+AN  - P-d5fd4092-ddc9-5657-b45f-30c3effe5440
+ER  - 
+
 TY  - JOUR
 ID  - Rudd2013Multi
 AU  - Rudd, James E.
@@ -36573,6 +39251,18 @@ AN  - P-17d66266-3a7a-5852-9740-908a66828f64
 ER  - 
 
 TY  - CPAPER
+ID  - Sanchez2002Generating
+AU  - Sanchez, D.
+AU  - Molina, José M.
+AU  - Sanchis, Araceli
+TI  - Generating Training Environment to obtain a Generalized Robot Behavior by means of Classifier Systems
+T2  - 3rd WSEAS International Conference on Neural Networks and Applications, Fuzzy Sets and Fuzzy Systems, Evolutionary Computation (NNA, FSFS, EC 2002)
+PY  - 2002
+UR  - https://www.wseas.us/e-library/conferences/switzerland2002/papers/449.pdf
+AN  - P-86d2f2a7-38cf-5592-8a7b-8e741e22d0c9
+ER  - 
+
+TY  - CPAPER
 ID  - Sanchez1994Soft
 AU  - Sanchez, Élie
 TI  - Soft computing perspectives
@@ -36640,6 +39330,18 @@ SN  - 0302-9743
 DO  - 10.1007/11821830_54
 UR  - https://doi.org/10.1007/11821830_54
 AN  - P-6df9e41f-9a76-5743-b8fe-95cbe664dcbc
+ER  - 
+
+TY  - CPAPER
+ID  - Sanchis1996Classifier
+AU  - Sanchis, Araceli
+AU  - Molina, José M.
+AU  - Isasi, Pedro
+TI  - Classifier Systems for Learning Reactions in Robotic Systems
+T2  - 1st International Workshop on Machine Learning, Forecasting and Optimization (MALFO96)
+PY  - 1996
+UR  - https://www.academia.edu/download/103896717/sanchis-malfo-1996.pdf
+AN  - P-0240d3b6-e709-5aa0-a829-79ba0132242f
 ER  - 
 
 TY  - CPAPER
@@ -37573,6 +40275,17 @@ UR  - https://doi.org/10.1145/1570256.1570373
 AN  - P-96efa736-ed7e-59b7-9832-2ac4d270486d
 ER  - 
 
+TY  - THES
+ID  - Scheidler2009Self
+AU  - Scheidler, Alexander
+TI  - Self-Organized Specialization and Controlled Emergence in Organic Computing Systems
+PY  - 2009
+M3  - PhD thesis
+PB  - Universität Leipzig
+UR  - https://ul.qucosa.de/id/qucosa%3A11047
+AN  - P-eba61486-8cdf-5779-b6b6-64692f99ea82
+ER  - 
+
 TY  - JOUR
 ID  - Scheidler2011Learning
 AU  - Scheidler, Alexander
@@ -37626,6 +40339,18 @@ UR  - https://doi.org/10.1016/s0303-2647(96)01668-1
 AN  - P-8716645e-848d-5563-99ba-a8b5b098325e
 ER  - 
 
+TY  - RPRT
+ID  - Schlimmer1991Paradigms
+AU  - Schlimmer, Jeffrey C.
+AU  - Langley, Pat
+TI  - Paradigms for machine learning
+PY  - 1991
+M1  - FIA-91-10
+PB  - NASA Ames Research Center, Artificial Intelligence Research Branch
+UR  - https://ntrs.nasa.gov/citations/19920016857
+AN  - P-3c89b440-8d48-5838-b4a3-6342e2cb6d73
+ER  - 
+
 TY  - CHAP
 ID  - Schmeck2007Characterization
 AU  - Schmeck, Hartmut
@@ -37648,6 +40373,36 @@ SN  - 1611-3349
 DO  - 10.1007/978-3-540-85029-8_3
 UR  - https://doi.org/10.1007/978-3-540-85029-8_3
 AN  - P-0280e9cf-6cc7-5cc3-b319-73f91041d728
+ER  - 
+
+TY  - JOUR
+ID  - Schmidhuber1989Local
+AU  - Schmidhuber, Jürgen
+TI  - A Local Learning Algorithm for Dynamic Feedforward and Recurrent Networks
+T2  - Connection Science
+PY  - 1989
+VL  - 1
+IS  - 4
+SP  - 403
+EP  - 412
+PB  - Taylor & Francis
+SN  - 0954-0091
+DO  - 10.1080/09540098908915650
+UR  - https://doi.org/10.1080/09540098908915650
+AN  - P-99755c55-d75b-5a53-a7e4-b9e1cf940bd9
+ER  - 
+
+TY  - CPAPER
+ID  - Schmidhuber1989Neural
+AU  - Schmidhuber, Jürgen
+TI  - The Neural Bucket Brigade
+T2  - Connectionism in Perspective
+PY  - 1989
+SP  - 439
+EP  - 446
+PB  - Elsevier, North-Holland
+UR  - https://mediatum.ub.tum.de/node?id=814966
+AN  - P-a6e1f2c7-4b3a-5e4a-9850-31791ecc97fc
 ER  - 
 
 TY  - CPAPER
@@ -37956,6 +40711,22 @@ UR  - https://doi.org/10.1145/3712256.3726453
 AN  - P-72ce0f96-b7c9-5b27-9985-b16f6ce4d67c
 ER  - 
 
+TY  - JOUR
+ID  - Schrodt1989Short
+AU  - Schrodt, Philip A.
+TI  - Short-term prediction of international behavior using a Holland classifier
+T2  - Mathematical and Computer Modelling
+PY  - 1989
+VL  - 12
+IS  - 4-5
+SP  - 589
+EP  - 600
+SN  - 0895-7177
+DO  - 10.1016/0895-7177(89)90427-5
+UR  - https://doi.org/10.1016/0895-7177(89)90427-5
+AN  - P-fdba9b4a-23b5-5861-9bd6-84781dc29e1c
+ER  - 
+
 TY  - CHAP
 ID  - Schulenburg2000Adaptive
 AU  - Schulenburg, Sonia
@@ -38052,6 +40823,17 @@ UR  - https://doi.org/10.1109/tai.1990.130358
 AN  - P-2caf8eb7-d198-5bca-aee3-eaca6ebbb707
 ER  - 
 
+TY  - RPRT
+ID  - Schultz1991Genetic
+AU  - Schultz, Alan C.
+TI  - Using a Genetic Algorithm to Learn Strategies for Collision Avoidance and Local Navigation
+PY  - 1991
+M1  - AIC-91-018
+PB  - Naval Research Laboratory
+UR  - https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.48.689
+AN  - P-d0e0d1e4-c4bd-5515-86cc-0cb1ef8c8367
+ER  - 
+
 TY  - GEN
 ID  - Schumann2021Combining
 AU  - Schümann, LM
@@ -38091,6 +40873,17 @@ EP  - 333
 PB  - Morgan Kaufmann
 SN  - 1-55860-066-3
 AN  - P-c95d9305-41da-5631-bba6-31f475fbc259
+ER  - 
+
+TY  - GEN
+ID  - Schweighofer1997Automatic
+AU  - Schweighofer, Erich
+AU  - Scheithauer, D.
+AU  - Ehrentraut, G.
+AU  - Untersmayr, P.
+TI  - The Automatic Structuring of Hypertext Links: Statistical Methods, Genetic Algorithms and Classifier Systems
+PY  - 1997
+AN  - P-e111ca6b-229b-59f9-96c9-08b442773ebb
 ER  - 
 
 TY  - CPAPER
@@ -38544,6 +41337,37 @@ SP  - 417
 EP  - 420
 SN  - 978-980-6560-56-7
 AN  - P-4e5d6902-98e4-5873-91f2-1b3336592ff1
+ER  - 
+
+TY  - CHAP
+ID  - Serra1989Dynamical
+AU  - Serra, Roberto
+AU  - Compiani, Mario
+AU  - Montanari, Daniele
+AU  - Simonini, Paolo
+TI  - Dynamical Systems in Artificial Intelligence: the Case of Classifier Systems
+T2  - Connectionism in Perspective
+PY  - 1989
+PB  - Elsevier
+UR  - https://books.google.com/books?hl=en&id=7pPv0STSos8C&pg=PA331
+AN  - P-cdd66200-4cb2-5ea3-899a-7c7f0b134c31
+ER  - 
+
+TY  - CHAP
+ID  - Serra1990Dynamical
+AU  - Serra, Roberto
+AU  - Zanarini, Gianni
+TI  - Dynamical Rule Based Systems
+T2  - Complex Systems and Cognitive Processes
+PY  - 1990
+SP  - 139
+EP  - 173
+PB  - Springer Berlin Heidelberg
+SN  - 9783642466809
+SN  - 9783642466786
+DO  - 10.1007/978-3-642-46678-6_6
+UR  - https://doi.org/10.1007/978-3-642-46678-6_6
+AN  - P-c3804223-f692-5b50-98ab-9398176200a6
 ER  - 
 
 TY  - CPAPER
@@ -39556,6 +42380,17 @@ UR  - https://doi.org/10.1142/s0129065711002675
 AN  - P-1c2f052d-62f1-5274-bb0b-04929ca055e1
 ER  - 
 
+TY  - GEN
+ID  - Shieh2009Credit
+AU  - Shieh, Chin-Shiuh
+AU  - Wang, Seng-De
+AU  - Kuo, Te-Son
+TI  - Credit Assignment for Classifier Systems
+PY  - 2009
+UR  - https://core.ac.uk/works/58617942
+AN  - P-a1b4d655-77e1-504d-8ae7-c6dc66fcefc4
+ER  - 
+
 TY  - CHAP
 ID  - Shimada1998Component
 AU  - Shimada, Sotaro
@@ -40090,6 +42925,18 @@ SN  - 1-55860-208-9
 AN  - P-78363d8f-ce39-5669-9eba-f5f0fa2f89f4
 ER  - 
 
+TY  - THES
+ID  - Shu1992Impact
+AU  - Shu, Lingyan
+TI  - The impact of data structures on the performance of genetic-algorithm-based learning
+PY  - 1992
+M3  - PhD thesis
+PB  - University of Alberta
+DO  - 10.7939/r3jq0t14c
+UR  - https://doi.org/10.7939/r3jq0t14c
+AN  - P-f68aec34-e61f-535f-a1e0-2dc4583cea39
+ER  - 
+
 TY  - CPAPER
 ID  - Sicard2011Learning
 AU  - Sicard, Guillaume
@@ -40337,6 +43184,17 @@ TI  - On the usefulness of a semi-automated Classifier System: the engineering p
 T2  - Proceedings of the International Workshop on Learning Classifier Systems (IWLCS-2000), in the Joint Workshops of SAB 2000 and PPSN 2000
 PY  - 2000
 AN  - P-452d25d3-1e6b-5c48-8623-776eebbb1cca
+ER  - 
+
+TY  - CPAPER
+ID  - Sigaud2000Use
+AU  - Sigaud, Olivier
+AU  - Gérard, Pierre
+TI  - The use of roles in a multiagent adaptive simulation
+T2  - ECAI 2000 Workshop on Balancing Reactivity and Social Deliberation in Multi-Agent Systems
+PY  - 2000
+UR  - https://hal.science/hal-01573199v1
+AN  - P-ef8c7abe-f4f0-54dc-8933-5b2454fd1696
 ER  - 
 
 TY  - CHAP
@@ -41448,6 +44306,17 @@ UR  - https://doi.org/10.1109/icac.2015.70
 AN  - P-1acd5414-9856-5e16-b377-cbe5e780abb7
 ER  - 
 
+TY  - RPRT
+ID  - Sommer2016Dynamic
+AU  - Sommer, Matthias
+AU  - Tomforde, Sven
+TI  - Dynamic ensemble forecasting of traffic flow by means of machine learning techniques
+PY  - 2016
+PB  - University of Augsburg, Faculty of Applied Computer Science
+UR  - https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/index/index/docId/3830
+AN  - P-d8f34d08-7c3f-504f-9535-a0b6213ec932
+ER  - 
+
 TY  - CPAPER
 ID  - Sommer2016Ensemble
 AU  - Sommer, Matthias
@@ -41949,6 +44818,65 @@ AN  - P-52d30313-4c83-5c38-b202-d1738f7f8b38
 ER  - 
 
 TY  - CHAP
+ID  - Stalph2014Evolutionary
+AU  - Stalph, Patrick O.
+TI  - Evolutionary Challenges for XCSF
+T2  - Analysis and Design of Machine Learning Techniques
+PY  - 2014
+SP  - 63
+EP  - 83
+PB  - Springer Fachmedien Wiesbaden
+SN  - 9783658049362
+SN  - 9783658049379
+DO  - 10.1007/978-3-658-04937-9_6
+UR  - https://doi.org/10.1007/978-3-658-04937-9_6
+AN  - P-1b323aee-c431-551b-9dc6-4f9e55c5b8bd
+ER  - 
+
+TY  - CHAP
+ID  - Stalph2014Why
+AU  - Stalph, Patrick O.
+TI  - How and Why XCSF works
+T2  - Analysis and Design of Machine Learning Techniques
+PY  - 2014
+SP  - 57
+EP  - 62
+PB  - Springer Fachmedien Wiesbaden
+SN  - 9783658049362
+SN  - 9783658049379
+DO  - 10.1007/978-3-658-04937-9_5
+UR  - https://doi.org/10.1007/978-3-658-04937-9_5
+AN  - P-b9c9bb0c-2037-5f91-ab86-aa9449c0adcf
+ER  - 
+
+TY  - CPAPER
+ID  - Stefanini1994Estimates
+AU  - Stefanini, Federico Mattia
+AU  - Camussi, Alessandro
+TI  - Estimates of the relationships between quantitative traits and molecular markers by means of Genetic Classifier Systems
+T2  - Biometrics in Plant Breeding: Applications of Molecular Markers
+PY  - 1994
+AN  - P-d342a433-37f3-50d7-b45c-70d95065fb6c
+ER  - 
+
+TY  - JOUR
+ID  - Stefanini1997Information
+AU  - Stefanini, Federico Mattia
+AU  - Camussi, Alessandro
+TI  - Information in molecular profile components evaluated by a Genetic Classifier System: a case study in Picea abies Karst
+T2  - Genetical Research
+PY  - 1997
+VL  - 70
+IS  - 3
+SP  - 205
+EP  - 213
+SN  - 0016-6723
+DO  - 10.1017/s001667239700298x
+UR  - https://doi.org/10.1017/s001667239700298x
+AN  - P-926c991e-bc19-5c78-afb2-ddbb0e1d62bb
+ER  - 
+
+TY  - CHAP
 ID  - Stein2016Augmenting
 AU  - Stein, Anthony
 AU  - Rauh, Dominik
@@ -42085,6 +45013,24 @@ AN  - P-bde2be0f-e89a-50e4-910e-408e6ad82489
 ER  - 
 
 TY  - CPAPER
+ID  - Stein2018Concept
+AU  - Stein, Anthony
+AU  - Tomforde, Sven
+AU  - Diaconescu, Ada
+AU  - Hahner, Jorg
+AU  - Muller-Schloer, Christian
+TI  - A Concept for Proactive Knowledge Construction in Self-Learning Autonomous Systems
+T2  - 2018 IEEE 3rd International Workshops on Foundations and Applications of Self* Systems (FAS*W)
+PY  - 2018
+SP  - 204
+EP  - 213
+PB  - IEEE
+DO  - 10.1109/fas-w.2018.00048
+UR  - https://doi.org/10.1109/fas-w.2018.00048
+AN  - P-46facc7a-aa84-5ab7-9a07-d11aaceb8286
+ER  - 
+
+TY  - CPAPER
 ID  - Stein2018About
 AU  - Stein, Anthony
 AU  - Menssen, Simon
@@ -42202,6 +45148,23 @@ SN  - 0302-9743
 DO  - 10.1007/978-3-032-03281-2_19
 UR  - https://doi.org/10.1007/978-3-032-03281-2_19
 AN  - P-e5c542c0-5444-5e42-bcc3-141982db5c90
+ER  - 
+
+TY  - JOUR
+ID  - Stepien2014Optimisation
+AU  - Stępień, Jan
+AU  - Filipiak, Sylwester
+TI  - Optimisation of Distribution Network Configuration with the Aid of Co-Evolutionary Algorithm with Regard for Reliability Coefficients Varying During Operation of Network Elements
+T2  - Universal Journal of Electrical and Electronic Engineering
+PY  - 2014
+VL  - 2
+IS  - 3
+SP  - 97
+EP  - 104
+SN  - 2332-3280
+DO  - 10.13189/ujeee.2014.020301
+UR  - https://doi.org/10.13189/ujeee.2014.020301
+AN  - P-7e47697d-3251-51d3-94ce-bbcfa7c26c17
 ER  - 
 
 TY  - JOUR
@@ -42824,6 +45787,24 @@ UR  - https://doi.org/10.1145/1830483.1830677
 AN  - P-f476ce4c-c556-5985-bf3e-1212feb11f4f
 ER  - 
 
+TY  - CPAPER
+ID  - Su2004Reinforcement
+AU  - Su, Mu-Chun
+AU  - Huang, De-Yuan
+AU  - Chou, Chien-Hsing
+AU  - Hsieh, Chen-Chiung
+TI  - A reinforcement-learning approach to robot navigation
+T2  - IEEE International Conference on Networking, Sensing and Control, 2004
+PY  - 2004
+VL  - 1
+SP  - 665
+EP  - 669
+PB  - IEEE
+DO  - 10.1109/icnsc.2004.1297519
+UR  - https://doi.org/10.1109/icnsc.2004.1297519
+AN  - P-289c384c-1409-5121-b60b-d0b8489c3faa
+ER  - 
+
 TY  - JOUR
 ID  - Su2006New
 AU  - Su, Mu-Chun
@@ -42916,6 +45897,23 @@ PY  - 2015
 SP  - 623
 EP  - 628
 AN  - P-66622693-2fbb-587d-b636-2714ec594574
+ER  - 
+
+TY  - CPAPER
+ID  - Suo2004Machine
+AU  - Suo, Ning
+AU  - Rasheed, Khaled
+AU  - Potter, Walter D.
+AU  - Aron, Dennis N.
+TI  - Machine learning techniques for the evaluation of external skeletal fixation structures
+T2  - International Conference on Mathematics and Engineering Techniques in Medicine and Biological Sciences (METMBS 2004)
+PY  - 2004
+SP  - 378
+EP  - 384
+PB  - CSREA Press
+SN  - 1-932415-43-2
+UR  - https://cobweb.cs.uga.edu/~potter/CompIntell/METMBS_paper.pdf
+AN  - P-ed15ce0c-dd30-58bd-a627-781d8afdf1ce
 ER  - 
 
 TY  - CPAPER
@@ -43037,6 +46035,44 @@ AN  - P-9b2c3fe7-b3ef-50bd-a839-429ce052b6eb
 ER  - 
 
 TY  - CPAPER
+ID  - Svinin1998Decentralized
+AU  - Svinin, Mikhail M.
+AU  - Yamada, Kazuyaki
+AU  - Ohkura, Kazuhiro
+AU  - Ueda, Kanji
+TI  - Decentralized reinforcement-learning control and emergence of motion patterns
+T2  - Sensor Fusion and Decentralized Control in Robotic Systems
+PY  - 1998
+VL  - 3523
+SP  - 223
+EP  - 234
+PB  - SPIE
+SN  - 0277-786X
+DO  - 10.1117/12.327004
+UR  - https://doi.org/10.1117/12.327004
+AN  - P-d69713c4-6eb3-5a2d-861c-06d37bdb8237
+ER  - 
+
+TY  - JOUR
+ID  - Svinin1999Learning
+AU  - Svinin, Mikhail M.
+AU  - Kuroyama, Kazuhiro
+AU  - Ueda, Kanji
+AU  - Nakamura, Y.
+TI  - Learning control of autonomous robots using an instance-based classifier generator in continuous state space
+T2  - Artificial Life and Robotics
+PY  - 1999
+VL  - 3
+IS  - 2
+SP  - 90
+EP  - 96
+SN  - 1433-5298
+DO  - 10.1007/bf02481253
+UR  - https://doi.org/10.1007/bf02481253
+AN  - P-8c693e49-289b-561b-a299-835a152067cf
+ER  - 
+
+TY  - CPAPER
 ID  - Svinin1999Reinforcement
 AU  - Svinin, Mikhail M.
 AU  - Yamada, Kazuaki
@@ -43089,6 +46125,57 @@ SN  - 0954-1810
 DO  - 10.1016/s0954-1810(01)00027-9
 UR  - https://doi.org/10.1016/s0954-1810(01)00027-9
 AN  - P-cb5e6b17-2927-5db7-99dc-6f207cd15a12
+ER  - 
+
+TY  - CPAPER
+ID  - Svinin2001Optimal
+AU  - Svinin, Mikhail M.
+AU  - Hosoe, Shigeyuki
+AU  - Ueda, Kanji
+TI  - Optimal decentralization of reinforcement learning schemes in acquiring gait patterns by walking machines
+T2  - 4th International Conference on Climbing and Walking Robots (CLAWAR 2001)
+PY  - 2001
+SP  - 427
+EP  - 434
+PB  - Professional Engineering Publishing
+SN  - 1-86058-365-2
+AN  - P-9ebb78c3-fc51-5f17-b99a-d512aff101ab
+ER  - 
+
+TY  - JOUR
+ID  - Swain2010Metacognition
+AU  - Swain, Ramakrushna
+AU  - Mohanty, Prasant Kumar
+AU  - Kamila, Narendra Kumar
+TI  - Metacognition using classifier system: A step approaching intelligent agents
+T2  - International Journal of Computer and Communication Technology
+PY  - 2010
+SP  - 134
+EP  - 140
+SN  - 2231-0371
+DO  - 10.47893/ijcct.2010.1034
+UR  - https://doi.org/10.47893/ijcct.2010.1034
+AN  - P-fe38ac21-b9e0-5f75-b305-d6f64638cdb2
+ER  - 
+
+TY  - JOUR
+ID  - Swan2013Analysis
+AU  - Swan, Anna L
+AU  - Hillier, Kirsty L
+AU  - Smith, Julia R
+AU  - Allaway, David
+AU  - Liddell, Susan
+AU  - Bacardit, Jaume
+AU  - Mobasheri, Ali
+TI  - Analysis of mass spectrometry data from the secretome of an explant model of articular cartilage exposed to pro-inflammatory and anti-inflammatory stimuli using machine learning
+T2  - BMC Musculoskeletal Disorders
+PY  - 2013
+VL  - 14
+IS  - 1
+SN  - 1471-2474
+DO  - 10.1186/1471-2474-14-349
+UR  - https://doi.org/10.1186/1471-2474-14-349
+AN  - P-defa04dc-143d-5aa2-b737-67cfcc0a3568
 ER  - 
 
 TY  - JOUR
@@ -43610,6 +46697,22 @@ UR  - https://doi.org/10.1007/978-3-7908-1815-4_6
 AN  - P-2bb43131-c0ae-5d0a-a675-c4fb70512dff
 ER  - 
 
+TY  - CPAPER
+ID  - Takadama2002Cross
+AU  - Takadama, Keiki
+AU  - Suematsu, Yutaka I. Leon
+AU  - Nawa, Norberto Eiji
+AU  - Shimohara, Katsunori
+TI  - Cross-Validation in Multiagent-based Simulation: Analyzing Evolutionary Bargaining Agents
+T2  - Proceedings of the Genetic and Evolutionary Computation Conference (GECCO 2002)
+PY  - 2002
+SP  - 121
+EP  - 128
+PB  - Morgan Kaufmann
+UR  - https://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100389431
+AN  - P-74f4a15f-5cb5-50a8-9bf6-604e96a0966b
+ER  - 
+
 TY  - JOUR
 ID  - Takadama2002Robustness
 AU  - Takadama, Keiki
@@ -44019,6 +47122,14 @@ UR  - https://doi.org/10.5281/zenodo.850057
 AN  - P-eb5573d7-28e6-529d-b9a7-963bc8648123
 ER  - 
 
+TY  - RPRT
+ID  - Tang1994Constructing
+AU  - Tang, A.
+TI  - Constructing Classifier Systems using TOLKIEN
+PY  - 1994
+AN  - P-33779c33-41f3-58ee-b5b1-22c7ff1c2e96
+ER  - 
+
 TY  - CPAPER
 ID  - Tang2005XCS
 AU  - Tang, Kai Wing
@@ -44126,6 +47237,24 @@ SN  - 9783642175084
 DO  - 10.1007/978-3-642-17508-4_9
 UR  - https://doi.org/10.1007/978-3-642-17508-4_9
 AN  - P-9645f056-2e46-5845-bd06-13e8b937c0c2
+ER  - 
+
+TY  - CPAPER
+ID  - Tateyama2002Automatic
+AU  - Tateyama, T.
+AU  - Kawata, S.
+AU  - Oguchi, T.
+TI  - Automatic generation of macro-actions using genetic algorithm for reinforcement learning
+T2  - Proceedings of the 41st SICE Annual Conference (SICE 2002)
+PY  - 2002
+VL  - 1
+SP  - 286
+EP  - 289
+PB  - IEEE
+SN  - 0-7803-7631-5
+DO  - 10.1109/sice.2002.1195230
+UR  - https://doi.org/10.1109/sice.2002.1195230
+AN  - P-cd89685d-8a39-5ccf-b89b-d5e14bb173e1
 ER  - 
 
 TY  - CPAPER
@@ -44315,6 +47444,68 @@ SN  - 978-1-4503-6748-6
 DO  - 10.1145/3319619.3326863
 UR  - https://doi.org/10.1145/3319619.3326863
 AN  - P-e7d5513c-0076-5a67-9a58-905735542930
+ER  - 
+
+TY  - JOUR
+ID  - Taura1998Application
+AU  - Taura, T.
+AU  - Nagasaka, Ichiro
+AU  - Yamagishi, A.
+TI  - Application of evolutionary programming to shape design
+T2  - Computer-Aided Design
+PY  - 1998
+VL  - 30
+IS  - 1
+SP  - 29
+EP  - 35
+SN  - 0010-4485
+DO  - 10.1016/s0010-4485(97)00050-x
+UR  - https://doi.org/10.1016/s0010-4485(97)00050-x
+AN  - P-819effa6-f1fb-5442-a94e-77e552ea10da
+ER  - 
+
+TY  - THES
+ID  - Tay1998Risky
+AU  - Tay, Nicholas S.
+TI  - Risky asset price expectation formation and emergent market behaviors
+PY  - 1998
+M3  - PhD thesis
+PB  - The University of Oklahoma
+UR  - https://www.proquest.com/docview/304485561
+AN  - P-aabe9f70-350a-5268-b57b-af5ffbc75747
+ER  - 
+
+TY  - JOUR
+ID  - Tay2001Fuzzy
+AU  - Tay, Nicholas S.P.
+AU  - Linn, Scott C.
+TI  - Fuzzy inductive reasoning, expectation formation and the behavior of security prices
+T2  - Journal of Economic Dynamics and Control
+PY  - 2001
+VL  - 25
+IS  - 3-4
+SP  - 321
+EP  - 361
+SN  - 0165-1889
+DO  - 10.1016/s0165-1889(00)00029-4
+UR  - https://doi.org/10.1016/s0165-1889(00)00029-4
+AN  - P-6fda2a2a-163d-5f85-8cb1-024a4ef48fa6
+ER  - 
+
+TY  - CPAPER
+ID  - TeixidoNavarro2008Hierarchical
+AU  - Teixidó-Navarro, Francesc
+AU  - Orriols-Puig, Albert
+AU  - Bernadó-Mansilla, Ester
+TI  - Hierarchical evolution of linear regressors
+T2  - Proceedings of the 10th annual conference on Genetic and evolutionary computation
+PY  - 2008
+SP  - 1413
+EP  - 1420
+PB  - ACM
+DO  - 10.1145/1389095.1389367
+UR  - https://doi.org/10.1145/1389095.1389367
+AN  - P-d2124cb7-e18c-5c44-aced-41252eef37f6
 ER  - 
 
 TY  - JOUR
@@ -45012,6 +48203,22 @@ AN  - P-406f4e49-76e2-51b2-b385-8e36af5acb0f
 ER  - 
 
 TY  - CPAPER
+ID  - Torki2005Intelligent
+AU  - Torki, Samir
+AU  - Torguet, Patrice
+AU  - Sanza, Cédric
+AU  - Jessel, Jean Pierre
+AU  - Siron, Pierre
+TI  - Intelligent autonomous agents in HLA virtual environments
+T2  - European Simulation Interoperability Workshop (Euro-SIW 2005)
+PY  - 2005
+SP  - 261
+EP  - 270
+UR  - https://hal.science/hal-02240915
+AN  - P-9a66ee6d-c5e0-53c7-8a9b-0b844bc4d27e
+ER  - 
+
+TY  - CPAPER
 ID  - Torki2007Adaptive
 AU  - Torki, Samir
 AU  - Torguet, Patrice
@@ -45027,6 +48234,15 @@ SN  - 1727-530X
 DO  - 10.2312/egve/ipt_egve2007/101-108
 UR  - https://doi.org/10.2312/egve/ipt_egve2007/101-108
 AN  - P-0e951fbd-79ec-53d5-8afe-d4e37f29ff12
+ER  - 
+
+TY  - CPAPER
+ID  - Torki2007Optimizing
+AU  - Torki, Samir
+TI  - Optimizing dead reckoning with classifier systems
+T2  - European Simulation Interoperability Workshop (Euro-SIW 2007)
+PY  - 2007
+AN  - P-c6e11466-f0cf-5c35-86cf-7cd3db1f1078
 ER  - 
 
 TY  - CPAPER
@@ -45541,6 +48757,22 @@ SP  - 111
 EP  - 112
 UR  - https://indico.cern.ch/event/69338/attachments/1028765/1464899/UF5_-_Book_of_Contributions.pdf#page=112
 AN  - P-a43e8478-1d39-53e3-a9d4-8d47e1173e5b
+ER  - 
+
+TY  - CPAPER
+ID  - Tzima2007Symbiosis
+AU  - Tzima, Fani A.
+AU  - Symeonidis, Andreas L.
+AU  - Mitkas, Pericles A.
+TI  - Symbiosis: Using Predator-Prey Games as a Test Bed for Studying Competitive Co-evolution
+T2  - 2007 International Conference on Integration of Knowledge Intensive Multi-Agent Systems
+PY  - 2007
+SP  - 115
+EP  - 120
+PB  - IEEE
+DO  - 10.1109/kimas.2007.369795
+UR  - https://doi.org/10.1109/kimas.2007.369795
+AN  - P-5758ed47-ce93-5db5-9091-36e34b002953
 ER  - 
 
 TY  - CPAPER
@@ -46185,6 +49417,21 @@ SN  - 0302-9743
 DO  - 10.1007/978-3-319-10762-2_21
 UR  - https://doi.org/10.1007/978-3-319-10762-2_21
 AN  - P-a67185e2-b587-5a5f-a9e5-d74d9864818f
+ER  - 
+
+TY  - CPAPER
+ID  - Urbanowicz2020Evolutionary
+AU  - Urbanowicz, Ryan J.
+AU  - Sipper, Moshe
+TI  - Evolutionary algorithms in biomedical data mining: challenges, solutions, and frontiers
+T2  - Proceedings of the 2020 Genetic and Evolutionary Computation Conference Companion
+PY  - 2020
+SP  - 1224
+EP  - 1253
+PB  - ACM
+DO  - 10.1145/3377929.3389862
+UR  - https://doi.org/10.1145/3377929.3389862
+AN  - P-6e7db445-c82a-56f0-8fb7-40ef1558e8f3
 ER  - 
 
 TY  - CPAPER
@@ -47118,6 +50365,43 @@ UR  - https://doi.org/10.1145/1569901.1570078
 AN  - P-f78794e4-7b35-5d8e-8263-dbbbc9f115e7
 ER  - 
 
+TY  - JOUR
+ID  - vanKampen1997Learning
+AU  - van Kampen, Antoine H. C.
+AU  - Ramadan, Ziad
+AU  - Mulholland, Mary
+AU  - Hibbert, David Brynn
+AU  - Buydens, L.M.C.
+TI  - Learning classification rules from an ion chromatography database using a genetic based classifier system
+T2  - Analytica Chimica Acta
+PY  - 1997
+VL  - 344
+IS  - 1-2
+SP  - 1
+EP  - 15
+SN  - 0003-2670
+DO  - 10.1016/s0003-2670(96)00629-0
+UR  - https://doi.org/10.1016/s0003-2670(96)00629-0
+AN  - P-26ec67b3-e2cb-5ef5-a12d-8304b3412297
+ER  - 
+
+TY  - JOUR
+ID  - vanKampen1997Reinvestigation
+AU  - van Kampen, Antoine H. C.
+AU  - Buydens, L.M.C.
+TI  - Reinvestigation of a genetic-based classifier system: the effectiveness of recombination
+T2  - Computers & Chemistry
+PY  - 1997
+VL  - 21
+IS  - 3
+SP  - 153
+EP  - 160
+SN  - 0097-8485
+DO  - 10.1016/s0097-8485(96)00030-7
+UR  - https://doi.org/10.1016/s0097-8485(96)00030-7
+AN  - P-a0724c94-91d7-583e-9b50-087d26c8e461
+ER  - 
+
 TY  - CPAPER
 ID  - VanLangenhove1998Learning
 AU  - Van Langenhove, Lieva
@@ -47231,6 +50515,22 @@ AN  - P-532d0fd1-d81c-5d34-a292-4abcea61dc48
 ER  - 
 
 TY  - CPAPER
+ID  - Vargas2014Noveltya
+AU  - Vargas, Danilo Vasconcellos
+AU  - Takano, Hirotaka
+AU  - Murata, Junichi
+TI  - Novelty-organizing classifiers applied to classification and reinforcement learning
+T2  - Proceedings of the Companion Publication of the 2014 Annual Conference on Genetic and Evolutionary Computation
+PY  - 2014
+SP  - 81
+EP  - 82
+PB  - ACM
+DO  - 10.1145/2598394.2598429
+UR  - https://doi.org/10.1145/2598394.2598429
+AN  - P-0e4c4fb4-43a0-5fb1-a11c-583c9018ca43
+ER  - 
+
+TY  - CPAPER
 ID  - Vargas2014Novelty
 AU  - Vargas, Danilo Vasconcellos
 AU  - Takano, Hirotaka
@@ -47262,6 +50562,22 @@ PB  - IEEE
 DO  - 10.1109/cec.2015.7257254
 UR  - https://doi.org/10.1109/cec.2015.7257254
 AN  - P-aa38e02d-e611-5e57-96c1-5397e79ae171
+ER  - 
+
+TY  - CPAPER
+ID  - Vargas2015Relationship
+AU  - Vargas, Danilo Vasconcellos
+AU  - Takano, Hirotaka
+AU  - Murata, Junichi
+TI  - The Relationship Between (Un)Fractured Problems and Division of Input Space
+T2  - Proceedings of the Companion Publication of the 2015 Annual Conference on Genetic and Evolutionary Computation
+PY  - 2015
+SP  - 981
+EP  - 987
+PB  - ACM
+DO  - 10.1145/2739482.2768447
+UR  - https://doi.org/10.1145/2739482.2768447
+AN  - P-57ccb539-3138-5743-8975-160b81eefed0
 ER  - 
 
 TY  - CHAP
@@ -47505,6 +50821,16 @@ SN  - 9781558602472
 DO  - 10.1016/b978-1-55860-247-2.50064-4
 UR  - https://doi.org/10.1016/b978-1-55860-247-2.50064-4
 AN  - P-230e97b1-623f-5af2-ac33-1da81f9b7d9c
+ER  - 
+
+TY  - CPAPER
+ID  - Venturini1992Characterizing
+AU  - Venturini, Gilles
+TI  - Characterizing the adaptation abilities of a class of genetic based machine learning algorithms
+T2  - Toward a Practice of Autonomous Systems: Proceedings of the First European Conference on Artificial Life
+PY  - 1992
+UR  - https://books.google.com/books?hl=en&id=pWsNJkdZ4tgC&pg=PA302
+AN  - P-4352ea32-4048-5956-81fa-323c4f529a65
 ER  - 
 
 TY  - CHAP
@@ -47804,6 +51130,62 @@ AN  - P-28e2670b-a4bc-54b4-99b6-e19d4b9c2e8b
 ER  - 
 
 TY  - CPAPER
+ID  - Wada2004Comparison
+AU  - Wada, Atsushi
+AU  - Takadama, Keiki
+AU  - Shimohara, Katsunori
+AU  - Katai, Osamu
+TI  - Comparison Between Q-Learning and ZCS Learning Classifier System: From Aspect of Function Approximation
+T2  - 8th International Conference on Intelligent Autonomous Systems (IAS-8)
+PY  - 2004
+SP  - 422
+EP  - 429
+UR  - https://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100388704
+AN  - P-43aacb27-e30e-5586-8136-bff0af255b46
+ER  - 
+
+TY  - RPRT
+ID  - Wada2004Convergence
+AU  - Wada, Atsushi
+AU  - Takadama, Keiki
+AU  - Shimohara, Katsunori
+AU  - Katai, Osamu
+TI  - Convergence and Generalization in Learning Classifier Systems: ZCS with Residual Gradient Algorithms
+PY  - 2004
+M1  - TR-NIS-0002
+PB  - ATR International
+UR  - https://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100388723
+AN  - P-566f30c2-13f6-5272-9b3c-5aaf754e9718
+ER  - 
+
+TY  - CPAPER
+ID  - Wada2004DCS
+AU  - Wada, Atsushi
+AU  - Takadama, Keiki
+AU  - Shimohara, Katsunori
+AU  - Katai, Osamu
+TI  - DCS: Learning Classifier System with Convergence and Accuracy
+T2  - 5th Asia-Pacific Conference on Simulated Evolution and Learning (SEAL 2004)
+PY  - 2004
+UR  - https://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100388692
+AN  - P-21778be3-5d48-522c-beea-3acb6bd5e616
+ER  - 
+
+TY  - RPRT
+ID  - Wada2004Gradient
+AU  - Wada, Atsushi
+AU  - Takadama, Keiki
+AU  - Shimohara, Katsunori
+AU  - Katai, Osamu
+TI  - Is Gradient Descent Method Effective for XCS? Analysis of Reinforcement Process in XCSG
+PY  - 2004
+M1  - TR-NIS-0003
+PB  - ATR International
+UR  - https://results.atr.jp/35th/techreport/TR-NIS-0003/index.html
+AN  - P-f7a9f058-6e2c-52aa-aad5-ddf7dc2c70b6
+ER  - 
+
+TY  - CPAPER
 ID  - Wada2005Counter
 AU  - Wada, Atsushi
 AU  - Takadama, Keiki
@@ -48015,6 +51397,39 @@ PB  - Springer Science and Business Media LLC
 DO  - 10.1007/s42979-022-01060-w
 UR  - https://doi.org/10.1007/s42979-022-01060-w
 AN  - P-da7413f8-deda-5fe5-b461-f5d7401f130c
+ER  - 
+
+TY  - JOUR
+ID  - Wah1992Population
+AU  - Wah, Benjamin Wan-Sang
+TI  - Population-based learning: a method for learning from examples under resource constraints
+T2  - IEEE Transactions on Knowledge and Data Engineering
+PY  - 1992
+VL  - 4
+IS  - 5
+SP  - 454
+EP  - 474
+SN  - 1041-4347
+DO  - 10.1109/69.166988
+UR  - https://doi.org/10.1109/69.166988
+AN  - P-a4030d07-3221-5256-bce8-1781dd509406
+ER  - 
+
+TY  - CHAP
+ID  - Wah1999Teacher
+AU  - Wah, Benjamin Wan-Sang
+AU  - Ieumwananonthachai, Arthur
+TI  - Teacher: A Genetics-Based System for Learning and for Generalizing Heuristics
+T2  - Evolutionary Computation: Theory and Applications
+PY  - 1999
+SP  - 124
+EP  - 170
+PB  - WORLD SCIENTIFIC
+SN  - 9789810223069
+SN  - 9789812817471
+DO  - 10.1142/9789812817471_0004
+UR  - https://doi.org/10.1142/9789812817471_0004
+AN  - P-7c13604a-08a1-5f45-ae9d-4b94000e0254
 ER  - 
 
 TY  - CHAP
@@ -48430,6 +51845,21 @@ UR  - https://doi.org/10.1007/978-3-7908-2068-3
 AN  - P-60954144-a130-52fb-a69f-5fe25c003320
 ER  - 
 
+TY  - RPRT
+ID  - Weise2007Evolving
+AU  - Weise, Thomas
+AU  - Achler, Stefan
+AU  - Göb, Martin
+AU  - Voigtmann, Christian
+AU  - Zapf, Michael
+TI  - Evolving Classifiers - Evolutionary Algorithms in Data Mining
+PY  - 2007
+M1  - 2007, 4
+PB  - University of Kassel
+UR  - https://nbn-resolving.org/urn:nbn:de:hebis:34-2007092819260
+AN  - P-0e5611cf-1428-5dd2-b56c-23c1181f5cf4
+ER  - 
+
 TY  - BOOK
 ID  - Weise2009Global
 AU  - Weise, Thomas
@@ -48438,6 +51868,19 @@ PY  - 2009
 ET  - 2
 UR  - https://www.researchgate.net/profile/Amir-Taherpour-2/post/Can_anyone_suggest_me_some_article_to_compare_some_optimization_algorithms_such_as_PSO_SA_FUZZY_GA_and_etc/attachment/59d6350c79197b8077992a72/AS%3A382691284406273%401468252120670/download/2008-11-01
 AN  - P-92ad443c-4fa1-5d4c-9f21-bad1929c0b35
+ER  - 
+
+TY  - CPAPER
+ID  - Weiss1999Timeweaver
+AU  - Weiss, Gary M.
+TI  - Timeweaver: a genetic algorithm for identifying predictive patterns in sequences of events
+T2  - Proceedings of the Genetic and Evolutionary Computation Conference (GECCO-99)
+PY  - 1999
+SP  - 718
+EP  - 725
+PB  - Morgan Kaufmann
+UR  - https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.31.444
+AN  - P-ccacaa9e-f966-5371-8dbf-3945e873cb24
 ER  - 
 
 TY  - RPRT
@@ -48459,6 +51902,18 @@ IS  - FKI-156-91
 M1  - FKI-156-91
 PB  - Technical Univ. München (TUM)
 AN  - P-3222248a-bf32-539d-ba51-57830b738d95
+ER  - 
+
+TY  - CPAPER
+ID  - Weiss1992Learning
+AU  - Weiss, Gerhard
+TI  - Learning the goal relevance of actions in classifier systems
+T2  - ECAI 92: 10th European Conference on Artificial Intelligence, Proceedings
+PY  - 1992
+SP  - 430
+EP  - 434
+PB  - John Wiley & Sons
+AN  - P-8b80dd3b-cc04-5d75-87fa-27c2eb2b0adf
 ER  - 
 
 TY  - CPAPER
@@ -48499,6 +51954,35 @@ PB  - Informa UK Limited
 DO  - 10.1080/09528139650042538
 UR  - https://doi.org/10.1080/09528139650042538
 AN  - P-7624655d-289b-5232-865e-ddfaf94c54d9
+ER  - 
+
+TY  - JOUR
+ID  - Welch1998Genetic
+AU  - Welch, Orion J.
+AU  - Reeves, Thomas E.
+AU  - Welch, Sandra T.
+TI  - Using a genetic algorithm-based classifier system for modeling auditor decision behavior in a fraud setting
+T2  - International Journal of Intelligent Systems in Accounting, Finance & Management
+PY  - 1998
+VL  - 7
+IS  - 3
+SP  - 173
+EP  - 186
+SN  - 1055-615X
+DO  - 10.1002/(sici)1099-1174(199809)7:3<173::aid-isaf147>3.0.co;2-5
+UR  - https://doi.org/10.1002/(sici)1099-1174(199809)7:3%3C173::aid-isaf147%3E3.0.co;2-5
+AN  - P-3e536bb0-fb1f-51fb-b429-7b939fa8f377
+ER  - 
+
+TY  - THES
+ID  - Welch1995Comparison
+AU  - Welch, Orion James
+TI  - A comparison of information processing strategies of DCAA auditors in fraud assessment in bid pricing
+PY  - 1995
+M3  - PhD thesis
+PB  - The University of Memphis
+UR  - https://www.proquest.com/docview/304306099
+AN  - P-8652e5a6-fff3-5b8c-b1cf-8061656407f9
 ER  - 
 
 TY  - CPAPER
@@ -48663,6 +52147,16 @@ SN  - 1063-6560
 DO  - 10.1162/106365601750405993
 UR  - https://doi.org/10.1162/106365601750405993
 AN  - P-0524ce5f-c4fa-5367-a5cf-035f3d4122a3
+ER  - 
+
+TY  - RPRT
+ID  - Westerdale2025Bucket
+AU  - Westerdale, Thomas H.
+TI  - Bucket Brigade Convergence on Markov Chains
+PY  - 2025
+PB  - Thomas H. Westerdale (author’s website)
+UR  - https://www.tomwesterdale.net/convergence.pdf
+AN  - P-ab3ff02e-de3d-54a0-8539-3d0e7435d133
 ER  - 
 
 TY  - CHAP
@@ -49397,6 +52891,18 @@ SN  - 9783540450023
 DO  - 10.1007/978-3-540-45002-3_5
 UR  - https://doi.org/10.1007/978-3-540-45002-3_5
 AN  - P-3d0e658d-dfb9-50d0-b966-2429707f3810
+ER  - 
+
+TY  - RPRT
+ID  - Wnek1991Experimental
+AU  - Wnek, Janusz
+AU  - Michalski, Ryszard Stanisław
+TI  - An Experimental Comparison of Symbolic and Subsymbolic Learning Paradigms: Phase I - Learning Logic-Style Concepts
+PY  - 1991
+PB  - George Mason University
+DO  - 10.13021/mars/3495
+UR  - https://doi.org/10.13021/mars/3495
+AN  - P-3122bbdb-62f1-57cd-adca-b9bb120d4711
 ER  - 
 
 TY  - RPRT
@@ -50413,6 +53919,24 @@ AN  - P-06b5a176-ba70-57d4-b325-f428f098a548
 ER  - 
 
 TY  - JOUR
+ID  - Yousefi2023Efficient
+AU  - Yousefi, Ali
+AU  - Badie, Kambiz
+AU  - Ebadzadeh, Mohammad Mehdi
+AU  - Sharifi, Arash
+TI  - An Efficient XCS-based Algorithm for Learning Classifier Systems in Real Environments
+T2  - Journal of Artificial Intelligence and Data Mining
+PY  - 2023
+VL  - 11
+IS  - 1
+SP  - 13
+EP  - 27
+DO  - 10.22044/jadm.2022.12358.2384
+UR  - https://doi.org/10.22044/jadm.2022.12358.2384
+AN  - P-25c836b8-ccbe-57b2-b97c-58be016d5254
+ER  - 
+
+TY  - JOUR
 ID  - Yousefi2024Improving
 AU  - Yousefi, Ali
 AU  - Badie, Kambiz
@@ -50458,6 +53982,24 @@ TI  - A multi-agent System for the classification of sleep stages using EEG sign
 PY  - 2012
 UR  - https://www.researchgate.net/profile/Khaoula-Youssef/publication/281201908_A_multi-agent_System_for_the_classification_of_sleep_stages_using_EEG_signals/links/55dad20f08aeb38e8a8a229d/A-multi-agent-System-for-the-classification-of-sleep-stages-using-EEG-signals.pdf
 AN  - P-75ba2e22-5a30-5531-ace5-035b55c550eb
+ER  - 
+
+TY  - CPAPER
+ID  - Yuan2005Effective
+AU  - Yuan, Jian
+AU  - Liu, Wei
+AU  - Chen, Geng
+AU  - Li, Guohui
+TI  - An effective method for underwater target recognition
+T2  - 2005 International Conference on Machine Learning and Cybernetics
+PY  - 2005
+VL  - 8
+SP  - 4835
+EP  - 4841
+PB  - IEEE
+DO  - 10.1109/icmlc.2005.1527794
+UR  - https://doi.org/10.1109/icmlc.2005.1527794
+AN  - P-2cb277af-1977-581c-a6d9-c60849ff5d47
 ER  - 
 
 TY  - CPAPER
@@ -50945,6 +54487,28 @@ UR  - https://doi.org/10.1007/978-3-642-11950-7_6
 AN  - P-3c192523-42f9-50f5-862c-6052f5704712
 ER  - 
 
+TY  - CHAP
+ID  - Zeppenfeld2011Applyinga
+AU  - Zeppenfeld, Johannes
+AU  - Bouajila, Abdelmajid
+AU  - Stechele, Walter
+AU  - Bernauer, Andreas
+AU  - Bringmann, Oliver
+AU  - Rosenstiel, Wolfgang
+AU  - Herkersdorf, Andreas
+TI  - Applying ASoC to Multi-core Applications for Workload Management
+T2  - Organic Computing — A Paradigm Shift for Complex Systems
+PY  - 2011
+SP  - 461
+EP  - 472
+PB  - Springer Basel
+SN  - 9783034801294
+SN  - 9783034801300
+DO  - 10.1007/978-3-0348-0130-0_30
+UR  - https://doi.org/10.1007/978-3-0348-0130-0_30
+AN  - P-f657db78-546e-50b0-b992-00f8200fa5ae
+ER  - 
+
 TY  - CPAPER
 ID  - Zeppenfeld2011Applying
 AU  - Zeppenfeld, Johannes
@@ -51132,6 +54696,17 @@ UR  - https://cdn.aaai.org/AAAI/1998/AAAI98-012.pdf
 AN  - P-62d67f06-b874-57b0-9947-125e9bd978ae
 ER  - 
 
+TY  - THES
+ID  - Zhang2000Natural
+AU  - Zhang, Zhaohua
+TI  - Natural language sensing and metacognition modeling in software agents
+PY  - 2000
+M3  - PhD thesis
+PB  - The University of Memphis
+UR  - https://www.proquest.com/docview/304678619
+AN  - P-654ec6d3-fc0b-5b01-9757-b58e282b3c3b
+ER  - 
+
 TY  - CPAPER
 ID  - Zhang2018Emotion
 AU  - Zhang, Zheming
@@ -51240,6 +54815,21 @@ AN  - P-664767d9-8ed6-5710-980f-a99474d06ba8
 ER  - 
 
 TY  - CPAPER
+ID  - Zhou1988Study
+AU  - Zhou, Hayong Harry
+TI  - A study of automatic rule generation and adaption
+T2  - Proceedings of the first international conference on Industrial and engineering applications of artificial intelligence and expert systems - IEA/AIE '88
+PY  - 1988
+VL  - 2
+SP  - 747
+EP  - 753
+PB  - ACM Press
+DO  - 10.1145/55674.55688
+UR  - https://doi.org/10.1145/55674.55688
+AN  - P-6a99bb27-3c6a-5935-b460-cc1c4bcf15a3
+ER  - 
+
+TY  - CPAPER
 ID  - Zhou1989Learning
 AU  - Zhou, Hayong Harry
 AU  - Grefenstette, John J.
@@ -51268,6 +54858,77 @@ PB  - Kluwer Academic Publishers
 DO  - 10.1023/a:1022629723958
 UR  - https://doi.org/10.1023/a:1022629723958
 AN  - P-eb4889d5-581d-5177-8dff-24c492643286
+ER  - 
+
+TY  - JOUR
+ID  - Zhou1991Analogical
+AU  - Zhou, Hayong Harry
+TI  - Analogical learning and automated rule constructions
+T2  - Journal of Computer Science and Technology
+PY  - 1991
+VL  - 6
+IS  - 4
+SP  - 316
+EP  - 328
+SN  - 1000-9000
+DO  - 10.1007/bf02948391
+UR  - https://doi.org/10.1007/bf02948391
+AN  - P-0ee49505-d395-5d48-9c01-1898b02625c2
+ER  - 
+
+TY  - CPAPER
+ID  - Zhou1991Conceptual
+AU  - Zhou, Hayong Harry
+TI  - Conceptual learning and classifier systems with long-term memory
+T2  - Proceedings of the 19th annual conference on Computer Science - CSC '91
+PY  - 1991
+SP  - 530
+EP  - 539
+PB  - ACM Press
+DO  - 10.1145/327164.328647
+UR  - https://doi.org/10.1145/327164.328647
+AN  - P-f1f92827-53a3-5f7f-bec3-0e236e52afc7
+ER  - 
+
+TY  - CPAPER
+ID  - Zhou2008Modeling
+AU  - Zhou, Qing Feng
+AU  - Yang, Xuebin
+TI  - Modeling and simulation of contestable market based on classifier systems
+T2  - 2008 IEEE Congress on Evolutionary Computation (IEEE World Congress on Computational Intelligence)
+PY  - 2008
+SP  - 3580
+EP  - 3585
+PB  - IEEE
+DO  - 10.1109/cec.2008.4631282
+UR  - https://doi.org/10.1109/cec.2008.4631282
+AN  - P-92fd6266-3dd2-50a1-b80e-a2febeade0de
+ER  - 
+
+TY  - CPAPER
+ID  - Zhou2008Learning
+AU  - Zhou, Qing Feng
+AU  - Guo, Xuefeng
+TI  - The learning mechanism design with petri nets for adaptive agent
+T2  - 2008 International Conference on Service Systems and Service Management
+PY  - 2008
+SP  - 1
+EP  - 5
+PB  - IEEE
+DO  - 10.1109/icsssm.2008.4598487
+UR  - https://doi.org/10.1109/icsssm.2008.4598487
+AN  - P-8ef23306-debe-54b5-bf5f-334ed76eab70
+ER  - 
+
+TY  - THES
+ID  - Zhou2003Adaptive
+AU  - Zhou, Qing Qing
+TI  - Adaptive Knowledge Discovery Techniques for Data Mining
+PY  - 2003
+M3  - PhD thesis
+PB  - University of Otago
+UR  - https://hdl.handle.net/10523/1492
+AN  - P-bd8dbd22-1a6b-5c5f-8d9c-276653ff8424
 ER  - 
 
 TY  - CPAPER
@@ -51312,6 +54973,23 @@ EP  - 2228
 DO  - 10.1109/tevc.2024.3476443
 UR  - https://doi.org/10.1109/tevc.2024.3476443
 AN  - P-4b10b0a3-37da-5ad4-bb2e-9048467be24a
+ER  - 
+
+TY  - JOUR
+ID  - Zhu2005Ordered
+AU  - Zhu, Fangming
+AU  - Guan, Steven
+TI  - Ordered incremental training for GA-based classifiers
+T2  - Pattern Recognition Letters
+PY  - 2005
+VL  - 26
+IS  - 14
+SP  - 2135
+EP  - 2151
+SN  - 0167-8655
+DO  - 10.1016/j.patrec.2005.04.001
+UR  - https://doi.org/10.1016/j.patrec.2005.04.001
+AN  - P-e3610210-a793-5df7-8c6f-f22a72bb3892
 ER  - 
 
 TY  - CPAPER
