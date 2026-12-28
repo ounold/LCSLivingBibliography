@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 266" width="500" height="266" role="img" aria-labelledby="t d" font-family="'Noto Sans','Helvetica Neue',Helvetica,Arial,sans-serif">
-<title id="t">LCS publications by type</title><desc id="d">Conference papers: 1478; Journal articles: 814; Book chapters: 470; Theses: 152; Reports: 135; Preprints: 37; Books: 27; Type undetermined: 42</desc>
+<title id="t">LCS publications by type</title><desc id="d">Conference papers: 1480; Journal articles: 811; Book chapters: 470; Theses: 152; Reports: 141; Preprints: 36; Books: 27; Type undetermined: 28</desc>
 <rect width="500" height="266" fill="#ffffff"/>
 <text x="8" y="20" font-size="14" font-weight="600" fill="#191919">LCS publications by type</text>
-<text x="8" y="37" font-size="11.5" fill="#666666">3,155 records, version of 28 December 2026</text>
-<text x="120" y="65" font-size="12" text-anchor="end" fill="#191919">Conference papers</text><path d="M128 52H446.0Q450.0 52 450.0 56.0V66.0Q450.0 70 446.0 70H128Z" fill="#257de0"/><text x="456.0" y="65" font-size="12" fill="#191919">1,478</text>
-<text x="120" y="91" font-size="12" text-anchor="end" fill="#191919">Journal articles</text><path d="M128 78H301.3Q305.3 78 305.3 82.0V92.0Q305.3 96 301.3 96H128Z" fill="#257de0"/><text x="311.3" y="91" font-size="12" fill="#191919">814</text>
-<text x="120" y="117" font-size="12" text-anchor="end" fill="#191919">Book chapters</text><path d="M128 104H226.4Q230.4 104 230.4 108.0V118.0Q230.4 122 226.4 122H128Z" fill="#257de0"/><text x="236.4" y="117" font-size="12" fill="#191919">470</text>
+<text x="8" y="37" font-size="11.5" fill="#666666">3,145 records, version of 28 December 2026</text>
+<text x="120" y="65" font-size="12" text-anchor="end" fill="#191919">Conference papers</text><path d="M128 52H446.0Q450.0 52 450.0 56.0V66.0Q450.0 70 446.0 70H128Z" fill="#257de0"/><text x="456.0" y="65" font-size="12" fill="#191919">1,480</text>
+<text x="120" y="91" font-size="12" text-anchor="end" fill="#191919">Journal articles</text><path d="M128 78H300.4Q304.4 78 304.4 82.0V92.0Q304.4 96 300.4 96H128Z" fill="#257de0"/><text x="310.4" y="91" font-size="12" fill="#191919">811</text>
+<text x="120" y="117" font-size="12" text-anchor="end" fill="#191919">Book chapters</text><path d="M128 104H226.3Q230.3 104 230.3 108.0V118.0Q230.3 122 226.3 122H128Z" fill="#257de0"/><text x="236.3" y="117" font-size="12" fill="#191919">470</text>
 <text x="120" y="143" font-size="12" text-anchor="end" fill="#191919">Theses</text><path d="M128 130H157.1Q161.1 130 161.1 134.0V144.0Q161.1 148 157.1 148H128Z" fill="#257de0"/><text x="167.1" y="143" font-size="12" fill="#191919">152</text>
-<text x="120" y="169" font-size="12" text-anchor="end" fill="#191919">Reports</text><path d="M128 156H153.4Q157.4 156 157.4 160.0V170.0Q157.4 174 153.4 174H128Z" fill="#257de0"/><text x="163.4" y="169" font-size="12" fill="#191919">135</text>
-<text x="120" y="195" font-size="12" text-anchor="end" fill="#191919">Preprints</text><path d="M128 182H132.1Q136.1 182 136.1 186.0V196.0Q136.1 200 132.1 200H128Z" fill="#257de0"/><text x="142.1" y="195" font-size="12" fill="#191919">37</text>
+<text x="120" y="169" font-size="12" text-anchor="end" fill="#191919">Reports</text><path d="M128 156H154.7Q158.7 156 158.7 160.0V170.0Q158.7 174 154.7 174H128Z" fill="#257de0"/><text x="164.7" y="169" font-size="12" fill="#191919">141</text>
+<text x="120" y="195" font-size="12" text-anchor="end" fill="#191919">Preprints</text><path d="M128 182H131.8Q135.8 182 135.8 186.0V196.0Q135.8 200 131.8 200H128Z" fill="#257de0"/><text x="141.8" y="195" font-size="12" fill="#191919">36</text>
 <text x="120" y="221" font-size="12" text-anchor="end" fill="#191919">Books</text><path d="M128 208H129.9Q133.9 208 133.9 212.0V222.0Q133.9 226 129.9 226H128Z" fill="#257de0"/><text x="139.9" y="221" font-size="12" fill="#191919">27</text>
-<text x="120" y="247" font-size="12" text-anchor="end" fill="#191919">Type undetermined</text><path d="M128 234H133.2Q137.2 234 137.2 238.0V248.0Q137.2 252 133.2 252H128Z" fill="#257de0"/><text x="143.2" y="247" font-size="12" fill="#191919">42</text>
+<text x="120" y="247" font-size="12" text-anchor="end" fill="#191919">Type undetermined</text><path d="M128 234H130.1Q134.1 234 134.1 238.0V248.0Q134.1 252 130.1 252H128Z" fill="#257de0"/><text x="140.1" y="247" font-size="12" fill="#191919">28</text>
 <line x1="128" x2="128" y1="48" y2="256" stroke="#b5b5b5"/>
 </svg>

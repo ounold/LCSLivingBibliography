@@ -1032,11 +1032,12 @@ UR  - https://doi.org/10.1016/j.trc.2008.12.002
 AN  - P-a636017b-e584-575a-a240-387842ce5ac2
 ER  - 
 
-TY  - GEN
+TY  - RPRT
 ID  - Alander1995Indexed
 AU  - Alander, JT
-TI  - Indexed bibliography of learning classifier systems
+TI  - An Indexed Bibliography of Learning Classifier Systems
 PY  - 1995
+PB  - University of Vaasa
 UR  - https://www.researchgate.net/profile/Jarmo-Alander/publication/2643091_An_Indexed_Bibliography_of_Learning_Classifier_Systems/links/53f1a98e0cf26b9b7dd0dcbf/An-Indexed-Bibliography-of-Learning-Classifier-Systems.pdf
 AN  - P-9ccbfe97-92c6-5000-973f-64de39122f6e
 ER  - 
@@ -4960,17 +4961,6 @@ UR  - https://doi.org/10.1016/j.jss.2017.08.038
 AN  - P-f648a381-289b-5486-9b0d-e40d1f4c6d83
 ER  - 
 
-TY  - GEN
-ID  - Boland2005XCS
-AU  - Boland, Erin K.
-AU  - Klingebiel, Karl R.
-AU  - Stodgell, Theodore R.
-TI  - The XCS Classifier System in a Financial Market
-PY  - 2005
-UR  - http://www.engr.psu.edu/ce/Divisions/Hydro/Reed/Education/CE%20563%20Projects/Boland,%20Klingebiel,%20Stodgell.pdf
-AN  - P-cb2f7a44-0ef5-57d8-9cba-b57d00267773
-ER  - 
-
 TY  - CPAPER
 ID  - Bolchini2005FPGA
 AU  - Bolchini, Cristiana
@@ -5603,11 +5593,12 @@ PY  - 2000
 AN  - P-088f5fa3-bae9-5d52-ae3a-4f5a249fd017
 ER  - 
 
-TY  - CPAPER
+TY  - RPRT
 ID  - Booker2001New
 AU  - Booker, Lashon Bernard
 TI  - A new approach to encoding actions in classifier systems
 PY  - 2001
+PB  - The MITRE Corporation
 AN  - P-d89c9609-c45a-553f-87d6-a315776c4bbe
 ER  - 
 
@@ -7084,19 +7075,6 @@ PY  - 2007
 M1  - UWELCSG03-008
 PB  - University of the West of England
 AN  - P-acb8399c-e5f5-5808-8b24-bb2dbbb742b2
-ER  - 
-
-TY  - JOUR
-ID  - Bull2007Unconventional
-AU  - Bull, Larry
-AU  - Budd, Adam
-AU  - Stone, Christopher
-AU  - Uroukov, Ivan S.
-AU  - Costello, Ben de Lacy
-AU  - Adamatzky, Andrew
-TI  - Towards unconventional computing through simulated evolution: Learning classifier system control of non-linear media
-PY  - 2007
-AN  - P-e1e2dd24-dae5-5694-8055-c87860c85a0f
 ER  - 
 
 TY  - RPRT
@@ -13930,14 +13908,6 @@ PB  - Lawrence Erlbaum Associates
 AN  - P-83f93d05-ff88-5f06-a70a-3e13e47d5f63
 ER  - 
 
-TY  - GEN
-ID  - Du2009Multi
-AU  - Du, Li-Juan
-TI  - Multi-Robots Hybrid Hierarchical Architecture Based on the Improved Learning Classifier System
-PY  - 2009
-AN  - P-4fccf04e-4c80-5d4a-aee0-46351244cbf2
-ER  - 
-
 TY  - JOUR
 ID  - Dudek2022Special
 AU  - Dudek, Grzegorz
@@ -19645,20 +19615,6 @@ UR  - https://doi.org/10.1007/s42979-023-02198-x
 AN  - P-239117d3-6af0-5244-b9cd-660b30282e12
 ER  - 
 
-TY  - GEN
-ID  - Heider2023Suprb
-AU  - Heider, Michael
-AU  - Stegherr, Helena
-AU  - Sraj, Roman
-AU  - Pätzel, David
-AU  - Wurth, Jonathan
-TI  - Suprb in the Context of Rule-Based Machine Learning
-PY  - 2023
-PB  - Elsevier BV
-UR  - https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4481895
-AN  - P-342ee87d-7a0a-5028-b082-6a8975db4bbf
-ER  - 
-
 TY  - JOUR
 ID  - Heider2023SupRBa
 AU  - Heider, Michael
@@ -22560,15 +22516,6 @@ UR  - https://doi.org/10.1145/1102256.1102281
 AN  - P-51ba2a6b-e654-5772-b895-2a9b0fa78ed0
 ER  - 
 
-TY  - GEN
-ID  - Inoue2011Approach
-AU  - Inoue, Hiroyasu
-AU  - Shimohara, Katsunori
-TI  - An Approach from the Learning Classifier System
-PY  - 2011
-AN  - P-c7aaaed5-25e9-5eac-8f4a-55e93b8ca14a
-ER  - 
-
 TY  - CPAPER
 ID  - Inoue2001Fuzzy
 AU  - Inoue, Hiroyuki
@@ -23704,15 +23651,6 @@ UR  - https://doi.org/10.1016/j.jhydrol.2019.124013
 AN  - P-90e6a493-121a-53d7-b5c4-5b0bfd43c875
 ER  - 
 
-TY  - JOUR
-ID  - Javier2007Hybrid
-AU  - Javier, Óscar
-AU  - de Antonio, Angélica
-TI  - A Hybrid and bio-inspired Architecture approach for self-configuring behaviours in Cognitive Agents
-PY  - 2007
-AN  - P-6596334d-9904-52c4-ba8c-64b789cbfbeb
-ER  - 
-
 TY  - CPAPER
 ID  - Ji2019Real
 AU  - Ji, Hong-Ming
@@ -24428,12 +24366,13 @@ UR  - https://doi.org/10.1109/icsmc.1999.815596
 AN  - P-deda175e-0f3f-5a05-8385-2dcde8369980
 ER  - 
 
-TY  - GEN
+TY  - CPAPER
 ID  - Kawakami2000Collective
 AU  - Kawakami, Takashi
 AU  - Kinoshita, M.
 AU  - Kakazu, Yukinori
 TI  - Collective Robots Navigation by Reinforcement Learning Mechanisms with Common Knowledge Field – – an Approach for Heterogeneous-Agents Systems – –
+T2  - International Symposium on Flexible Automation (ISFA 2000)
 PY  - 2000
 AN  - P-50d0a7c7-a19e-5913-832b-b4fb393e3022
 ER  - 
@@ -25336,16 +25275,6 @@ UR  - https://doi.org/10.1007/978-3-540-24621-3_13
 AN  - P-ac409668-4712-57e9-b25b-405aa23723ee
 ER  - 
 
-TY  - GEN
-ID  - Korczak2004DERUDWRLUH
-AU  - Korczak, Jerzy
-AU  - Butz, Martin Volker
-AU  - Goldberg, David E.
-TI  - Learning Classifier Systems for Hyperspectral Image Processing
-PY  - 2004
-AN  - P-7e0ccdeb-de80-5e2c-ab9e-2957c420669c
-ER  - 
-
 TY  - CPAPER
 ID  - Korovkin1999Visual
 AU  - Korovkin, Kostyantyn
@@ -25748,11 +25677,12 @@ SN  - 3540211098
 AN  - P-c6bfee7d-e3aa-5d18-baff-b075a4c844df
 ER  - 
 
-TY  - GEN
+TY  - CPAPER
 ID  - Kovacs2004Initial
 AU  - Kovacs, Tim
 AU  - Yang, C
 TI  - An initial study of a model-based XCS
+T2  - 7th International Workshop on Learning Classifier Systems (IWLCS 2004)
 PY  - 2004
 AN  - P-91dc607e-1e46-5bee-8700-f4bfaaf32d3e
 ER  - 
@@ -25892,11 +25822,12 @@ PB  - ACM
 AN  - P-4fab252b-2160-5066-8d45-795ba198702f
 ER  - 
 
-TY  - GEN
+TY  - RPRT
 ID  - Kovacs2007Learning
 AU  - Kovacs, Tim
-TI  - A Learning Classifier System Bibliography. Department of Computer Science, University of Bristol, UK
+TI  - A Learning Classifier Systems Bibliography
 PY  - 2007
+PB  - Department of Computer Science, University of Bristol
 AN  - P-21792acb-e999-5ad3-8a8b-370bbd5957bd
 ER  - 
 
@@ -32825,15 +32756,6 @@ UR  - https://doi.org/10.1145/2739482.2768452
 AN  - P-a6f9f878-7b13-5903-9c59-f26f2611f645
 ER  - 
 
-TY  - GEN
-ID  - Najera2015Irrigation
-AU  - Najera, Guillermo
-AU  - Hernández, Jairo Ernesto Castillo
-TI  - Irrigation System Automation using Artificial Intelligence Technique
-PY  - 2015
-AN  - P-de44c3b7-8f6f-56af-a0cd-418a1365d629
-ER  - 
-
 TY  - CPAPER
 ID  - Nakada2011Agent
 AU  - Nakada, Tomohiro
@@ -34324,20 +34246,22 @@ UR  - https://doi.org/10.2139/ssrn.6281991
 AN  - P-325f493f-8407-599e-adad-5dc62a239e31
 ER  - 
 
-TY  - JOUR
+TY  - CPAPER
 ID  - Ochoa2014HyperILS
 AU  - Ochoa, Gabriela V.
 AU  - Burke, Edmund K.
 TI  - HyperILS: An Effective Iterated Local Search Hyper-heuristic for Combinatorial Optimisation
+T2  - 10th International Conference on the Practice and Theory of Automated Timetabling (PATAT 2014)
 PY  - 2014
 AN  - P-eafa36d6-d221-5d73-9bee-4f0f1fcc75c3
 ER  - 
 
-TY  - GEN
+TY  - RPRT
 ID  - Odetayo1999Machine
 AU  - Odetayo, MO
 TI  - Machine Learning Using a Genetic-Based Approach
 PY  - 1999
+PB  - School of Mathematical and Information Sciences, Coventry University
 AN  - P-043a98a4-4e31-5b78-ac97-3a4470883c23
 ER  - 
 
@@ -34505,10 +34429,11 @@ UR  - https://doi.org/10.1007/978-3-7091-7533-0_53
 AN  - P-508bccab-9da5-582d-aed9-6143c61c63dd
 ER  - 
 
-TY  - GEN
+TY  - CPAPER
 ID  - Ono1994Evolutionary
 AU  - Ono, Norihiko
 TI  - Evolutionary Organization of Cooperative Strategies in Learning Classifier Systems Organisms
+T2  - IASTED International Conference on Modelling, Simulation and Identification (MSI 1994)
 PY  - 1994
 UR  - https://cir.nii.ac.jp/crid/1570854175640468352
 AN  - P-f9ce5184-8781-5572-86e3-bfd19f246c63
@@ -36927,6 +36852,7 @@ AU  - Wilson, Stewart W.
 AU  - Bull, Larry
 TI  - Autoencoding with XCSF
 PY  - 2019
+M1  - arXiv:1910.10579
 DO  - 10.48550/arxiv.1910.10579
 UR  - https://doi.org/10.48550/arxiv.1910.10579
 AN  - P-cde6921b-5e91-5a4a-8ecb-4c3769db07c6
@@ -38666,6 +38592,16 @@ UR  - https://doi.org/10.1007/978-3-319-19638-1_11
 AN  - P-7b32d96a-7267-504a-939a-cf602fa72f32
 ER  - 
 
+TY  - RPRT
+ID  - Javier2007Hybrid
+AU  - Romero López, Óscar Javier
+AU  - de Antonio, Angélica
+TI  - A Hybrid and bio-inspired Architecture approach for self-configuring behaviours in Cognitive Agents
+PY  - 2007
+PB  - Universidad Politécnica de Madrid
+AN  - P-6596334d-9904-52c4-ba8c-64b789cbfbeb
+ER  - 
+
 TY  - JOUR
 ID  - RomeroLopez2007Multilayered
 AU  - Romero López, Oscar Javier
@@ -39049,17 +38985,6 @@ TI  - Agents with an attitude
 PY  - 2023
 UR  - https://www.researchgate.net/profile/Aad-Ruiter/publication/371366929_Agents_with_an_attitude/links/64809d75d702370600da4123/Agents-with-an-attitude.pdf
 AN  - P-b2ae7d7d-1be4-5a0b-b558-822b858ff1b5
-ER  - 
-
-TY  - GEN
-ID  - Sabbatini2019Development
-AU  - Sabbatini, Gianmarco
-AU  - Costantini, Lorenzo
-AU  - Mazza, Matteo
-TI  - Development of Stock Players Through Learning Classifier System in “Real” Market
-PY  - 2019
-UR  - https://terna.to.it/tesineEconofisica/ASMT.pdf
-AN  - P-f2e1b6a7-90f8-5c07-9b5f-2d5e97aa3a4c
 ER  - 
 
 TY  - CPAPER
@@ -41683,6 +41608,7 @@ ID  - Shafi2009Online
 AU  - Shafi, Kamran
 TI  - Online And Adaptive Signature Learning For Intrusion Detection
 PY  - 2009
+PB  - VDM Verlag Dr. Müller
 AN  - P-56460086-aa8d-505c-a5da-79f9adc7864d
 ER  - 
 
@@ -43535,15 +43461,6 @@ SN  - 0975-8887
 DO  - 10.5120/14908-3455
 UR  - https://doi.org/10.5120/14908-3455
 AN  - P-d6e04faf-fe9a-593a-b9e0-fed41ec58c57
-ER  - 
-
-TY  - GEN
-ID  - Sleaman2005Hardware
-AU  - Sleaman, WK
-TI  - Hardware and Software Controller System Using Wireless Signal and Learning Classifier System
-PY  - 2005
-UR  - https://www.uotechnology.edu.iq/dep-cs/mypages/library/abstracts/msc0020.pdf
-AN  - P-5cbf467a-7c1b-558b-b578-26cf3e5891cd
 ER  - 
 
 TY  - CPAPER
@@ -50750,7 +50667,7 @@ ID  - Vasilyev2000Classifier
 AU  - Vasilyev, Alexey S.
 TI  - Classifier Systems Learning in Dynamic Environment
 T2  - Scientific Proceedings of Riga Technical University, Series 5: Computer Science. Information Technology and Management Science
-PY  - 2000
+PY  - 2001
 VL  - 5
 SP  - 175
 EP  - 187
@@ -53361,12 +53278,14 @@ UR  - https://doi.org/10.1007/978-3-540-71231-2_21
 AN  - P-c60464a6-1f14-5d04-a985-f58218a601e1
 ER  - 
 
-TY  - CPAPER
+TY  - RPRT
 ID  - Wyatt2002Investigation
 AU  - Wyatt, David F.
 AU  - Bull, Larry
 TI  - An investigation into island model rule migration for a number of mobile autonomous learning classifier system agents
 PY  - 2002
+M1  - UWELCSG02-005
+PB  - University of the West of England
 AN  - P-06d92176-6f60-53f6-873c-16fbd9de5dfe
 ER  - 
 
@@ -53959,15 +53878,6 @@ EP  - 766
 PB  - Morgan Kaufmann
 UR  - https://gpbib.pmacs.upenn.edu/gecco1999/GA-871.pdf
 AN  - P-22846dd3-1923-5776-915f-a62ca40d3286
-ER  - 
-
-TY  - GEN
-ID  - Yoshinaga1994Knowledge
-AU  - Yoshinaga, Kazuyuki
-AU  - Terano, Takao
-TI  - Knowledge acquisition by a learning classifier system in a dynamic environment
-PY  - 1994
-AN  - P-52ac917b-8b20-5a98-9182-b090b062d5ff
 ER  - 
 
 TY  - CPAPER
