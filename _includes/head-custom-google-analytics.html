@@ -7,5 +7,18 @@
   gtag('js', new Date());
 
   gtag('config', '{{ site.google_analytics }}');
+
+  // Google Analytics records PDF and CSV downloads automatically; add the other formats.
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest && event.target.closest('a[href]');
+    var match = link && link.pathname.match(/([^\/]+)\.(bib|ris|json)$/i);
+    if (!match) return;
+    gtag('event', 'file_download', {
+      file_name: link.pathname,
+      file_extension: match[2].toLowerCase(),
+      link_url: link.href,
+      link_text: link.textContent.trim()
+    });
+  });
 </script>
 {% endif %}
