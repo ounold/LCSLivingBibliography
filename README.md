@@ -29,9 +29,21 @@ The bibliography lists 2,753 authors. The [list of all authors](authors.md) give
 
 ## How to cite
 
-If you use this bibliography, please cite the accompanying paper, which will be available on arXiv.org:
+If you use this bibliography, please cite the accompanying paper, available on arXiv at <https://arxiv.org/abs/2612.45482>:
 
-> Unold, O. *A Living Bibliography of Learning Classifier Systems*. arXiv. Identifier and year to be added.
+> Unold, O. (2026). *A Living Bibliography of Learning Classifier Systems*. arXiv:2612.45482.
+
+```bibtex
+@misc{unold2026livingbibliographylearningclassifier,
+      title={A Living Bibliography of Learning Classifier Systems},
+      author={Olgierd Unold},
+      year={2026},
+      eprint={2612.45482},
+      archivePrefix={arXiv},
+      primaryClass={cs.NE},
+      url={https://arxiv.org/abs/2612.45482},
+}
+```
 
 ## Contributing
 
